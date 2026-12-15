@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-15T01:09:29.093836",
+  "summary": {
+    "total_old": 1891,
+    "total_new": 1892,
+    "added_count": 1,
+    "removed_count": 0,
+    "status_changes_count": 1
+  },
+  "added": [
+    {
+      "id": "GKEH2G7PG",
+      "title": "The Law of Ueki"
+    }
+  ],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GG5H5XQK4",
+      "title": "CHIBI MARUKO-CHAN",
+      "old_status": "FINISHED",
+      "new_status": "RELEASING"
+    }
+  ]
+}

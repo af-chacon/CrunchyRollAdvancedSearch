@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-16T01:09:18.985316",
+  "summary": {
+    "total_old": 1892,
+    "total_new": 1892,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 1
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00378099",
+      "title": "Red River",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

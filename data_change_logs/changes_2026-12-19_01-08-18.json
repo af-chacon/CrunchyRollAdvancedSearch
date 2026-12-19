@@ -1,0 +1,25 @@
+{
+  "timestamp": "2026-12-19T01:08:18.982338",
+  "summary": {
+    "total_old": 1889,
+    "total_new": 1890,
+    "added_count": 1,
+    "removed_count": 0,
+    "status_changes_count": 1
+  },
+  "added": [
+    {
+      "id": "GY79XX9MR",
+      "title": "The Island of Giant Insects"
+    }
+  ],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00371926",
+      "title": "Please Excuse My Younger Brothers",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

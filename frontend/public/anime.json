@@ -634,7 +634,7 @@
         "percentage": 6
       },
       "4s": {
-        "displayed": "418",
+        "displayed": "419",
         "unit": "",
         "percentage": 14
       },
@@ -644,7 +644,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 3025
+      "total": 3029
     },
     "anilist": {
       "anilist_id": 199007,
@@ -2352,7 +2352,7 @@
         "percentage": 21
       },
       "4s": {
-        "displayed": "212",
+        "displayed": "213",
         "unit": "",
         "percentage": 16
       },
@@ -2362,7 +2362,7 @@
         "percentage": 30
       },
       "average": "3.2",
-      "total": 1389
+      "total": 1390
     },
     "anilist": {
       "anilist_id": 98512,
@@ -3069,7 +3069,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 31186
+      "total": 31188
     },
     "anilist": {
       "anilist_id": 165790,
@@ -3421,7 +3421,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 116666
+      "total": 116669
     },
     "anilist": {
       "anilist_id": 168374,
@@ -3777,7 +3777,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "858",
+        "displayed": "859",
         "unit": "",
         "percentage": 1
       },
@@ -3802,7 +3802,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 141150
+      "total": 141162
     },
     "anilist": {
       "anilist_id": 116589,
@@ -4486,7 +4486,7 @@
         "percentage": 60
       },
       "average": "4.3",
-      "total": 3443
+      "total": 3444
     },
     "anilist": null
   },
@@ -5132,7 +5132,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "158",
+        "displayed": "159",
         "unit": "",
         "percentage": 6
       },
@@ -5142,7 +5142,7 @@
         "percentage": 3
       },
       "3s": {
-        "displayed": "109",
+        "displayed": "110",
         "unit": "",
         "percentage": 4
       },
@@ -5157,7 +5157,7 @@
         "percentage": 79
       },
       "average": "4.5",
-      "total": 2891
+      "total": 2893
     },
     "anilist": {
       "anilist_id": 186742,
@@ -5491,7 +5491,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "438",
+        "displayed": "439",
         "unit": "",
         "percentage": 5
       },
@@ -5516,7 +5516,7 @@
         "percentage": 65
       },
       "average": "4.3",
-      "total": 9084
+      "total": 9087
     },
     "anilist": {
       "anilist_id": 4654,
@@ -6237,7 +6237,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 7185
+      "total": 7186
     },
     "anilist": {
       "anilist_id": 6213,
@@ -6956,7 +6956,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 72006
+      "total": 72007
     },
     "anilist": {
       "anilist_id": 132052,
@@ -7625,15 +7625,15 @@
       "4s": {
         "displayed": "374",
         "unit": "",
-        "percentage": 17
+        "percentage": 16
       },
       "5s": {
         "displayed": "1.3",
         "unit": "K",
         "percentage": 56
       },
-      "average": "3.9",
-      "total": 2337
+      "average": "4.0",
+      "total": 2338
     },
     "anilist": {
       "anilist_id": 104936,
@@ -7989,7 +7989,7 @@
         "percentage": 78
       },
       "average": "4.7",
-      "total": 28816
+      "total": 28818
     },
     "anilist": {
       "anilist_id": 148098,
@@ -8341,7 +8341,7 @@
         "percentage": 57
       },
       "average": "4.1",
-      "total": 38608
+      "total": 38609
     },
     "anilist": {
       "anilist_id": 187663,
@@ -8688,7 +8688,7 @@
         "percentage": 70
       },
       "average": "4.3",
-      "total": 18164
+      "total": 18166
     },
     "anilist": {
       "anilist_id": 182771,
@@ -9049,7 +9049,7 @@
         "percentage": 56
       },
       "average": "3.9",
-      "total": 27257
+      "total": 27259
     },
     "anilist": {
       "anilist_id": 155527,
@@ -10096,7 +10096,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 41925
+      "total": 41926
     },
     "anilist": {
       "anilist_id": 171031,
@@ -10448,7 +10448,7 @@
         "percentage": 73
       },
       "average": "4.4",
-      "total": 17367
+      "total": 17371
     },
     "anilist": {
       "anilist_id": 199408,
@@ -12776,7 +12776,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 70809
+      "total": 70814
     },
     "anilist": {
       "anilist_id": 163142,
@@ -13510,7 +13510,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 139262
+      "total": 139267
     },
     "anilist": {
       "anilist_id": 166794,
@@ -13842,27 +13842,27 @@
         "percentage": 3
       },
       "2s": {
-        "displayed": "179",
+        "displayed": "183",
         "unit": "",
         "percentage": 2
       },
       "3s": {
-        "displayed": "424",
+        "displayed": "429",
         "unit": "",
         "percentage": 4
       },
       "4s": {
-        "displayed": "962",
+        "displayed": "978",
         "unit": "",
         "percentage": 9
       },
       "5s": {
         "displayed": "9.8",
         "unit": "K",
-        "percentage": 85
+        "percentage": 84
       },
       "average": "4.7",
-      "total": 11608
+      "total": 11659
     },
     "anilist": {
       "anilist_id": 187402,
@@ -14186,7 +14186,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "562",
+        "displayed": "563",
         "unit": "",
         "percentage": 6
       },
@@ -14211,7 +14211,7 @@
         "percentage": 72
       },
       "average": "4.4",
-      "total": 10065
+      "total": 10066
     },
     "anilist": {
       "anilist_id": 171545,
@@ -14582,7 +14582,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 35930
+      "total": 35937
     },
     "anilist": {
       "anilist_id": 180523,
@@ -16887,7 +16887,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 6447
+      "total": 6448
     },
     "anilist": {
       "anilist_id": 21360,
@@ -17233,7 +17233,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 15690
+      "total": 15691
     },
     "anilist": {
       "anilist_id": 18689,
@@ -18626,7 +18626,7 @@
         "percentage": 68
       },
       "average": "4.4",
-      "total": 9719
+      "total": 9720
     },
     "anilist": {
       "anilist_id": 109287,
@@ -20371,7 +20371,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 13820
+      "total": 13822
     },
     "anilist": {
       "anilist_id": 159074,
@@ -21097,7 +21097,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 18551
+      "total": 18554
     },
     "anilist": {
       "anilist_id": 190143,
@@ -21813,7 +21813,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 48208
+      "total": 48210
     },
     "anilist": {
       "anilist_id": 137281,
@@ -22160,7 +22160,7 @@
         "percentage": 63
       },
       "average": "4.3",
-      "total": 7478
+      "total": 7479
     },
     "anilist": {
       "anilist_id": 98251,
@@ -24520,7 +24520,7 @@
         "percentage": 81
       },
       "average": "4.6",
-      "total": 12597
+      "total": 12598
     },
     "anilist": {
       "anilist_id": 131548,
@@ -24860,7 +24860,7 @@
         "percentage": 11
       },
       "4s": {
-        "displayed": "356",
+        "displayed": "357",
         "unit": "",
         "percentage": 23
       },
@@ -24870,7 +24870,7 @@
         "percentage": 56
       },
       "average": "4.2",
-      "total": 1618
+      "total": 1619
     },
     "anilist": {
       "anilist_id": 97636,
@@ -25238,7 +25238,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 21219
+      "total": 21220
     },
     "anilist": {
       "anilist_id": 116566,
@@ -27986,7 +27986,7 @@
         "percentage": 2
       },
       "3s": {
-        "displayed": "877",
+        "displayed": "878",
         "unit": "",
         "percentage": 5
       },
@@ -28001,7 +28001,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 18596
+      "total": 18599
     },
     "anilist": {
       "anilist_id": 201817,
@@ -28375,7 +28375,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 167117
+      "total": 167121
     },
     "anilist": {
       "anilist_id": 162804,
@@ -28734,7 +28734,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 57610
+      "total": 57611
     },
     "anilist": {
       "anilist_id": 154391,
@@ -29409,17 +29409,17 @@
         "percentage": 7
       },
       "4s": {
-        "displayed": "115",
+        "displayed": "116",
         "unit": "",
         "percentage": 16
       },
       "5s": {
         "displayed": "470",
         "unit": "",
-        "percentage": 64
+        "percentage": 63
       },
       "average": "4.2",
-      "total": 746
+      "total": 747
     },
     "anilist": {
       "anilist_id": 104284,
@@ -30136,7 +30136,7 @@
         "percentage": 58
       },
       "average": "4.1",
-      "total": 17020
+      "total": 17021
     },
     "anilist": {
       "anilist_id": 192261,
@@ -30495,7 +30495,7 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 69553
+      "total": 69554
     },
     "anilist": {
       "anilist_id": 156023,
@@ -30864,7 +30864,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 32594
+      "total": 32596
     },
     "anilist": null
   },
@@ -31508,7 +31508,7 @@
         "percentage": 60
       },
       "average": "4.3",
-      "total": 25509
+      "total": 25510
     },
     "anilist": {
       "anilist_id": 21290,
@@ -31848,7 +31848,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 25745
+      "total": 25746
     },
     "anilist": {
       "anilist_id": 6547,
@@ -36237,7 +36237,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 33857
+      "total": 33858
     },
     "anilist": {
       "anilist_id": 9989,
@@ -36576,7 +36576,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 33476
+      "total": 33477
     },
     "anilist": {
       "anilist_id": 11111,
@@ -37625,7 +37625,7 @@
         "percentage": 55
       },
       "average": "4.0",
-      "total": 16167
+      "total": 16169
     },
     "anilist": {
       "anilist_id": 175409,
@@ -37984,7 +37984,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 61309
+      "total": 61313
     },
     "anilist": {
       "anilist_id": 134732,
@@ -41760,7 +41760,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 107216
+      "total": 107217
     },
     "anilist": {
       "anilist_id": 100668,
@@ -43546,58 +43546,6 @@
     "slug_title": "as-a-reincarnated-aristocrat-ill-use-my-appraisal-skill-to-rise-in-the-world",
     "last_public": "2026-12-13T15:00:00.000Z",
     "images": {
-      "poster_wide": [
-        [
-          {
-            "width": 320,
-            "height": 180,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
-          },
-          {
-            "width": 600,
-            "height": 338,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
-          },
-          {
-            "width": 640,
-            "height": 360,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
-          },
-          {
-            "width": 800,
-            "height": 450,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
-          },
-          {
-            "width": 1200,
-            "height": 675,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
-          },
-          {
-            "width": 1440,
-            "height": 810,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
-          },
-          {
-            "width": 1600,
-            "height": 900,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
-          },
-          {
-            "width": 1920,
-            "height": 1080,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
-          }
-        ]
-      ],
       "poster_tall": [
         [
           {
@@ -43653,6 +43601,58 @@
             "height": 2340,
             "type": "poster_tall",
             "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/5747af3e1875b9b0d8473cc5f9257e1f.png"
+          }
+        ]
+      ],
+      "poster_wide": [
+        [
+          {
+            "width": 320,
+            "height": 180,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
+          },
+          {
+            "width": 600,
+            "height": 338,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
+          },
+          {
+            "width": 640,
+            "height": 360,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
+          },
+          {
+            "width": 800,
+            "height": 450,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
+          },
+          {
+            "width": 1200,
+            "height": 675,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
+          },
+          {
+            "width": 1440,
+            "height": 810,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
+          },
+          {
+            "width": 1600,
+            "height": 900,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/0f602852a99eccec1c48d3fc998dcfa7.png"
           }
         ]
       ],
@@ -43780,28 +43780,28 @@
       "linked_guid": "",
       "availability_notes": "",
       "audio_locales": [
-        "pt-BR",
         "ja-JP",
-        "en-US",
-        "es-419",
-        "de-DE"
-      ],
-      "subtitle_locales": [
-        "ms-MY",
-        "zh-CN",
-        "fr-FR",
-        "pt-BR",
-        "id-ID",
-        "ru-RU",
         "de-DE",
         "en-US",
-        "vi-VN",
         "es-419",
+        "pt-BR"
+      ],
+      "subtitle_locales": [
+        "de-DE",
+        "pt-BR",
+        "ar-SA",
+        "id-ID",
+        "vi-VN",
+        "zh-CN",
+        "zh-HK",
         "es-ES",
+        "fr-FR",
+        "ru-RU",
         "it-IT",
         "th-TH",
-        "zh-HK",
-        "ar-SA"
+        "ms-MY",
+        "en-US",
+        "es-419"
       ],
       "series_launch_year": 2024,
       "tenant_categories": [
@@ -43854,7 +43854,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 68807
+      "total": 68817
     },
     "anilist": {
       "anilist_id": 164702,
@@ -44559,7 +44559,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 67085
+      "total": 67089
     },
     "anilist": {
       "anilist_id": 108268,
@@ -45275,7 +45275,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 89662
+      "total": 89665
     },
     "anilist": {
       "anilist_id": 20755,
@@ -46660,7 +46660,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 10087
+      "total": 10088
     },
     "anilist": {
       "anilist_id": 107663,
@@ -48141,12 +48141,12 @@
         "percentage": 4
       },
       "5s": {
-        "displayed": "578",
+        "displayed": "578.1",
         "unit": "K",
         "percentage": 94
       },
       "average": "4.9",
-      "total": 620106
+      "total": 620144
     },
     "anilist": {
       "anilist_id": 16498,
@@ -51878,7 +51878,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 3907
+      "total": 3908
     },
     "anilist": {
       "anilist_id": 8516,
@@ -54576,7 +54576,7 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 23345
+      "total": 23346
     },
     "anilist": {
       "anilist_id": 155890,
@@ -57349,7 +57349,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 75596
+      "total": 75598
     },
     "anilist": {
       "anilist_id": 150695,
@@ -58759,7 +58759,7 @@
         "percentage": 63
       },
       "average": "4.1",
-      "total": 40145
+      "total": 40146
     },
     "anilist": {
       "anilist_id": 21560,
@@ -59852,7 +59852,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 35559
+      "total": 35560
     },
     "anilist": {
       "anilist_id": 179879,
@@ -60899,7 +60899,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 2114
+      "total": 2115
     },
     "anilist": {
       "anilist_id": 1498,
@@ -61245,7 +61245,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "1.4",
+        "displayed": "1.5",
         "unit": "K",
         "percentage": 4
       },
@@ -61270,7 +61270,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 48142
+      "total": 48145
     },
     "anilist": {
       "anilist_id": 4898,
@@ -62005,12 +62005,12 @@
         "percentage": 6
       },
       "5s": {
-        "displayed": "375.1",
+        "displayed": "375.2",
         "unit": "K",
         "percentage": 91
       },
       "average": "4.8",
-      "total": 413091
+      "total": 413256
     },
     "anilist": {
       "anilist_id": 97940,
@@ -63104,7 +63104,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 49920
+      "total": 49928
     },
     "anilist": {
       "anilist_id": 187538,
@@ -65184,7 +65184,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 74727
+      "total": 74734
     },
     "anilist": {
       "anilist_id": 9919,
@@ -65565,7 +65565,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 273633
+      "total": 273638
     },
     "anilist": {
       "anilist_id": 137822,
@@ -66984,7 +66984,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 91481
+      "total": 91483
     },
     "anilist": {
       "anilist_id": 130003,
@@ -67349,7 +67349,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 57322
+      "total": 57326
     },
     "anilist": {
       "anilist_id": 106479,
@@ -69397,7 +69397,7 @@
         "percentage": 45
       },
       "average": "3.4",
-      "total": 104086
+      "total": 104091
     },
     "anilist": {
       "anilist_id": 97938,
@@ -69744,7 +69744,7 @@
         "percentage": 78
       },
       "average": "4.5",
-      "total": 5450
+      "total": 5451
     },
     "anilist": {
       "anilist_id": 187869,
@@ -72556,7 +72556,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 77881
+      "total": 77885
     },
     "anilist": {
       "anilist_id": 155907,
@@ -73252,12 +73252,12 @@
         "percentage": 22
       },
       "5s": {
-        "displayed": "743",
+        "displayed": "744",
         "unit": "",
         "percentage": 50
       },
       "average": "3.9",
-      "total": 1515
+      "total": 1516
     },
     "anilist": {
       "anilist_id": 157399,
@@ -73980,7 +73980,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 102044
+      "total": 102046
     },
     "anilist": {
       "anilist_id": 21311,
@@ -75721,7 +75721,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 3842
+      "total": 3843
     },
     "anilist": {
       "anilist_id": 120859,
@@ -77109,7 +77109,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 50573
+      "total": 50575
     },
     "anilist": {
       "anilist_id": 115740,
@@ -78206,7 +78206,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 161415
+      "total": 161420
     },
     "anilist": {
       "anilist_id": 156067,
@@ -79253,7 +79253,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 5568
+      "total": 5569
     },
     "anilist": {
       "anilist_id": 100745,
@@ -82638,7 +82638,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 48019
+      "total": 48020
     },
     "anilist": {
       "anilist_id": 105156,
@@ -85461,7 +85461,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 519390
+      "total": 519397
     },
     "anilist": {
       "anilist_id": 127230,
@@ -87857,7 +87857,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 48089
+      "total": 48094
     },
     "anilist": {
       "anilist_id": 20997,
@@ -88763,7 +88763,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 52477
+      "total": 52483
     },
     "anilist": {
       "anilist_id": 167087,
@@ -90053,7 +90053,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 8959
+      "total": 8960
     },
     "anilist": {
       "anilist_id": 10800,
@@ -90422,7 +90422,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 106852
+      "total": 106855
     },
     "anilist": {
       "anilist_id": 170130,
@@ -92840,7 +92840,7 @@
         "percentage": 7
       },
       "3s": {
-        "displayed": "283",
+        "displayed": "284",
         "unit": "",
         "percentage": 15
       },
@@ -92855,7 +92855,7 @@
         "percentage": 49
       },
       "average": "3.9",
-      "total": 1960
+      "total": 1961
     },
     "anilist": {
       "anilist_id": 97939,
@@ -93194,7 +93194,7 @@
         "percentage": 72
       },
       "average": "4.4",
-      "total": 6833
+      "total": 6834
     },
     "anilist": {
       "anilist_id": 101973,
@@ -95292,7 +95292,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 240962
+      "total": 240966
     },
     "anilist": {
       "anilist_id": 98659,
@@ -95681,7 +95681,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 116736
+      "total": 116743
     },
     "anilist": {
       "anilist_id": 178869,
@@ -97636,7 +97636,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 101362
+      "total": 101366
     },
     "anilist": null
   },
@@ -98981,7 +98981,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 23577
+      "total": 23578
     },
     "anilist": {
       "anilist_id": 116588,
@@ -102080,7 +102080,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 57608
+      "total": 57611
     },
     "anilist": {
       "anilist_id": 1,
@@ -107603,7 +107603,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 18200
+      "total": 18201
     },
     "anilist": {
       "anilist_id": 173692,
@@ -107959,7 +107959,7 @@
         "percentage": 2
       },
       "2s": {
-        "displayed": "668",
+        "displayed": "669",
         "unit": "",
         "percentage": 1
       },
@@ -107974,12 +107974,12 @@
         "percentage": 8
       },
       "5s": {
-        "displayed": "70.8",
+        "displayed": "70.9",
         "unit": "K",
         "percentage": 88
       },
       "average": "4.8",
-      "total": 80531
+      "total": 80540
     },
     "anilist": {
       "anilist_id": 195600,
@@ -108955,7 +108955,7 @@
         "percentage": 83
       },
       "average": "4.6",
-      "total": 28729
+      "total": 28730
     },
     "anilist": {
       "anilist_id": 101381,
@@ -109681,7 +109681,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 322484
+      "total": 322495
     },
     "anilist": {
       "anilist_id": 171018,
@@ -111762,12 +111762,12 @@
         "percentage": 11
       },
       "5s": {
-        "displayed": "360",
+        "displayed": "361",
         "unit": "",
         "percentage": 39
       },
       "average": "3.2",
-      "total": 931
+      "total": 932
     },
     "anilist": {
       "anilist_id": 213068,
@@ -112484,7 +112484,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 16083
+      "total": 16085
     },
     "anilist": {
       "anilist_id": 16592,
@@ -113546,7 +113546,7 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 26838
+      "total": 26839
     },
     "anilist": {
       "anilist_id": 181443,
@@ -113922,7 +113922,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 140126
+      "total": 140132
     },
     "anilist": {
       "anilist_id": 99423,
@@ -114275,7 +114275,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 16638
+      "total": 16639
     },
     "anilist": {
       "anilist_id": 105190,
@@ -114644,7 +114644,7 @@
         "percentage": 83
       },
       "average": "4.6",
-      "total": 33510
+      "total": 33511
     },
     "anilist": {
       "anilist_id": 15583,
@@ -114694,8 +114694,8 @@
         "Swordplay",
         "CGI",
         "Gore",
-        "Guns",
-        "Ensemble Cast"
+        "Ensemble Cast",
+        "Guns"
       ],
       "popularity": 254834,
       "average_score": 68,
@@ -116116,7 +116116,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 55081
+      "total": 55083
     },
     "anilist": {
       "anilist_id": 157198,
@@ -117173,7 +117173,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 42951
+      "total": 42955
     },
     "anilist": {
       "anilist_id": 178886,
@@ -119428,7 +119428,7 @@
         "percentage": 11
       },
       "4s": {
-        "displayed": "673",
+        "displayed": "674",
         "unit": "",
         "percentage": 17
       },
@@ -119438,7 +119438,7 @@
         "percentage": 54
       },
       "average": "3.9",
-      "total": 4066
+      "total": 4067
     },
     "anilist": {
       "anilist_id": 184574,
@@ -121135,7 +121135,7 @@
         "percentage": 59
       },
       "average": "4.2",
-      "total": 15953
+      "total": 15954
     },
     "anilist": {
       "anilist_id": 7088,
@@ -121503,7 +121503,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 30045
+      "total": 30047
     },
     "anilist": {
       "anilist_id": 163135,
@@ -122310,12 +122310,12 @@
         "percentage": 5
       },
       "5s": {
-        "displayed": "750.3",
+        "displayed": "750.4",
         "unit": "K",
         "percentage": 94
       },
       "average": "4.9",
-      "total": 802535
+      "total": 802559
     },
     "anilist": {
       "anilist_id": 101922,
@@ -123953,7 +123953,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 13152
+      "total": 13153
     },
     "anilist": {
       "anilist_id": 235,
@@ -124618,7 +124618,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 8214
+      "total": 8215
     },
     "anilist": {
       "anilist_id": 180460,
@@ -127009,7 +127009,7 @@
         "percentage": 80
       },
       "average": "4.5",
-      "total": 6847
+      "total": 6848
     },
     "anilist": {
       "anilist_id": 188388,
@@ -129380,7 +129380,7 @@
         "percentage": 11
       },
       "3s": {
-        "displayed": "398",
+        "displayed": "399",
         "unit": "",
         "percentage": 19
       },
@@ -129395,7 +129395,7 @@
         "percentage": 34
       },
       "average": "3.3",
-      "total": 2129
+      "total": 2130
     },
     "anilist": {
       "anilist_id": 21380,
@@ -131417,7 +131417,7 @@
         "percentage": 39
       },
       "average": "3.3",
-      "total": 8595
+      "total": 8596
     },
     "anilist": {
       "anilist_id": 132351,
@@ -131782,7 +131782,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 93333
+      "total": 93336
     },
     "anilist": {
       "anilist_id": 120697,
@@ -132490,7 +132490,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 21133
+      "total": 21134
     },
     "anilist": {
       "anilist_id": 105228,
@@ -133621,7 +133621,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 258781
+      "total": 258789
     },
     "anilist": {
       "anilist_id": 105333,
@@ -133991,7 +133991,7 @@
         "percentage": 88
       },
       "average": "4.7",
-      "total": 58833
+      "total": 58836
     },
     "anilist": {
       "anilist_id": 223,
@@ -135070,7 +135070,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 77004
+      "total": 77006
     },
     "anilist": {
       "anilist_id": 21175,
@@ -135422,7 +135422,7 @@
         "percentage": 1
       },
       "4s": {
-        "displayed": "798",
+        "displayed": "799",
         "unit": "",
         "percentage": 2
       },
@@ -135432,7 +135432,7 @@
         "percentage": 95
       },
       "average": "4.8",
-      "total": 60505
+      "total": 60516
     },
     "anilist": {
       "anilist_id": 206814,
@@ -135782,7 +135782,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 87523
+      "total": 87530
     },
     "anilist": {
       "anilist_id": 813,
@@ -137149,7 +137149,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 10371
+      "total": 10373
     },
     "anilist": null
   },
@@ -139148,7 +139148,7 @@
         "percentage": 81
       },
       "average": "4.5",
-      "total": 3127
+      "total": 3130
     },
     "anilist": {
       "anilist_id": 114466,
@@ -141907,7 +141907,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 39058
+      "total": 39062
     },
     "anilist": {
       "anilist_id": 191205,
@@ -142955,7 +142955,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 10083
+      "total": 10084
     },
     "anilist": {
       "anilist_id": 119683,
@@ -145395,7 +145395,7 @@
         "percentage": 74
       },
       "average": "4.5",
-      "total": 26505
+      "total": 26506
     },
     "anilist": {
       "anilist_id": 146625,
@@ -146088,7 +146088,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 68775
+      "total": 68780
     },
     "anilist": {
       "anilist_id": 21234,
@@ -147553,7 +147553,7 @@
         "percentage": 58
       },
       "average": "4.1",
-      "total": 7931
+      "total": 7932
     },
     "anilist": {
       "anilist_id": 21685,
@@ -148981,7 +148981,7 @@
         "percentage": 68
       },
       "average": "4.4",
-      "total": 4775
+      "total": 4776
     },
     "anilist": {
       "anilist_id": 186744,
@@ -149332,7 +149332,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 51440
+      "total": 51442
     },
     "anilist": {
       "anilist_id": 178548,
@@ -149680,12 +149680,12 @@
         "percentage": 2
       },
       "3s": {
-        "displayed": "370",
+        "displayed": "371",
         "unit": "",
         "percentage": 5
       },
       "4s": {
-        "displayed": "737",
+        "displayed": "739",
         "unit": "",
         "percentage": 9
       },
@@ -149695,7 +149695,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 9173
+      "total": 9177
     },
     "anilist": null
   },
@@ -151953,7 +151953,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 106377
+      "total": 106378
     },
     "anilist": {
       "anilist_id": 173694,
@@ -153714,7 +153714,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 73324
+      "total": 73327
     },
     "anilist": {
       "anilist_id": 6702,
@@ -154633,12 +154633,12 @@
         "percentage": 19
       },
       "5s": {
-        "displayed": "696",
+        "displayed": "697",
         "unit": "",
         "percentage": 54
       },
       "average": "4.0",
-      "total": 1305
+      "total": 1306
     },
     "anilist": {
       "anilist_id": 138452,
@@ -156924,7 +156924,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 7334
+      "total": 7335
     },
     "anilist": {
       "anilist_id": 101184,
@@ -158649,7 +158649,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 33053
+      "total": 33054
     },
     "anilist": {
       "anilist_id": 166617,
@@ -159013,7 +159013,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 25252
+      "total": 25253
     },
     "anilist": {
       "anilist_id": 10087,
@@ -159337,7 +159337,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "585",
+        "displayed": "586",
         "unit": "",
         "percentage": 4
       },
@@ -159362,7 +159362,7 @@
         "percentage": 69
       },
       "average": "4.5",
-      "total": 19250
+      "total": 19251
     },
     "anilist": {
       "anilist_id": 122052,
@@ -160284,7 +160284,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 170294
+      "total": 170299
     },
     "anilist": {
       "anilist_id": 105310,
@@ -161002,7 +161002,7 @@
         "percentage": 1
       },
       "3s": {
-        "displayed": "383",
+        "displayed": "386",
         "unit": "",
         "percentage": 1
       },
@@ -161012,12 +161012,12 @@
         "percentage": 3
       },
       "5s": {
-        "displayed": "47.9",
+        "displayed": "48",
         "unit": "K",
         "percentage": 95
       },
       "average": "4.9",
-      "total": 50537
+      "total": 50621
     },
     "anilist": {
       "anilist_id": 205909,
@@ -165124,7 +165124,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 17633
+      "total": 17634
     },
     "anilist": {
       "anilist_id": 18507,
@@ -165656,7 +165656,7 @@
       "1s": {
         "displayed": "1",
         "unit": "",
-        "percentage": 4
+        "percentage": 3
       },
       "2s": {
         "displayed": "0",
@@ -165666,7 +165666,7 @@
       "3s": {
         "displayed": "1",
         "unit": "",
-        "percentage": 4
+        "percentage": 3
       },
       "4s": {
         "displayed": "0",
@@ -165674,12 +165674,12 @@
         "percentage": 0
       },
       "5s": {
-        "displayed": "31",
+        "displayed": "32",
         "unit": "",
-        "percentage": 94
+        "percentage": 95
       },
       "average": "4.8",
-      "total": 33
+      "total": 34
     },
     "anilist": {
       "anilist_id": 107203,
@@ -166412,7 +166412,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 423420
+      "total": 423428
     },
     "anilist": {
       "anilist_id": 154587,
@@ -166737,9 +166737,9 @@
     },
     "rating": {
       "1s": {
-        "displayed": "164",
+        "displayed": "165",
         "unit": "",
-        "percentage": 7
+        "percentage": 8
       },
       "2s": {
         "displayed": "63",
@@ -166762,7 +166762,7 @@
         "percentage": 73
       },
       "average": "4.4",
-      "total": 2353
+      "total": 2356
     },
     "anilist": {
       "anilist_id": 209463,
@@ -167113,7 +167113,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 31769
+      "total": 31771
     },
     "anilist": {
       "anilist_id": 208044,
@@ -167809,7 +167809,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 103177
+      "total": 103181
     },
     "anilist": {
       "anilist_id": 105334,
@@ -167894,6 +167894,58 @@
     "slug_title": "full-clearing-another-world-under-a-goddess-with-zero-believers",
     "last_public": "2026-12-13T14:30:00.000Z",
     "images": {
+      "poster_wide": [
+        [
+          {
+            "width": 320,
+            "height": 180,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
+          },
+          {
+            "width": 600,
+            "height": 338,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
+          },
+          {
+            "width": 640,
+            "height": 360,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
+          },
+          {
+            "width": 800,
+            "height": 450,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
+          },
+          {
+            "width": 1200,
+            "height": 675,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
+          },
+          {
+            "width": 1440,
+            "height": 810,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
+          },
+          {
+            "width": 1600,
+            "height": 900,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
+          }
+        ]
+      ],
       "poster_tall": [
         [
           {
@@ -167949,58 +168001,6 @@
             "height": 2340,
             "type": "poster_tall",
             "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/0a8942e9c744767f087361f4a254b930.png"
-          }
-        ]
-      ],
-      "poster_wide": [
-        [
-          {
-            "width": 320,
-            "height": 180,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
-          },
-          {
-            "width": 600,
-            "height": 338,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
-          },
-          {
-            "width": 640,
-            "height": 360,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
-          },
-          {
-            "width": 800,
-            "height": 450,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
-          },
-          {
-            "width": 1200,
-            "height": 675,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
-          },
-          {
-            "width": 1440,
-            "height": 810,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
-          },
-          {
-            "width": 1600,
-            "height": 900,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
-          },
-          {
-            "width": 1920,
-            "height": 1080,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/e4a45b07e28547156c314e4e634c16ca.png"
           }
         ]
       ],
@@ -168120,21 +168120,21 @@
       "linked_guid": "",
       "availability_notes": "",
       "audio_locales": [
-        "fr-FR",
         "ja-JP",
-        "en-US"
+        "en-US",
+        "fr-FR"
       ],
       "subtitle_locales": [
         "ru-RU",
-        "fr-FR",
-        "es-419",
-        "it-IT",
-        "pl-PL",
-        "es-ES",
-        "en-US",
+        "ar-SA",
         "de-DE",
+        "en-US",
+        "es-ES",
+        "it-IT",
+        "fr-FR",
         "pt-BR",
-        "ar-SA"
+        "es-419",
+        "pl-PL"
       ],
       "series_launch_year": 2026,
       "tenant_categories": [
@@ -168162,12 +168162,12 @@
     },
     "rating": {
       "1s": {
-        "displayed": "283",
+        "displayed": "284",
         "unit": "",
         "percentage": 3
       },
       "2s": {
-        "displayed": "209",
+        "displayed": "210",
         "unit": "",
         "percentage": 3
       },
@@ -168187,7 +168187,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 9741
+      "total": 9746
     },
     "anilist": {
       "anilist_id": 205896,
@@ -168539,7 +168539,7 @@
         "percentage": 66
       },
       "average": "4.3",
-      "total": 22206
+      "total": 22207
     },
     "anilist": {
       "anilist_id": 126791,
@@ -169537,7 +169537,7 @@
         "percentage": 4
       },
       "4s": {
-        "displayed": "293",
+        "displayed": "294",
         "unit": "",
         "percentage": 11
       },
@@ -169547,7 +169547,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 2899
+      "total": 2900
     },
     "anilist": {
       "anilist_id": 21451,
@@ -170252,7 +170252,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 129394
+      "total": 129399
     },
     "anilist": {
       "anilist_id": 5114,
@@ -172060,7 +172060,7 @@
         "percentage": 65
       },
       "average": "4.3",
-      "total": 5715
+      "total": 5717
     },
     "anilist": {
       "anilist_id": 21887,
@@ -172763,7 +172763,7 @@
         "percentage": 6
       },
       "4s": {
-        "displayed": "402",
+        "displayed": "403",
         "unit": "",
         "percentage": 13
       },
@@ -172773,7 +172773,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 3192
+      "total": 3195
     },
     "anilist": {
       "anilist_id": 206401,
@@ -174193,7 +174193,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 284883
+      "total": 284896
     },
     "anilist": {
       "anilist_id": 178025,
@@ -176824,7 +176824,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 34801
+      "total": 34804
     },
     "anilist": {
       "anilist_id": 199588,
@@ -177174,7 +177174,7 @@
         "percentage": 58
       },
       "average": "4.3",
-      "total": 21131
+      "total": 21132
     },
     "anilist": {
       "anilist_id": 97766,
@@ -183505,7 +183505,7 @@
       "1s": {
         "displayed": "29",
         "unit": "",
-        "percentage": 23
+        "percentage": 22
       },
       "2s": {
         "displayed": "7",
@@ -183523,12 +183523,12 @@
         "percentage": 20
       },
       "5s": {
-        "displayed": "60",
+        "displayed": "61",
         "unit": "",
-        "percentage": 46
+        "percentage": 47
       },
       "average": "3.6",
-      "total": 131
+      "total": 132
     },
     "anilist": {
       "anilist_id": 3327,
@@ -184560,7 +184560,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 41506
+      "total": 41507
     },
     "anilist": {
       "anilist_id": 918,
@@ -185611,7 +185611,7 @@
         "percentage": 71
       },
       "average": "4.4",
-      "total": 43429
+      "total": 43430
     },
     "anilist": {
       "anilist_id": 126192,
@@ -185964,7 +185964,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 7092
+      "total": 7093
     },
     "anilist": {
       "anilist_id": 164212,
@@ -186309,7 +186309,7 @@
         "percentage": 47
       },
       "average": "3.5",
-      "total": 9261
+      "total": 9262
     },
     "anilist": {
       "anilist_id": 241,
@@ -186996,12 +186996,12 @@
         "percentage": 22
       },
       "5s": {
-        "displayed": "984",
+        "displayed": "985",
         "unit": "",
         "percentage": 59
       },
       "average": "4.2",
-      "total": 1688
+      "total": 1689
     },
     "anilist": {
       "anilist_id": 101930,
@@ -187370,7 +187370,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 78435
+      "total": 78440
     },
     "anilist": {
       "anilist_id": 108430,
@@ -189761,7 +189761,7 @@
         "percentage": 85
       },
       "average": "4.5",
-      "total": 43785
+      "total": 43789
     },
     "anilist": {
       "anilist_id": 180228,
@@ -190795,7 +190795,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 91930
+      "total": 91937
     },
     "anilist": {
       "anilist_id": 101165,
@@ -192889,7 +192889,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 25323
+      "total": 25326
     },
     "anilist": {
       "anilist_id": 99699,
@@ -194641,7 +194641,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 8104
+      "total": 8105
     },
     "anilist": {
       "anilist_id": 8425,
@@ -195689,7 +195689,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 28526
+      "total": 28527
     },
     "anilist": {
       "anilist_id": 100922,
@@ -198441,7 +198441,7 @@
         "percentage": 74
       },
       "average": "4.5",
-      "total": 6222
+      "total": 6223
     },
     "anilist": {
       "anilist_id": 10793,
@@ -201457,7 +201457,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 23067
+      "total": 23069
     },
     "anilist": {
       "anilist_id": 2001,
@@ -203412,7 +203412,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 12713
+      "total": 12714
     },
     "anilist": {
       "anilist_id": 195333,
@@ -203784,7 +203784,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 172614
+      "total": 172627
     },
     "anilist": {
       "anilist_id": 20464,
@@ -205826,7 +205826,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 25260
+      "total": 25261
     },
     "anilist": {
       "anilist_id": 177580,
@@ -208547,7 +208547,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 43990
+      "total": 43991
     },
     "anilist": {
       "anilist_id": 144092,
@@ -209434,7 +209434,7 @@
         "percentage": 63
       },
       "average": "4.1",
-      "total": 56606
+      "total": 56607
     },
     "anilist": {
       "anilist_id": 127090,
@@ -210087,7 +210087,7 @@
         "percentage": 74
       },
       "average": "4.6",
-      "total": 3110
+      "total": 3111
     },
     "anilist": {
       "anilist_id": 3467,
@@ -211817,7 +211817,7 @@
         "percentage": 63
       },
       "average": "4.4",
-      "total": 29095
+      "total": 29097
     },
     "anilist": {
       "anilist_id": 179689,
@@ -213209,7 +213209,7 @@
         "percentage": 96
       },
       "average": "4.9",
-      "total": 54940
+      "total": 54942
     },
     "anilist": {
       "anilist_id": 113260,
@@ -214648,7 +214648,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 285177
+      "total": 285183
     },
     "anilist": {
       "anilist_id": 128893,
@@ -214994,7 +214994,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "231",
+        "displayed": "232",
         "unit": "",
         "percentage": 2
       },
@@ -215009,7 +215009,7 @@
         "percentage": 1
       },
       "4s": {
-        "displayed": "798",
+        "displayed": "799",
         "unit": "",
         "percentage": 4
       },
@@ -215019,7 +215019,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 22410
+      "total": 22427
     },
     "anilist": {
       "anilist_id": 207191,
@@ -215384,7 +215384,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 20657
+      "total": 20658
     },
     "anilist": {
       "anilist_id": 270,
@@ -215753,7 +215753,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 14257
+      "total": 14258
     },
     "anilist": {
       "anilist_id": 777,
@@ -217088,10 +217088,10 @@
       "5s": {
         "displayed": "8.3",
         "unit": "K",
-        "percentage": 71
+        "percentage": 72
       },
       "average": "4.5",
-      "total": 11668
+      "total": 11670
     },
     "anilist": {
       "anilist_id": 192800,
@@ -218095,7 +218095,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "595",
+        "displayed": "596",
         "unit": "",
         "percentage": 12
       },
@@ -218120,7 +218120,7 @@
         "percentage": 74
       },
       "average": "4.3",
-      "total": 5372
+      "total": 5373
     },
     "anilist": null
   },
@@ -218440,7 +218440,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 54752
+      "total": 54757
     },
     "anilist": {
       "anilist_id": 114232,
@@ -219448,7 +219448,7 @@
         "percentage": 86
       },
       "average": "4.6",
-      "total": 77557
+      "total": 77562
     },
     "anilist": {
       "anilist_id": 11617,
@@ -223241,7 +223241,7 @@
         "percentage": 2
       },
       "2s": {
-        "displayed": "566",
+        "displayed": "567",
         "unit": "",
         "percentage": 2
       },
@@ -223261,7 +223261,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 54354
+      "total": 54357
     },
     "anilist": {
       "anilist_id": 155963,
@@ -224313,7 +224313,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 45289
+      "total": 45290
     },
     "anilist": {
       "anilist_id": 175443,
@@ -225036,7 +225036,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 231945
+      "total": 231958
     },
     "anilist": {
       "anilist_id": 124080,
@@ -225370,7 +225370,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "194",
+        "displayed": "195",
         "unit": "",
         "percentage": 14
       },
@@ -225390,12 +225390,12 @@
         "percentage": 15
       },
       "5s": {
-        "displayed": "738",
+        "displayed": "739",
         "unit": "",
         "percentage": 53
       },
       "average": "3.8",
-      "total": 1411
+      "total": 1413
     },
     "anilist": {
       "anilist_id": 203473,
@@ -227152,7 +227152,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 63393
+      "total": 63394
     },
     "anilist": {
       "anilist_id": 101004,
@@ -228214,7 +228214,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 168250
+      "total": 168261
     },
     "anilist": {
       "anilist_id": 11061,
@@ -228579,12 +228579,12 @@
         "percentage": 7
       },
       "5s": {
-        "displayed": "309",
+        "displayed": "310",
         "unit": "",
         "percentage": 56
       },
       "average": "3.5",
-      "total": 554
+      "total": 555
     },
     "anilist": {
       "anilist_id": 205907,
@@ -229641,7 +229641,7 @@
         "percentage": 65
       },
       "average": "4.3",
-      "total": 23743
+      "total": 23746
     },
     "anilist": {
       "anilist_id": 199748,
@@ -230358,7 +230358,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 164704
+      "total": 164708
     },
     "anilist": {
       "anilist_id": 153845,
@@ -230730,7 +230730,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 51193
+      "total": 51195
     },
     "anilist": {
       "anilist_id": 180812,
@@ -231067,7 +231067,7 @@
         "percentage": 1
       },
       "3s": {
-        "displayed": "844",
+        "displayed": "845",
         "unit": "",
         "percentage": 2
       },
@@ -231082,7 +231082,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 65569
+      "total": 65576
     },
     "anilist": {
       "anilist_id": 169580,
@@ -231438,7 +231438,7 @@
         "percentage": 65
       },
       "average": "4.4",
-      "total": 31840
+      "total": 31841
     },
     "anilist": {
       "anilist_id": 167143,
@@ -232150,7 +232150,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 31005
+      "total": 31009
     },
     "anilist": {
       "anilist_id": 194393,
@@ -232488,7 +232488,7 @@
         "percentage": 36
       },
       "average": "3.3",
-      "total": 15097
+      "total": 15099
     },
     "anilist": {
       "anilist_id": 170650,
@@ -232835,7 +232835,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 12784
+      "total": 12785
     },
     "anilist": {
       "anilist_id": 187260,
@@ -233206,7 +233206,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 109479
+      "total": 109485
     },
     "anilist": {
       "anilist_id": 156415,
@@ -233576,7 +233576,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 73810
+      "total": 73812
     },
     "anilist": {
       "anilist_id": 168139,
@@ -233929,7 +233929,7 @@
         "percentage": 59
       },
       "average": "4.2",
-      "total": 36297
+      "total": 36298
     },
     "anilist": {
       "anilist_id": 176063,
@@ -234291,7 +234291,7 @@
         "percentage": 74
       },
       "average": "4.5",
-      "total": 49412
+      "total": 49413
     },
     "anilist": {
       "anilist_id": 178462,
@@ -234636,7 +234636,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 22874
+      "total": 22876
     },
     "anilist": {
       "anilist_id": 154214,
@@ -234994,7 +234994,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 43224
+      "total": 43228
     },
     "anilist": {
       "anilist_id": 158704,
@@ -235686,7 +235686,7 @@
         "percentage": 59
       },
       "average": "4.3",
-      "total": 25946
+      "total": 25947
     },
     "anilist": {
       "anilist_id": 116242,
@@ -236414,7 +236414,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 68861
+      "total": 68863
     },
     "anilist": {
       "anilist_id": 139820,
@@ -236789,7 +236789,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 56736
+      "total": 56738
     },
     "anilist": {
       "anilist_id": 112608,
@@ -237158,7 +237158,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 10036
+      "total": 10037
     },
     "anilist": {
       "anilist_id": 110350,
@@ -238210,7 +238210,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 3492
+      "total": 3493
     },
     "anilist": {
       "anilist_id": 87495,
@@ -239195,7 +239195,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "27",
+        "displayed": "28",
         "unit": "",
         "percentage": 7
       },
@@ -239217,10 +239217,10 @@
       "5s": {
         "displayed": "324",
         "unit": "",
-        "percentage": 80
+        "percentage": 79
       },
       "average": "4.5",
-      "total": 410
+      "total": 411
     },
     "anilist": {
       "anilist_id": 113814,
@@ -241196,7 +241196,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 78305
+      "total": 78307
     },
     "anilist": {
       "anilist_id": 98491,
@@ -241888,7 +241888,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 38488
+      "total": 38492
     },
     "anilist": {
       "anilist_id": 192507,
@@ -242585,7 +242585,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 42740
+      "total": 42742
     },
     "anilist": {
       "anilist_id": 130166,
@@ -244995,7 +244995,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 13519
+      "total": 13520
     },
     "anilist": {
       "anilist_id": 97592,
@@ -247460,7 +247460,7 @@
         "percentage": 48
       },
       "average": "3.9",
-      "total": 35948
+      "total": 35950
     },
     "anilist": {
       "anilist_id": 101547,
@@ -247821,7 +247821,7 @@
         "percentage": 77
       },
       "average": "4.3",
-      "total": 64394
+      "total": 64399
     },
     "anilist": {
       "anilist_id": 183661,
@@ -248176,7 +248176,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 11149
+      "total": 11150
     },
     "anilist": {
       "anilist_id": 104454,
@@ -248522,7 +248522,7 @@
         "percentage": 12
       },
       "4s": {
-        "displayed": "516",
+        "displayed": "517",
         "unit": "",
         "percentage": 21
       },
@@ -248532,7 +248532,7 @@
         "percentage": 56
       },
       "average": "4.1",
-      "total": 2537
+      "total": 2538
     },
     "anilist": {
       "anilist_id": 21712,
@@ -249195,7 +249195,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "298",
+        "displayed": "299",
         "unit": "",
         "percentage": 9
       },
@@ -249220,7 +249220,7 @@
         "percentage": 65
       },
       "average": "4.2",
-      "total": 3608
+      "total": 3609
     },
     "anilist": {
       "anilist_id": 3731,
@@ -249905,7 +249905,7 @@
         "percentage": 53
       },
       "average": "3.9",
-      "total": 2296
+      "total": 2297
     },
     "anilist": {
       "anilist_id": 14765,
@@ -250798,7 +250798,7 @@
         "percentage": 83
       },
       "average": "4.5",
-      "total": 10045
+      "total": 10046
     },
     "anilist": {
       "anilist_id": 190569,
@@ -251158,12 +251158,12 @@
         "percentage": 13
       },
       "5s": {
-        "displayed": "49.4",
+        "displayed": "49.5",
         "unit": "K",
         "percentage": 78
       },
       "average": "4.6",
-      "total": 64210
+      "total": 64213
     },
     "anilist": {
       "anilist_id": 187264,
@@ -252525,7 +252525,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "113",
+        "displayed": "114",
         "unit": "",
         "percentage": 29
       },
@@ -252550,7 +252550,7 @@
         "percentage": 31
       },
       "average": "3.0",
-      "total": 402
+      "total": 403
     },
     "anilist": {
       "anilist_id": 141,
@@ -253584,7 +253584,7 @@
         "percentage": 89
       },
       "average": "4.7",
-      "total": 99697
+      "total": 99704
     },
     "anilist": {
       "anilist_id": 666,
@@ -256118,7 +256118,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 865302
+      "total": 865327
     },
     "anilist": {
       "anilist_id": 113415,
@@ -256836,7 +256836,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 4644
+      "total": 4645
     },
     "anilist": {
       "anilist_id": 129627,
@@ -257533,7 +257533,7 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 7373
+      "total": 7374
     },
     "anilist": {
       "anilist_id": 3092,
@@ -258547,7 +258547,7 @@
         "percentage": 77
       },
       "average": "4.7",
-      "total": 26754
+      "total": 26756
     },
     "anilist": {
       "anilist_id": 21196,
@@ -260348,7 +260348,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 166446
+      "total": 166453
     },
     "anilist": {
       "anilist_id": 101921,
@@ -261061,7 +261061,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 23353
+      "total": 23357
     },
     "anilist": {
       "anilist_id": 204466,
@@ -261406,12 +261406,12 @@
         "percentage": 14
       },
       "5s": {
-        "displayed": "178",
+        "displayed": "179",
         "unit": "",
         "percentage": 45
       },
       "average": "3.5",
-      "total": 404
+      "total": 405
     },
     "anilist": {
       "anilist_id": 101372,
@@ -261804,7 +261804,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 375890
+      "total": 375894
     },
     "anilist": {
       "anilist_id": 153288,
@@ -265206,7 +265206,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 61470
+      "total": 61474
     },
     "anilist": {
       "anilist_id": 14713,
@@ -270281,7 +270281,7 @@
         "percentage": 68
       },
       "average": "4.3",
-      "total": 9181
+      "total": 9182
     },
     "anilist": {
       "anilist_id": 21639,
@@ -271674,7 +271674,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 20432
+      "total": 20433
     },
     "anilist": {
       "anilist_id": 114085,
@@ -272379,7 +272379,7 @@
         "percentage": 91
       },
       "average": "4.9",
-      "total": 13472
+      "total": 13473
     },
     "anilist": {
       "anilist_id": 1559,
@@ -274471,7 +274471,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 26042
+      "total": 26044
     },
     "anilist": {
       "anilist_id": 198113,
@@ -274830,7 +274830,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 35060
+      "total": 35062
     },
     "anilist": {
       "anilist_id": 18679,
@@ -275765,9 +275765,9 @@
     },
     "rating": {
       "1s": {
-        "displayed": "34",
+        "displayed": "35",
         "unit": "",
-        "percentage": 67
+        "percentage": 68
       },
       "2s": {
         "displayed": "2",
@@ -275787,10 +275787,10 @@
       "5s": {
         "displayed": "13",
         "unit": "",
-        "percentage": 26
+        "percentage": 25
       },
       "average": "2.1",
-      "total": 51
+      "total": 52
     },
     "anilist": null
   },
@@ -277495,7 +277495,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 8569
+      "total": 8570
     },
     "anilist": {
       "anilist_id": 98448,
@@ -279929,7 +279929,7 @@
         "percentage": 78
       },
       "average": "4.7",
-      "total": 22925
+      "total": 22926
     },
     "anilist": {
       "anilist_id": 97663,
@@ -280285,7 +280285,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 6792
+      "total": 6793
     },
     "anilist": {
       "anilist_id": 19775,
@@ -282676,7 +282676,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 18661
+      "total": 18662
     },
     "anilist": {
       "anilist_id": 103302,
@@ -283999,7 +283999,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 145326
+      "total": 145336
     },
     "anilist": {
       "anilist_id": 21202,
@@ -286090,7 +286090,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 21436
+      "total": 21437
     },
     "anilist": {
       "anilist_id": 114340,
@@ -287475,7 +287475,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 33662
+      "total": 33664
     },
     "anilist": {
       "anilist_id": 11771,
@@ -287813,7 +287813,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 17112
+      "total": 17113
     },
     "anilist": {
       "anilist_id": 196029,
@@ -289296,7 +289296,7 @@
       "1s": {
         "displayed": "87",
         "unit": "",
-        "percentage": 23
+        "percentage": 22
       },
       "2s": {
         "displayed": "17",
@@ -289309,17 +289309,17 @@
         "percentage": 12
       },
       "4s": {
-        "displayed": "73",
+        "displayed": "74",
         "unit": "",
         "percentage": 19
       },
       "5s": {
         "displayed": "174",
         "unit": "",
-        "percentage": 45
+        "percentage": 44
       },
       "average": "3.6",
-      "total": 395
+      "total": 396
     },
     "anilist": null
   },
@@ -289634,7 +289634,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 17169
+      "total": 17171
     },
     "anilist": {
       "anilist_id": 98444,
@@ -293406,7 +293406,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 44458
+      "total": 44461
     },
     "anilist": {
       "anilist_id": 175019,
@@ -294762,7 +294762,7 @@
         "percentage": 65
       },
       "average": "4.2",
-      "total": 16289
+      "total": 16291
     },
     "anilist": {
       "anilist_id": 4025,
@@ -295444,7 +295444,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 6468
+      "total": 6469
     },
     "anilist": {
       "anilist_id": 186524,
@@ -295819,7 +295819,7 @@
         "percentage": 68
       },
       "average": "4.3",
-      "total": 7936
+      "total": 7938
     },
     "anilist": {
       "anilist_id": 197754,
@@ -297197,7 +297197,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 21411
+      "total": 21412
     },
     "anilist": {
       "anilist_id": 112802,
@@ -297548,7 +297548,7 @@
         "percentage": 65
       },
       "average": "4.3",
-      "total": 25787
+      "total": 25790
     },
     "anilist": {
       "anilist_id": 134252,
@@ -297922,7 +297922,7 @@
         "percentage": 93
       },
       "average": "4.8",
-      "total": 55063
+      "total": 55066
     },
     "anilist": {
       "anilist_id": 126403,
@@ -299178,7 +299178,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 35069
+      "total": 35075
     },
     "anilist": {
       "anilist_id": 17265,
@@ -300276,12 +300276,12 @@
         "percentage": 4
       },
       "5s": {
-        "displayed": "107.4",
+        "displayed": "107.5",
         "unit": "K",
         "percentage": 93
       },
       "average": "4.8",
-      "total": 116436
+      "total": 116451
     },
     "anilist": {
       "anilist_id": 137667,
@@ -301000,7 +301000,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 35947
+      "total": 35949
     },
     "anilist": {
       "anilist_id": 132010,
@@ -304457,7 +304457,7 @@
         "percentage": 74
       },
       "average": "4.6",
-      "total": 28426
+      "total": 28430
     },
     "anilist": {
       "anilist_id": 127050,
@@ -304787,7 +304787,7 @@
         "percentage": 2
       },
       "3s": {
-        "displayed": "889",
+        "displayed": "890",
         "unit": "",
         "percentage": 6
       },
@@ -304802,7 +304802,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 15556
+      "total": 15558
     },
     "anilist": {
       "anilist_id": 20520,
@@ -305511,7 +305511,7 @@
         "percentage": 96
       },
       "average": "4.9",
-      "total": 39999
+      "total": 40009
     },
     "anilist": {
       "anilist_id": 202269,
@@ -307185,7 +307185,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 5981
+      "total": 5982
     },
     "anilist": {
       "anilist_id": 1887,
@@ -308904,7 +308904,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 64923
+      "total": 64924
     },
     "anilist": {
       "anilist_id": 143270,
@@ -310959,7 +310959,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 19005
+      "total": 19008
     },
     "anilist": null
   },
@@ -312332,7 +312332,7 @@
         "percentage": 80
       },
       "average": "4.5",
-      "total": 2760
+      "total": 2761
     },
     "anilist": {
       "anilist_id": 178868,
@@ -313015,32 +313015,32 @@
     },
     "rating": {
       "1s": {
-        "displayed": "746",
+        "displayed": "749",
         "unit": "",
         "percentage": 6
       },
       "2s": {
-        "displayed": "488",
+        "displayed": "491",
         "unit": "",
         "percentage": 4
       },
       "3s": {
-        "displayed": "890",
+        "displayed": "906",
         "unit": "",
         "percentage": 7
       },
       "4s": {
-        "displayed": "1.6",
+        "displayed": "1.7",
         "unit": "K",
         "percentage": 13
       },
       "5s": {
-        "displayed": "9.4",
+        "displayed": "9.5",
         "unit": "K",
         "percentage": 72
       },
       "average": "4.4",
-      "total": 13197
+      "total": 13274
     },
     "anilist": {
       "anilist_id": 202250,
@@ -314030,7 +314030,7 @@
         "percentage": 63
       },
       "average": "4.2",
-      "total": 4537
+      "total": 4538
     },
     "anilist": {
       "anilist_id": 134131,
@@ -314377,17 +314377,17 @@
     },
     "rating": {
       "1s": {
-        "displayed": "859",
+        "displayed": "861",
         "unit": "",
         "percentage": 6
       },
       "2s": {
-        "displayed": "375",
+        "displayed": "377",
         "unit": "",
         "percentage": 3
       },
       "3s": {
-        "displayed": "616",
+        "displayed": "625",
         "unit": "",
         "percentage": 5
       },
@@ -314397,12 +314397,12 @@
         "percentage": 9
       },
       "5s": {
-        "displayed": "11.5",
+        "displayed": "11.6",
         "unit": "K",
         "percentage": 79
       },
       "average": "4.5",
-      "total": 14628
+      "total": 14734
     },
     "anilist": {
       "anilist_id": 169581,
@@ -318906,7 +318906,7 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 44421
+      "total": 44422
     },
     "anilist": {
       "anilist_id": 171457,
@@ -319277,7 +319277,7 @@
         "percentage": 70
       },
       "average": "4.4",
-      "total": 8651
+      "total": 8652
     },
     "anilist": {
       "anilist_id": 9936,
@@ -321970,7 +321970,7 @@
         "percentage": 4
       },
       "4s": {
-        "displayed": "4.1",
+        "displayed": "4.2",
         "unit": "K",
         "percentage": 11
       },
@@ -321980,7 +321980,7 @@
         "percentage": 81
       },
       "average": "4.6",
-      "total": 40696
+      "total": 40703
     },
     "anilist": {
       "anilist_id": 199547,
@@ -323383,7 +323383,7 @@
         "percentage": 70
       },
       "average": "4.5",
-      "total": 74291
+      "total": 74293
     },
     "anilist": {
       "anilist_id": 21857,
@@ -323778,7 +323778,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 235748
+      "total": 235766
     },
     "anilist": {
       "anilist_id": 151801,
@@ -324150,7 +324150,7 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 56669
+      "total": 56675
     },
     "anilist": {
       "anilist_id": 181447,
@@ -328006,7 +328006,7 @@
         "percentage": 3
       },
       "3s": {
-        "displayed": "750",
+        "displayed": "751",
         "unit": "",
         "percentage": 7
       },
@@ -328021,7 +328021,7 @@
         "percentage": 70
       },
       "average": "4.5",
-      "total": 10998
+      "total": 10999
     },
     "anilist": {
       "anilist_id": 99000,
@@ -330433,7 +330433,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 5091
+      "total": 5092
     },
     "anilist": {
       "anilist_id": 102939,
@@ -335241,7 +335241,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 2540
+      "total": 2541
     },
     "anilist": {
       "anilist_id": 135384,
@@ -335606,7 +335606,7 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 17656
+      "total": 17657
     },
     "anilist": {
       "anilist_id": 190704,
@@ -337020,7 +337020,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 162777
+      "total": 162785
     },
     "anilist": {
       "anilist_id": 21507,
@@ -340546,7 +340546,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "899",
+        "displayed": "900",
         "unit": "",
         "percentage": 4
       },
@@ -340571,7 +340571,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 26621
+      "total": 26622
     },
     "anilist": {
       "anilist_id": 139274,
@@ -343718,7 +343718,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 148812
+      "total": 148826
     },
     "anilist": {
       "anilist_id": 141949,
@@ -344754,7 +344754,7 @@
         "percentage": 14
       },
       "4s": {
-        "displayed": "935",
+        "displayed": "936",
         "unit": "",
         "percentage": 22
       },
@@ -344764,7 +344764,7 @@
         "percentage": 55
       },
       "average": "4.2",
-      "total": 4324
+      "total": 4325
     },
     "anilist": {
       "anilist_id": 110371,
@@ -348521,7 +348521,7 @@
         "percentage": 88
       },
       "average": "4.7",
-      "total": 424431
+      "total": 424440
     },
     "anilist": {
       "anilist_id": 108465,
@@ -349911,7 +349911,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 12356
+      "total": 12358
     },
     "anilist": {
       "anilist_id": 185575,
@@ -350264,7 +350264,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 14788
+      "total": 14791
     },
     "anilist": {
       "anilist_id": 157295,
@@ -350607,7 +350607,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 18497
+      "total": 18498
     },
     "anilist": {
       "anilist_id": 156184,
@@ -350961,7 +350961,7 @@
         "percentage": 79
       },
       "average": "4.5",
-      "total": 28167
+      "total": 28168
     },
     "anilist": {
       "anilist_id": 175977,
@@ -351354,7 +351354,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 301072
+      "total": 301079
     },
     "anilist": {
       "anilist_id": 132405,
@@ -351714,7 +351714,7 @@
         "percentage": 62
       },
       "average": "4.2",
-      "total": 26915
+      "total": 26916
     },
     "anilist": {
       "anilist_id": 97863,
@@ -352070,7 +352070,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 13952
+      "total": 13953
     },
     "anilist": {
       "anilist_id": 129195,
@@ -352501,7 +352501,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 488181
+      "total": 488190
     },
     "anilist": {
       "anilist_id": 21459,
@@ -353956,7 +353956,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 162443
+      "total": 162449
     },
     "anilist": {
       "anilist_id": 154965,
@@ -354295,7 +354295,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 30182
+      "total": 30183
     },
     "anilist": {
       "anilist_id": 20946,
@@ -355000,7 +355000,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 54625
+      "total": 54627
     },
     "anilist": {
       "anilist_id": 104647,
@@ -355364,7 +355364,7 @@
         "percentage": 62
       },
       "average": "4.2",
-      "total": 23161
+      "total": 23163
     },
     "anilist": {
       "anilist_id": 146234,
@@ -355722,7 +355722,7 @@
         "percentage": 46
       },
       "average": "3.3",
-      "total": 13087
+      "total": 13088
     },
     "anilist": {
       "anilist_id": 206951,
@@ -358151,7 +358151,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 23254
+      "total": 23255
     },
     "anilist": {
       "anilist_id": 155730,
@@ -358512,7 +358512,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 52384
+      "total": 52385
     },
     "anilist": {
       "anilist_id": 148465,
@@ -359164,7 +359164,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "945",
+        "displayed": "946",
         "unit": "",
         "percentage": 10
       },
@@ -359189,7 +359189,7 @@
         "percentage": 66
       },
       "average": "4.3",
-      "total": 10414
+      "total": 10416
     },
     "anilist": {
       "anilist_id": 20984,
@@ -362318,7 +362318,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 136369
+      "total": 136380
     },
     "anilist": {
       "anilist_id": 20,
@@ -362675,7 +362675,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 262650
+      "total": 262661
     },
     "anilist": {
       "anilist_id": 1735,
@@ -363025,7 +363025,7 @@
         "percentage": 71
       },
       "average": "4.3",
-      "total": 4546
+      "total": 4547
     },
     "anilist": {
       "anilist_id": 12979,
@@ -364112,7 +364112,7 @@
         "percentage": 70
       },
       "average": "4.2",
-      "total": 8564
+      "total": 8565
     },
     "anilist": {
       "anilist_id": 202102,
@@ -366218,7 +366218,7 @@
         "percentage": 68
       },
       "average": "4.5",
-      "total": 33988
+      "total": 33989
     },
     "anilist": {
       "anilist_id": 155838,
@@ -368341,7 +368341,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 42115
+      "total": 42119
     },
     "anilist": {
       "anilist_id": 171038,
@@ -368704,7 +368704,7 @@
         "percentage": 62
       },
       "average": "4.4",
-      "total": 34229
+      "total": 34230
     },
     "anilist": {
       "anilist_id": 137909,
@@ -370472,7 +370472,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 46445
+      "total": 46446
     },
     "anilist": {
       "anilist_id": 152137,
@@ -370830,7 +370830,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 37837
+      "total": 37840
     },
     "anilist": {
       "anilist_id": 185993,
@@ -372936,7 +372936,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 48590
+      "total": 48592
     },
     "anilist": {
       "anilist_id": 20447,
@@ -373973,7 +373973,7 @@
       "3s": {
         "displayed": "566",
         "unit": "",
-        "percentage": 11
+        "percentage": 10
       },
       "4s": {
         "displayed": "759",
@@ -373986,7 +373986,7 @@
         "percentage": 56
       },
       "average": "3.9",
-      "total": 5659
+      "total": 5660
     },
     "anilist": {
       "anilist_id": 175124,
@@ -378082,7 +378082,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 16885
+      "total": 16890
     },
     "anilist": {
       "anilist_id": 169583,
@@ -380423,7 +380423,7 @@
       "1s": {
         "displayed": "603",
         "unit": "",
-        "percentage": 46
+        "percentage": 45
       },
       "2s": {
         "displayed": "46",
@@ -380441,12 +380441,12 @@
         "percentage": 4
       },
       "5s": {
-        "displayed": "599",
+        "displayed": "600",
         "unit": "",
         "percentage": 45
       },
       "average": "3.0",
-      "total": 1339
+      "total": 1340
     },
     "anilist": {
       "anilist_id": 21812,
@@ -381211,7 +381211,7 @@
         "percentage": 93
       },
       "average": "4.8",
-      "total": 889111
+      "total": 889132
     },
     "anilist": {
       "anilist_id": 21,
@@ -382254,7 +382254,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 11761
+      "total": 11762
     },
     "anilist": {
       "anilist_id": 147864,
@@ -382973,7 +382973,7 @@
         "percentage": 66
       },
       "average": "4.2",
-      "total": 4904
+      "total": 4905
     },
     "anilist": null
   },
@@ -384227,7 +384227,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "776",
+        "displayed": "777",
         "unit": "",
         "percentage": 15
       },
@@ -384252,7 +384252,7 @@
         "percentage": 57
       },
       "average": "4.0",
-      "total": 5288
+      "total": 5289
     },
     "anilist": {
       "anilist_id": 8769,
@@ -384900,9 +384900,9 @@
         "percentage": 3
       },
       "3s": {
-        "displayed": "386",
+        "displayed": "387",
         "unit": "",
-        "percentage": 8
+        "percentage": 9
       },
       "4s": {
         "displayed": "978",
@@ -384915,7 +384915,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 4834
+      "total": 4835
     },
     "anilist": {
       "anilist_id": 14749,
@@ -385230,7 +385230,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "371",
+        "displayed": "372",
         "unit": "",
         "percentage": 3
       },
@@ -385255,7 +385255,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 18089
+      "total": 18091
     },
     "anilist": {
       "anilist_id": 104464,
@@ -386333,7 +386333,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 46998
+      "total": 47002
     },
     "anilist": {
       "anilist_id": 150672,
@@ -388157,7 +388157,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 55830
+      "total": 55831
     },
     "anilist": {
       "anilist_id": 154459,
@@ -389190,7 +389190,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 39412
+      "total": 39415
     },
     "anilist": {
       "anilist_id": 853,
@@ -389560,12 +389560,12 @@
     },
     "rating": {
       "1s": {
-        "displayed": "919",
+        "displayed": "920",
         "unit": "",
         "percentage": 2
       },
       "2s": {
-        "displayed": "496",
+        "displayed": "498",
         "unit": "",
         "percentage": 1
       },
@@ -389580,12 +389580,12 @@
         "percentage": 5
       },
       "5s": {
-        "displayed": "78.7",
+        "displayed": "78.8",
         "unit": "K",
         "percentage": 93
       },
       "average": "4.9",
-      "total": 84754
+      "total": 84858
     },
     "anilist": {
       "anilist_id": 212888,
@@ -389942,7 +389942,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 160576
+      "total": 160579
     },
     "anilist": {
       "anilist_id": 20832,
@@ -390292,7 +390292,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 9105
+      "total": 9106
     },
     "anilist": {
       "anilist_id": 160515,
@@ -392499,7 +392499,7 @@
         "percentage": 83
       },
       "average": "4.8",
-      "total": 67505
+      "total": 67506
     },
     "anilist": {
       "anilist_id": 136707,
@@ -393546,7 +393546,7 @@
         "percentage": 65
       },
       "average": "4.3",
-      "total": 6544
+      "total": 6546
     },
     "anilist": {
       "anilist_id": 202985,
@@ -393895,7 +393895,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 35253
+      "total": 35255
     },
     "anilist": {
       "anilist_id": 183291,
@@ -394893,7 +394893,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "773",
+        "displayed": "774",
         "unit": "",
         "percentage": 10
       },
@@ -394918,7 +394918,7 @@
         "percentage": 50
       },
       "average": "4.0",
-      "total": 8292
+      "total": 8294
     },
     "anilist": {
       "anilist_id": 122441,
@@ -402762,7 +402762,7 @@
         "percentage": 2
       },
       "3s": {
-        "displayed": "359",
+        "displayed": "360",
         "unit": "",
         "percentage": 3
       },
@@ -402777,7 +402777,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 12746
+      "total": 12754
     },
     "anilist": {
       "anilist_id": 203490,
@@ -403119,7 +403119,7 @@
         "percentage": 66
       },
       "average": "4.1",
-      "total": 43093
+      "total": 43094
     },
     "anilist": {
       "anilist_id": 179965,
@@ -404534,7 +404534,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 33819
+      "total": 33821
     },
     "anilist": {
       "anilist_id": 101168,
@@ -406295,7 +406295,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 68990
+      "total": 68992
     },
     "anilist": {
       "anilist_id": 177506,
@@ -408024,12 +408024,12 @@
         "percentage": 17
       },
       "5s": {
-        "displayed": "755",
+        "displayed": "756",
         "unit": "",
         "percentage": 70
       },
       "average": "4.4",
-      "total": 1092
+      "total": 1093
     },
     "anilist": null
   },
@@ -410776,7 +410776,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 21740
+      "total": 21743
     },
     "anilist": {
       "anilist_id": 20807,
@@ -413127,7 +413127,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 43577
+      "total": 43578
     },
     "anilist": {
       "anilist_id": 163623,
@@ -413843,7 +413843,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 21305
+      "total": 21306
     },
     "anilist": {
       "anilist_id": 13601,
@@ -414219,7 +414219,7 @@
         "percentage": 78
       },
       "average": "4.5",
-      "total": 6672
+      "total": 6677
     },
     "anilist": {
       "anilist_id": 204011,
@@ -414564,7 +414564,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 19074
+      "total": 19076
     },
     "anilist": {
       "anilist_id": 9756,
@@ -421318,7 +421318,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 78557
+      "total": 78558
     },
     "anilist": {
       "anilist_id": 113717,
@@ -421690,7 +421690,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 121387
+      "total": 121391
     },
     "anilist": {
       "anilist_id": 199340,
@@ -422773,7 +422773,7 @@
         "percentage": 75
       },
       "average": "4.4",
-      "total": 89592
+      "total": 89595
     },
     "anilist": {
       "anilist_id": 169417,
@@ -423166,7 +423166,7 @@
         "percentage": 88
       },
       "average": "4.7",
-      "total": 278731
+      "total": 278747
     },
     "anilist": {
       "anilist_id": 21355,
@@ -423539,6 +423539,58 @@
     "slug_title": "reborn-as-a-space-mercenary-i-woke-up-piloting-the-strongest-starship",
     "last_public": "2026-12-13T14:00:00.000Z",
     "images": {
+      "poster_wide": [
+        [
+          {
+            "width": 320,
+            "height": 180,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
+          },
+          {
+            "width": 600,
+            "height": 338,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
+          },
+          {
+            "width": 640,
+            "height": 360,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
+          },
+          {
+            "width": 800,
+            "height": 450,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
+          },
+          {
+            "width": 1200,
+            "height": 675,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
+          },
+          {
+            "width": 1440,
+            "height": 810,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
+          },
+          {
+            "width": 1600,
+            "height": 900,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
+          }
+        ]
+      ],
       "poster_tall": [
         [
           {
@@ -423594,58 +423646,6 @@
             "height": 2340,
             "type": "poster_tall",
             "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/767e76ec8385e07eb8b8c58d11c21c32.png"
-          }
-        ]
-      ],
-      "poster_wide": [
-        [
-          {
-            "width": 320,
-            "height": 180,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
-          },
-          {
-            "width": 600,
-            "height": 338,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
-          },
-          {
-            "width": 640,
-            "height": 360,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
-          },
-          {
-            "width": 800,
-            "height": 450,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
-          },
-          {
-            "width": 1200,
-            "height": 675,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
-          },
-          {
-            "width": 1440,
-            "height": 810,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
-          },
-          {
-            "width": 1600,
-            "height": 900,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
-          },
-          {
-            "width": 1920,
-            "height": 1080,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/71dd5a2170d6c50abb6a8b3584d0e8c9.png"
           }
         ]
       ],
@@ -423769,29 +423769,29 @@
       "linked_guid": "",
       "availability_notes": "",
       "audio_locales": [
-        "ja-JP",
         "en-US",
-        "es-419",
-        "de-DE",
         "pt-BR",
-        "fr-FR"
+        "fr-FR",
+        "de-DE",
+        "es-419",
+        "ja-JP"
       ],
       "subtitle_locales": [
-        "de-DE",
-        "th-TH",
         "ar-SA",
-        "id-ID",
-        "ms-MY",
-        "it-IT",
-        "fr-FR",
-        "pt-BR",
-        "es-ES",
+        "zh-HK",
         "ru-RU",
+        "it-IT",
+        "ms-MY",
+        "fr-FR",
         "en-US",
-        "es-419",
         "pl-PL",
+        "th-TH",
+        "de-DE",
+        "id-ID",
+        "pt-BR",
         "zh-CN",
-        "zh-HK"
+        "es-419",
+        "es-ES"
       ],
       "series_launch_year": 2026,
       "tenant_categories": [
@@ -423819,7 +423819,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "672",
+        "displayed": "674",
         "unit": "",
         "percentage": 4
       },
@@ -423844,7 +423844,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 17132
+      "total": 17141
     },
     "anilist": {
       "anilist_id": 186541,
@@ -424226,7 +424226,7 @@
         "percentage": 57
       },
       "average": "3.9",
-      "total": 55694
+      "total": 55697
     },
     "anilist": {
       "anilist_id": 153360,
@@ -425983,7 +425983,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 3830
+      "total": 3831
     },
     "anilist": {
       "anilist_id": 207,
@@ -427733,7 +427733,7 @@
         "percentage": 63
       },
       "average": "4.1",
-      "total": 6272
+      "total": 6273
     },
     "anilist": {
       "anilist_id": 207809,
@@ -428464,7 +428464,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 36796
+      "total": 36800
     },
     "anilist": {
       "anilist_id": 137662,
@@ -429536,7 +429536,7 @@
         "percentage": 58
       },
       "average": "3.8",
-      "total": 173905
+      "total": 173907
     },
     "anilist": {
       "anilist_id": 113813,
@@ -429903,7 +429903,7 @@
         "percentage": 59
       },
       "average": "4.0",
-      "total": 3263
+      "total": 3264
     },
     "anilist": {
       "anilist_id": 124060,
@@ -431640,7 +431640,7 @@
         "percentage": 2
       },
       "3s": {
-        "displayed": "875",
+        "displayed": "876",
         "unit": "",
         "percentage": 5
       },
@@ -431655,7 +431655,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 19243
+      "total": 19244
     },
     "anilist": {
       "anilist_id": 201514,
@@ -435068,7 +435068,7 @@
         "percentage": 57
       },
       "average": "4.1",
-      "total": 20121
+      "total": 20122
     },
     "anilist": null
   },
@@ -435354,12 +435354,12 @@
         "percentage": 2
       },
       "2s": {
-        "displayed": "125",
+        "displayed": "128",
         "unit": "",
         "percentage": 1
       },
       "3s": {
-        "displayed": "376",
+        "displayed": "379",
         "unit": "",
         "percentage": 3
       },
@@ -435374,7 +435374,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 15082
+      "total": 15145
     },
     "anilist": {
       "anilist_id": 180894,
@@ -436064,7 +436064,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 22739
+      "total": 22742
     },
     "anilist": {
       "anilist_id": 158926,
@@ -436393,7 +436393,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 2559
+      "total": 2560
     },
     "anilist": {
       "anilist_id": 104461,
@@ -442289,12 +442289,12 @@
         "percentage": 7
       },
       "5s": {
-        "displayed": "70.3",
+        "displayed": "70.4",
         "unit": "K",
         "percentage": 90
       },
       "average": "4.8",
-      "total": 78564
+      "total": 78568
     },
     "anilist": {
       "anilist_id": 21613,
@@ -442629,7 +442629,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "243",
+        "displayed": "244",
         "unit": "",
         "percentage": 3
       },
@@ -442654,7 +442654,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 11080
+      "total": 11081
     },
     "anilist": {
       "anilist_id": 150972,
@@ -447477,7 +447477,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 32240
+      "total": 32241
     },
     "anilist": {
       "anilist_id": 205,
@@ -449566,7 +449566,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 72435
+      "total": 72441
     },
     "anilist": {
       "anilist_id": 146743,
@@ -449913,7 +449913,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 23675
+      "total": 23676
     },
     "anilist": {
       "anilist_id": 152682,
@@ -451594,7 +451594,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 23635
+      "total": 23636
     },
     "anilist": {
       "anilist_id": 98503,
@@ -455078,7 +455078,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 84598
+      "total": 84602
     },
     "anilist": {
       "anilist_id": 179966,
@@ -457503,7 +457503,7 @@
         "percentage": 49
       },
       "average": "3.8",
-      "total": 5548
+      "total": 5549
     },
     "anilist": {
       "anilist_id": 98603,
@@ -457854,7 +457854,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 8913
+      "total": 8914
     },
     "anilist": {
       "anilist_id": 168194,
@@ -458527,7 +458527,7 @@
         "percentage": 69
       },
       "average": "4.2",
-      "total": 12534
+      "total": 12535
     },
     "anilist": {
       "anilist_id": 163133,
@@ -459177,7 +459177,7 @@
         "percentage": 54
       },
       "average": "3.8",
-      "total": 2586
+      "total": 2587
     },
     "anilist": {
       "anilist_id": 102822,
@@ -459544,12 +459544,12 @@
         "percentage": 5
       },
       "5s": {
-        "displayed": "113.1",
+        "displayed": "113.2",
         "unit": "K",
         "percentage": 93
       },
       "average": "4.9",
-      "total": 122435
+      "total": 122442
     },
     "anilist": {
       "anilist_id": 167152,
@@ -460923,7 +460923,7 @@
         "percentage": 69
       },
       "average": "4.5",
-      "total": 6657
+      "total": 6659
     },
     "anilist": {
       "anilist_id": 112293,
@@ -462305,12 +462305,12 @@
         "percentage": 24
       },
       "5s": {
-        "displayed": "853",
+        "displayed": "854",
         "unit": "",
         "percentage": 58
       },
       "average": "4.2",
-      "total": 1487
+      "total": 1488
     },
     "anilist": {
       "anilist_id": 184997,
@@ -464415,7 +464415,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 211665
+      "total": 211673
     },
     "anilist": {
       "anilist_id": 151970,
@@ -465740,7 +465740,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 11407
+      "total": 11408
     },
     "anilist": {
       "anilist_id": 148076,
@@ -466430,7 +466430,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 13891
+      "total": 13893
     },
     "anilist": {
       "anilist_id": 180746,
@@ -467139,7 +467139,7 @@
         "percentage": 74
       },
       "average": "4.5",
-      "total": 76716
+      "total": 76721
     },
     "anilist": {
       "anilist_id": 127911,
@@ -469410,7 +469410,7 @@
         "percentage": 52
       },
       "average": "3.9",
-      "total": 37177
+      "total": 37178
     },
     "anilist": {
       "anilist_id": 145604,
@@ -474440,7 +474440,7 @@
         "percentage": 61
       },
       "average": "4.3",
-      "total": 10210
+      "total": 10212
     },
     "anilist": {
       "anilist_id": 109020,
@@ -476565,7 +476565,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 50719
+      "total": 50721
     },
     "anilist": {
       "anilist_id": 141911,
@@ -477237,7 +477237,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 3993
+      "total": 3994
     },
     "anilist": {
       "anilist_id": 100093,
@@ -477935,7 +477935,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 19144
+      "total": 19145
     },
     "anilist": {
       "anilist_id": 111428,
@@ -479319,7 +479319,7 @@
         "percentage": 96
       },
       "average": "4.9",
-      "total": 128112
+      "total": 128120
     },
     "anilist": {
       "anilist_id": 196187,
@@ -480331,12 +480331,12 @@
         "percentage": 10
       },
       "5s": {
-        "displayed": "27.7",
+        "displayed": "27.8",
         "unit": "K",
         "percentage": 86
       },
       "average": "4.8",
-      "total": 32366
+      "total": 32371
     },
     "anilist": {
       "anilist_id": 21058,
@@ -480691,7 +480691,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 8377
+      "total": 8379
     },
     "anilist": {
       "anilist_id": 196144,
@@ -481061,7 +481061,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 105495
+      "total": 105497
     },
     "anilist": {
       "anilist_id": 103632,
@@ -481421,7 +481421,7 @@
         "percentage": 74
       },
       "average": "4.4",
-      "total": 10522
+      "total": 10526
     },
     "anilist": {
       "anilist_id": 209219,
@@ -482452,7 +482452,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 13300
+      "total": 13301
     },
     "anilist": {
       "anilist_id": 185965,
@@ -482849,7 +482849,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 1100580
+      "total": 1100620
     },
     "anilist": {
       "anilist_id": 151807,
@@ -485538,7 +485538,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 51027
+      "total": 51034
     },
     "anilist": {
       "anilist_id": 3588,
@@ -489058,7 +489058,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 13877
+      "total": 13878
     },
     "anilist": {
       "anilist_id": 2966,
@@ -489415,7 +489415,7 @@
         "percentage": 1
       },
       "3s": {
-        "displayed": "885",
+        "displayed": "886",
         "unit": "",
         "percentage": 3
       },
@@ -489430,7 +489430,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 35997
+      "total": 35999
     },
     "anilist": {
       "anilist_id": 145728,
@@ -490204,7 +490204,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 448662
+      "total": 448664
     },
     "anilist": {
       "anilist_id": 140960,
@@ -490901,7 +490901,7 @@
         "percentage": 70
       },
       "average": "4.2",
-      "total": 1548
+      "total": 1550
     },
     "anilist": {
       "anilist_id": 110318,
@@ -491247,7 +491247,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 2389
+      "total": 2390
     },
     "anilist": {
       "anilist_id": 113950,
@@ -494052,7 +494052,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 20582
+      "total": 20586
     },
     "anilist": {
       "anilist_id": 9253,
@@ -497689,7 +497689,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 14621
+      "total": 14622
     },
     "anilist": {
       "anilist_id": 169927,
@@ -498352,7 +498352,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "81",
+        "displayed": "82",
         "unit": "",
         "percentage": 13
       },
@@ -498377,7 +498377,7 @@
         "percentage": 70
       },
       "average": "4.2",
-      "total": 631
+      "total": 632
     },
     "anilist": {
       "anilist_id": 187316,
@@ -499751,7 +499751,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 3417
+      "total": 3418
     },
     "anilist": {
       "anilist_id": 166442,
@@ -501155,7 +501155,7 @@
         "percentage": 68
       },
       "average": "4.3",
-      "total": 1963
+      "total": 1964
     },
     "anilist": {
       "anilist_id": 200294,
@@ -501822,7 +501822,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "184",
+        "displayed": "185",
         "unit": "",
         "percentage": 8
       },
@@ -501847,7 +501847,7 @@
         "percentage": 87
       },
       "average": "4.6",
-      "total": 2460
+      "total": 2461
     },
     "anilist": {
       "anilist_id": 117012,
@@ -502877,7 +502877,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 4848
+      "total": 4850
     },
     "anilist": {
       "anilist_id": 11757,
@@ -503239,7 +503239,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 142784
+      "total": 142798
     },
     "anilist": {
       "anilist_id": 11757,
@@ -503566,7 +503566,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "770",
+        "displayed": "771",
         "unit": "",
         "percentage": 4
       },
@@ -503591,7 +503591,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 19442
+      "total": 19444
     },
     "anilist": {
       "anilist_id": 100183,
@@ -505998,7 +505998,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "935",
+        "displayed": "934",
         "unit": "",
         "percentage": 2
       },
@@ -506023,7 +506023,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 79893
+      "total": 79903
     },
     "anilist": {
       "anilist_id": 185407,
@@ -508103,7 +508103,7 @@
         "percentage": 62
       },
       "average": "4.1",
-      "total": 47793
+      "total": 47794
     },
     "anilist": {
       "anilist_id": 160389,
@@ -509457,7 +509457,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 41791
+      "total": 41793
     },
     "anilist": {
       "anilist_id": 178005,
@@ -514106,7 +514106,7 @@
         "percentage": 60
       },
       "average": "4.2",
-      "total": 5295
+      "total": 5296
     },
     "anilist": {
       "anilist_id": 20629,
@@ -515058,12 +515058,12 @@
         "percentage": 18
       },
       "5s": {
-        "displayed": "42",
+        "displayed": "43",
         "unit": "",
         "percentage": 46
       },
       "average": "3.6",
-      "total": 93
+      "total": 94
     },
     "anilist": {
       "anilist_id": 2337,
@@ -515797,7 +515797,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 386670
+      "total": 386692
     },
     "anilist": {
       "anilist_id": 101280,
@@ -516182,7 +516182,7 @@
         "percentage": 85
       },
       "average": "4.6",
-      "total": 94506
+      "total": 94510
     },
     "anilist": {
       "anilist_id": 162694,
@@ -516539,7 +516539,7 @@
         "percentage": 63
       },
       "average": "4.4",
-      "total": 49274
+      "total": 49275
     },
     "anilist": {
       "anilist_id": 106319,
@@ -517268,7 +517268,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 74942
+      "total": 74943
     },
     "anilist": {
       "anilist_id": 98436,
@@ -517645,7 +517645,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 135745
+      "total": 135747
     },
     "anilist": {
       "anilist_id": 143338,
@@ -518259,7 +518259,7 @@
         "percentage": 97
       },
       "average": "4.9",
-      "total": 468884
+      "total": 468912
     },
     "anilist": {
       "anilist_id": 161645,
@@ -518969,7 +518969,7 @@
         "percentage": 81
       },
       "average": "4.6",
-      "total": 101471
+      "total": 101473
     },
     "anilist": {
       "anilist_id": 153332,
@@ -519667,7 +519667,7 @@
         "percentage": 57
       },
       "average": "4.2",
-      "total": 25038
+      "total": 25040
     },
     "anilist": {
       "anilist_id": 188487,
@@ -521056,7 +521056,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 74003
+      "total": 74004
     },
     "anilist": {
       "anilist_id": 175872,
@@ -521417,7 +521417,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 34441
+      "total": 34442
     },
     "anilist": null
   },
@@ -523097,7 +523097,7 @@
         "percentage": 62
       },
       "average": "4.2",
-      "total": 8806
+      "total": 8809
     },
     "anilist": {
       "anilist_id": 196974,
@@ -523437,17 +523437,17 @@
         "percentage": 5
       },
       "2s": {
-        "displayed": "230",
+        "displayed": "231",
         "unit": "",
         "percentage": 4
       },
       "3s": {
-        "displayed": "384",
+        "displayed": "383",
         "unit": "",
         "percentage": 6
       },
       "4s": {
-        "displayed": "595",
+        "displayed": "596",
         "unit": "",
         "percentage": 9
       },
@@ -523457,7 +523457,7 @@
         "percentage": 79
       },
       "average": "4.5",
-      "total": 7061
+      "total": 7062
     },
     "anilist": {
       "anilist_id": 209502,
@@ -524485,7 +524485,7 @@
         "percentage": 66
       },
       "average": "4.3",
-      "total": 37053
+      "total": 37057
     },
     "anilist": {
       "anilist_id": 180292,
@@ -525563,7 +525563,7 @@
         "percentage": 68
       },
       "average": "4.4",
-      "total": 21512
+      "total": 21513
     },
     "anilist": {
       "anilist_id": 174914,
@@ -526960,7 +526960,7 @@
         "percentage": 78
       },
       "average": "4.5",
-      "total": 9972
+      "total": 9973
     },
     "anilist": {
       "anilist_id": 194742,
@@ -527318,7 +527318,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 19237
+      "total": 19238
     },
     "anilist": {
       "anilist_id": 167146,
@@ -527683,7 +527683,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 20598
+      "total": 20599
     },
     "anilist": {
       "anilist_id": 128712,
@@ -528052,7 +528052,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 48319
+      "total": 48320
     },
     "anilist": {
       "anilist_id": 15809,
@@ -528752,12 +528752,12 @@
         "percentage": 13
       },
       "5s": {
-        "displayed": "28.8",
+        "displayed": "28.9",
         "unit": "K",
         "percentage": 76
       },
       "average": "4.5",
-      "total": 38023
+      "total": 38025
     },
     "anilist": {
       "anilist_id": 164299,
@@ -530091,7 +530091,7 @@
         "percentage": 2
       },
       "3s": {
-        "displayed": "851",
+        "displayed": "852",
         "unit": "",
         "percentage": 7
       },
@@ -530106,7 +530106,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 14070
+      "total": 14072
     },
     "anilist": {
       "anilist_id": 208225,
@@ -531552,12 +531552,12 @@
         "percentage": 10
       },
       "5s": {
-        "displayed": "57",
+        "displayed": "57.1",
         "unit": "K",
         "percentage": 77
       },
       "average": "4.5",
-      "total": 74362
+      "total": 74391
     },
     "anilist": {
       "anilist_id": 180136,
@@ -532284,7 +532284,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 68439
+      "total": 68440
     },
     "anilist": {
       "anilist_id": 132473,
@@ -532633,7 +532633,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 32528
+      "total": 32530
     },
     "anilist": {
       "anilist_id": 165530,
@@ -533327,7 +533327,7 @@
         "percentage": 60
       },
       "average": "4.2",
-      "total": 2531
+      "total": 2532
     },
     "anilist": {
       "anilist_id": 197868,
@@ -533686,7 +533686,7 @@
         "percentage": 67
       },
       "average": "4.3",
-      "total": 27700
+      "total": 27702
     },
     "anilist": {
       "anilist_id": 164244,
@@ -534034,7 +534034,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 24633
+      "total": 24635
     },
     "anilist": {
       "anilist_id": 196218,
@@ -534388,7 +534388,7 @@
         "percentage": 55
       },
       "average": "4.0",
-      "total": 56039
+      "total": 56040
     },
     "anilist": {
       "anilist_id": 129068,
@@ -534751,7 +534751,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 31019
+      "total": 31021
     },
     "anilist": {
       "anilist_id": 10620,
@@ -536158,7 +536158,7 @@
         "percentage": 84
       },
       "average": "4.8",
-      "total": 42152
+      "total": 42154
     },
     "anilist": {
       "anilist_id": 129190,
@@ -536505,7 +536505,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 12313
+      "total": 12314
     },
     "anilist": {
       "anilist_id": 130550,
@@ -536847,7 +536847,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 30938
+      "total": 30939
     },
     "anilist": {
       "anilist_id": 160188,
@@ -537873,7 +537873,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 38368
+      "total": 38370
     },
     "anilist": {
       "anilist_id": 182060,
@@ -538230,7 +538230,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 74513
+      "total": 74515
     },
     "anilist": {
       "anilist_id": 155418,
@@ -538966,7 +538966,7 @@
         "percentage": 63
       },
       "average": "4.3",
-      "total": 67627
+      "total": 67629
     },
     "anilist": {
       "anilist_id": 130586,
@@ -540713,7 +540713,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 49675
+      "total": 49676
     },
     "anilist": {
       "anilist_id": 118375,
@@ -541401,7 +541401,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 12115
+      "total": 12116
     },
     "anilist": {
       "anilist_id": 183270,
@@ -542778,7 +542778,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 47711
+      "total": 47717
     },
     "anilist": {
       "anilist_id": 151252,
@@ -543143,7 +543143,7 @@
         "percentage": 68
       },
       "average": "4.4",
-      "total": 62994
+      "total": 62997
     },
     "anilist": {
       "anilist_id": 148116,
@@ -546877,7 +546877,7 @@
         "percentage": 82
       },
       "average": "4.6",
-      "total": 12557
+      "total": 12559
     },
     "anilist": {
       "anilist_id": 185039,
@@ -548540,7 +548540,7 @@
         "percentage": 5
       },
       "4s": {
-        "displayed": "985",
+        "displayed": "986",
         "unit": "",
         "percentage": 10
       },
@@ -548550,7 +548550,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 10221
+      "total": 10224
     },
     "anilist": {
       "anilist_id": 98861,
@@ -549268,7 +549268,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 17503
+      "total": 17505
     },
     "anilist": {
       "anilist_id": 189987,
@@ -549619,7 +549619,7 @@
         "percentage": 6
       },
       "2s": {
-        "displayed": "976",
+        "displayed": "977",
         "unit": "",
         "percentage": 4
       },
@@ -549634,12 +549634,12 @@
         "percentage": 8
       },
       "5s": {
-        "displayed": "22.1",
+        "displayed": "22.2",
         "unit": "K",
         "percentage": 79
       },
       "average": "4.5",
-      "total": 28081
+      "total": 28098
     },
     "anilist": {
       "anilist_id": 207329,
@@ -550991,7 +550991,7 @@
         "percentage": 8
       },
       "3s": {
-        "displayed": "635",
+        "displayed": "636",
         "unit": "",
         "percentage": 15
       },
@@ -551006,7 +551006,7 @@
         "percentage": 49
       },
       "average": "3.9",
-      "total": 4408
+      "total": 4409
     },
     "anilist": {
       "anilist_id": 130696,
@@ -552050,7 +552050,7 @@
         "percentage": 70
       },
       "average": "4.4",
-      "total": 1937
+      "total": 1938
     },
     "anilist": {
       "anilist_id": 146962,
@@ -552727,7 +552727,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "810",
+        "displayed": "811",
         "unit": "",
         "percentage": 4
       },
@@ -552752,7 +552752,7 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 20918
+      "total": 20919
     },
     "anilist": {
       "anilist_id": 170938,
@@ -554515,7 +554515,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 19841
+      "total": 19842
     },
     "anilist": {
       "anilist_id": 101972,
@@ -556632,7 +556632,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 95216
+      "total": 95219
     },
     "anilist": {
       "anilist_id": 130590,
@@ -556987,7 +556987,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 7157
+      "total": 7158
     },
     "anilist": {
       "anilist_id": 21643,
@@ -557328,7 +557328,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 45878
+      "total": 45879
     },
     "anilist": null
   },
@@ -558272,7 +558272,7 @@
         "percentage": 8
       },
       "4s": {
-        "displayed": "7",
+        "displayed": "7.1",
         "unit": "K",
         "percentage": 17
       },
@@ -558282,7 +558282,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 42988
+      "total": 42992
     },
     "anilist": {
       "anilist_id": 170890,
@@ -558977,7 +558977,7 @@
         "percentage": 65
       },
       "average": "4.4",
-      "total": 16370
+      "total": 16374
     },
     "anilist": {
       "anilist_id": 196219,
@@ -559319,7 +559319,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 38966
+      "total": 38972
     },
     "anilist": {
       "anilist_id": 194219,
@@ -560014,7 +560014,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 99694
+      "total": 99698
     },
     "anilist": {
       "anilist_id": 163292,
@@ -561757,7 +561757,7 @@
         "percentage": 76
       },
       "average": "4.4",
-      "total": 2286
+      "total": 2287
     },
     "anilist": {
       "anilist_id": 11371,
@@ -562417,7 +562417,7 @@
         "percentage": 65
       },
       "average": "4.4",
-      "total": 70287
+      "total": 70288
     },
     "anilist": {
       "anilist_id": 101759,
@@ -562776,7 +562776,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 117347
+      "total": 117351
     },
     "anilist": {
       "anilist_id": 103572,
@@ -563146,7 +563146,7 @@
         "percentage": 55
       },
       "average": "3.9",
-      "total": 19946
+      "total": 19947
     },
     "anilist": {
       "anilist_id": 180052,
@@ -563922,7 +563922,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 76792
+      "total": 76794
     },
     "anilist": {
       "anilist_id": 144553,
@@ -564310,7 +564310,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 225144
+      "total": 225145
     },
     "anilist": {
       "anilist_id": 99263,
@@ -565004,7 +565004,7 @@
         "percentage": 58
       },
       "average": "4.2",
-      "total": 1888
+      "total": 1890
     },
     "anilist": {
       "anilist_id": 5940,
@@ -565354,7 +565354,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 52800
+      "total": 52801
     },
     "anilist": {
       "anilist_id": 123802,
@@ -565713,7 +565713,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 39730
+      "total": 39733
     },
     "anilist": {
       "anilist_id": 174802,
@@ -566077,7 +566077,7 @@
         "percentage": 55
       },
       "average": "4.1",
-      "total": 14844
+      "total": 14845
     },
     "anilist": {
       "anilist_id": 186561,
@@ -566785,7 +566785,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 26695
+      "total": 26696
     },
     "anilist": {
       "anilist_id": 116741,
@@ -567488,7 +567488,7 @@
         "percentage": 50
       },
       "average": "3.9",
-      "total": 17554
+      "total": 17555
     },
     "anilist": {
       "anilist_id": 200769,
@@ -567839,7 +567839,7 @@
         "percentage": 61
       },
       "average": "4.3",
-      "total": 39413
+      "total": 39415
     },
     "anilist": {
       "anilist_id": 173584,
@@ -571761,7 +571761,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 98386
+      "total": 98389
     },
     "anilist": {
       "anilist_id": 147642,
@@ -572123,12 +572123,12 @@
         "percentage": 12
       },
       "5s": {
-        "displayed": "4.8",
+        "displayed": "4.9",
         "unit": "K",
         "percentage": 79
       },
       "average": "4.6",
-      "total": 6182
+      "total": 6183
     },
     "anilist": {
       "anilist_id": 118103,
@@ -572465,7 +572465,7 @@
       "1s": {
         "displayed": "194",
         "unit": "",
-        "percentage": 4
+        "percentage": 3
       },
       "2s": {
         "displayed": "113",
@@ -572478,7 +572478,7 @@
         "percentage": 5
       },
       "4s": {
-        "displayed": "486",
+        "displayed": "489",
         "unit": "",
         "percentage": 8
       },
@@ -572488,7 +572488,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 6462
+      "total": 6469
     },
     "anilist": {
       "anilist_id": 195571,
@@ -572830,7 +572830,7 @@
         "percentage": 60
       },
       "average": "4.2",
-      "total": 22841
+      "total": 22843
     },
     "anilist": {
       "anilist_id": 197715,
@@ -573183,7 +573183,7 @@
         "percentage": 60
       },
       "average": "4.2",
-      "total": 22460
+      "total": 22464
     },
     "anilist": {
       "anilist_id": 195518,
@@ -573555,7 +573555,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 39183
+      "total": 39187
     },
     "anilist": {
       "anilist_id": 182483,
@@ -573908,7 +573908,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 104361
+      "total": 104367
     },
     "anilist": {
       "anilist_id": 186052,
@@ -574269,7 +574269,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 54511
+      "total": 54513
     },
     "anilist": {
       "anilist_id": 156891,
@@ -576384,7 +576384,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 125063
+      "total": 125073
     },
     "anilist": {
       "anilist_id": 129898,
@@ -576731,7 +576731,7 @@
         "percentage": 51
       },
       "average": "3.9",
-      "total": 17287
+      "total": 17289
     },
     "anilist": {
       "anilist_id": 198409,
@@ -577082,7 +577082,7 @@
         "percentage": 82
       },
       "average": "4.6",
-      "total": 8962
+      "total": 8967
     },
     "anilist": {
       "anilist_id": 211778,
@@ -577437,7 +577437,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 137795
+      "total": 137800
     },
     "anilist": {
       "anilist_id": 137908,
@@ -578809,7 +578809,7 @@
         "percentage": 62
       },
       "average": "4.3",
-      "total": 24319
+      "total": 24320
     },
     "anilist": {
       "anilist_id": 195515,
@@ -580832,7 +580832,7 @@
         "percentage": 3
       },
       "4s": {
-        "displayed": "916",
+        "displayed": "917",
         "unit": "",
         "percentage": 11
       },
@@ -580842,7 +580842,7 @@
         "percentage": 84
       },
       "average": "4.8",
-      "total": 8389
+      "total": 8391
     },
     "anilist": {
       "anilist_id": 122348,
@@ -581196,7 +581196,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 48424
+      "total": 48432
     },
     "anilist": {
       "anilist_id": 188139,
@@ -583581,7 +583581,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 89678
+      "total": 89681
     },
     "anilist": {
       "anilist_id": 156092,
@@ -585594,7 +585594,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 53783
+      "total": 53786
     },
     "anilist": {
       "anilist_id": 108463,
@@ -586692,7 +586692,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 110092
+      "total": 110097
     },
     "anilist": {
       "anilist_id": 20605,
@@ -588163,7 +588163,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 37102
+      "total": 37110
     },
     "anilist": {
       "anilist_id": 184356,
@@ -588538,7 +588538,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 134150
+      "total": 134151
     },
     "anilist": {
       "anilist_id": 151806,
@@ -589593,7 +589593,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 2843
+      "total": 2844
     },
     "anilist": {
       "anilist_id": 146867,
@@ -589966,7 +589966,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 83749
+      "total": 83753
     },
     "anilist": {
       "anilist_id": 116267,
@@ -591326,7 +591326,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 60918
+      "total": 60934
     },
     "anilist": {
       "anilist_id": 177474,
@@ -592753,7 +592753,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 132903
+      "total": 132904
     },
     "anilist": {
       "anilist_id": 115230,
@@ -593116,7 +593116,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 6315
+      "total": 6316
     },
     "anilist": {
       "anilist_id": 155657,
@@ -593797,7 +593797,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 125151
+      "total": 125152
     },
     "anilist": {
       "anilist_id": 142074,
@@ -594504,7 +594504,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "202",
+        "displayed": "203",
         "unit": "",
         "percentage": 1
       },
@@ -594529,7 +594529,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 21489
+      "total": 21490
     },
     "anilist": {
       "anilist_id": 6,
@@ -595628,7 +595628,7 @@
         "percentage": 6
       },
       "4s": {
-        "displayed": "601",
+        "displayed": "602",
         "unit": "",
         "percentage": 17
       },
@@ -595638,7 +595638,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 3679
+      "total": 3680
     },
     "anilist": {
       "anilist_id": 27,
@@ -596705,7 +596705,7 @@
         "percentage": 66
       },
       "average": "4.3",
-      "total": 24169
+      "total": 24171
     },
     "anilist": {
       "anilist_id": 152184,
@@ -598102,7 +598102,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 209866
+      "total": 209876
     },
     "anilist": {
       "anilist_id": 125206,
@@ -599129,7 +599129,7 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 5624
+      "total": 5625
     },
     "anilist": {
       "anilist_id": 162785,
@@ -599835,7 +599835,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 20942
+      "total": 20943
     },
     "anilist": {
       "anilist_id": 187942,
@@ -600536,12 +600536,12 @@
         "percentage": 8
       },
       "5s": {
-        "displayed": "31.1",
+        "displayed": "31.2",
         "unit": "K",
         "percentage": 77
       },
       "average": "4.3",
-      "total": 40891
+      "total": 40893
     },
     "anilist": {
       "anilist_id": 166700,
@@ -602283,7 +602283,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 28609
+      "total": 28610
     },
     "anilist": {
       "anilist_id": 164172,
@@ -603676,7 +603676,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 15374
+      "total": 15375
     },
     "anilist": {
       "anilist_id": 98514,
@@ -608809,7 +608809,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 45949
+      "total": 45953
     },
     "anilist": {
       "anilist_id": 115113,
@@ -611896,7 +611896,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "297",
+        "displayed": "298",
         "unit": "",
         "percentage": 22
       },
@@ -611916,12 +611916,12 @@
         "percentage": 14
       },
       "5s": {
-        "displayed": "626",
+        "displayed": "628",
         "unit": "",
         "percentage": 45
       },
       "average": "3.5",
-      "total": 1403
+      "total": 1406
     },
     "anilist": {
       "anilist_id": 209562,
@@ -612264,7 +612264,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 9612
+      "total": 9614
     },
     "anilist": {
       "anilist_id": 198709,
@@ -612601,7 +612601,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 57729
+      "total": 57730
     },
     "anilist": {
       "anilist_id": 163076,
@@ -613009,7 +613009,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 141886
+      "total": 141891
     },
     "anilist": {
       "anilist_id": 101348,
@@ -619219,7 +619219,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 6363
+      "total": 6364
     },
     "anilist": {
       "anilist_id": 194028,
@@ -619581,7 +619581,7 @@
         "percentage": 73
       },
       "average": "4.4",
-      "total": 33451
+      "total": 33456
     },
     "anilist": {
       "anilist_id": 169420,
@@ -620946,7 +620946,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 14282
+      "total": 14283
     },
     "anilist": {
       "anilist_id": 103900,
@@ -623388,7 +623388,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 24000
+      "total": 24002
     },
     "anilist": {
       "anilist_id": 185544,
@@ -625998,7 +625998,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 95792
+      "total": 95795
     },
     "anilist": {
       "anilist_id": 151847,
@@ -626368,7 +626368,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 163545
+      "total": 163546
     },
     "anilist": {
       "anilist_id": 163270,
@@ -627101,7 +627101,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 197800
+      "total": 197809
     },
     "anilist": {
       "anilist_id": 174576,
@@ -627804,12 +627804,12 @@
         "percentage": 5
       },
       "5s": {
-        "displayed": "106.9",
+        "displayed": "107",
         "unit": "K",
         "percentage": 93
       },
       "average": "4.9",
-      "total": 115812
+      "total": 115822
     },
     "anilist": {
       "anilist_id": 147105,
@@ -630643,7 +630643,7 @@
         "percentage": 75
       },
       "average": "4.3",
-      "total": 23784
+      "total": 23789
     },
     "anilist": {
       "anilist_id": 186161,
@@ -631315,7 +631315,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "83",
+        "displayed": "84",
         "unit": "",
         "percentage": 2
       },
@@ -631340,7 +631340,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 4546
+      "total": 4547
     },
     "anilist": {
       "anilist_id": 202,
@@ -631715,7 +631715,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 22466
+      "total": 22467
     },
     "anilist": {
       "anilist_id": 124845,
@@ -637521,7 +637521,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 64000
+      "total": 64007
     },
     "anilist": null
   },
@@ -637816,7 +637816,7 @@
         "percentage": 2
       },
       "2s": {
-        "displayed": "429",
+        "displayed": "428",
         "unit": "",
         "percentage": 2
       },
@@ -640867,7 +640867,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 61604
+      "total": 61606
     },
     "anilist": {
       "anilist_id": 20770,
@@ -642255,7 +642255,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 95768
+      "total": 95773
     },
     "anilist": {
       "anilist_id": 184951,
@@ -643309,7 +643309,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 33060
+      "total": 33062
     },
     "anilist": {
       "anilist_id": 172190,
@@ -644330,12 +644330,12 @@
         "percentage": 2
       },
       "3s": {
-        "displayed": "237",
+        "displayed": "238",
         "unit": "",
         "percentage": 5
       },
       "4s": {
-        "displayed": "658",
+        "displayed": "659",
         "unit": "",
         "percentage": 12
       },
@@ -644345,7 +644345,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 5797
+      "total": 5800
     },
     "anilist": {
       "anilist_id": 128757,
@@ -644693,7 +644693,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 103974
+      "total": 103978
     },
     "anilist": {
       "anilist_id": 20665,
@@ -646005,7 +646005,7 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 20007
+      "total": 20008
     },
     "anilist": {
       "anilist_id": 550,
@@ -648746,7 +648746,7 @@
         "percentage": 64
       },
       "average": "4.2",
-      "total": 7577
+      "total": 7578
     },
     "anilist": {
       "anilist_id": 149028,
@@ -650863,7 +650863,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 41559
+      "total": 41562
     },
     "anilist": {
       "anilist_id": 176273,
@@ -651236,7 +651236,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 101553
+      "total": 101556
     },
     "anilist": {
       "anilist_id": 159831,

@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-20T01:08:34.165975",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1890,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 5
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00384003",
+      "title": "Magical Explorer",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00385867",
+      "title": "Magic Repo Man: Dumped by My Party, I’ll Cash In With a Cute Support Fairy to Become the Strongest!",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00365619",
+      "title": "VERTEX FORCE",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00371633",
+      "title": "A Tale of the Secret Saint",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00384007",
+      "title": "Romelia War Chronicle",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

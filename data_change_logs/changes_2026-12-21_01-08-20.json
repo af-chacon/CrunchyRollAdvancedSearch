@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-21T01:08:20.140772",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1890,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 1
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00385445",
+      "title": "Uncle's Obsession with Cute Things",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

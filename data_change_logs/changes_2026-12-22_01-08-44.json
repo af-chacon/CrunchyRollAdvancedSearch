@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-22T01:08:44.600157",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1890,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 2
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00378072",
+      "title": "Hello, I am a Witch and my Crush Wants me to Make a Love Potion!",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00384010",
+      "title": "So What's Wrong with Getting Reborn as a Goblin?",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

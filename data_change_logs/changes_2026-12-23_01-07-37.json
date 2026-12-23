@@ -1,0 +1,44 @@
+{
+  "timestamp": "2026-12-23T01:07:37.616278",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1890,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 5
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00384013",
+      "title": "Super Psychic Policeman Chojo",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GG5H5XQK4",
+      "title": "CHIBI MARUKO-CHAN",
+      "old_status": "FINISHED",
+      "new_status": "RELEASING"
+    },
+    {
+      "id": "GT00384014",
+      "title": "The Cold Sato-san is Only Sweet to Me",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00384016",
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00383997",
+      "title": "DARK MACHINE THE ANIMATION",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

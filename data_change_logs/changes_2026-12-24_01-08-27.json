@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-24T01:08:27.546583",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1890,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 2
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00385792",
+      "title": "Dandivine",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00384009",
+      "title": "The World's Strongest Witch",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

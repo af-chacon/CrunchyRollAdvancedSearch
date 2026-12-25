@@ -629,12 +629,12 @@
         "percentage": 4
       },
       "3s": {
-        "displayed": "200",
+        "displayed": "201",
         "unit": "",
         "percentage": 7
       },
       "4s": {
-        "displayed": "444",
+        "displayed": "443",
         "unit": "",
         "percentage": 15
       },
@@ -644,7 +644,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 3144
+      "total": 3145
     },
     "anilist": {
       "anilist_id": 199007,
@@ -2688,7 +2688,7 @@
         "percentage": 7
       },
       "2s": {
-        "displayed": "125",
+        "displayed": "126",
         "unit": "",
         "percentage": 4
       },
@@ -2708,7 +2708,7 @@
         "percentage": 51
       },
       "average": "4.1",
-      "total": 3195
+      "total": 3196
     },
     "anilist": {
       "anilist_id": 113231,
@@ -3421,7 +3421,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 116949
+      "total": 116951
     },
     "anilist": {
       "anilist_id": 168374,
@@ -3802,7 +3802,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 141761
+      "total": 141765
     },
     "anilist": {
       "anilist_id": 116589,
@@ -6956,7 +6956,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 72103
+      "total": 72106
     },
     "anilist": {
       "anilist_id": 132052,
@@ -8341,7 +8341,7 @@
         "percentage": 57
       },
       "average": "4.1",
-      "total": 38700
+      "total": 38702
     },
     "anilist": {
       "anilist_id": 187663,
@@ -11743,7 +11743,7 @@
         "percentage": 51
       },
       "average": "4.0",
-      "total": 21339
+      "total": 21340
     },
     "anilist": {
       "anilist_id": 172416,
@@ -12424,7 +12424,7 @@
         "percentage": 59
       },
       "average": "4.2",
-      "total": 27660
+      "total": 27661
     },
     "anilist": {
       "anilist_id": 161364,
@@ -12776,7 +12776,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 71995
+      "total": 72006
     },
     "anilist": {
       "anilist_id": 163142,
@@ -13510,7 +13510,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 139628
+      "total": 139630
     },
     "anilist": {
       "anilist_id": 166794,
@@ -13800,21 +13800,21 @@
         "th-TH"
       ],
       "subtitle_locales": [
-        "es-419",
-        "zh-CN",
-        "id-ID",
-        "en-US",
-        "ms-MY",
-        "de-DE",
-        "th-TH",
-        "fr-FR",
-        "zh-HK",
-        "it-IT",
-        "es-ES",
-        "ru-RU",
-        "ar-SA",
         "vi-VN",
-        "pt-BR"
+        "zh-CN",
+        "fr-FR",
+        "ms-MY",
+        "es-ES",
+        "en-US",
+        "id-ID",
+        "ar-SA",
+        "zh-HK",
+        "th-TH",
+        "it-IT",
+        "ru-RU",
+        "de-DE",
+        "pt-BR",
+        "es-419"
       ],
       "series_launch_year": 2026,
       "tenant_categories": [
@@ -13862,7 +13862,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 12828
+      "total": 12831
     },
     "anilist": {
       "anilist_id": 187402,
@@ -14583,7 +14583,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 36358
+      "total": 36360
     },
     "anilist": {
       "anilist_id": 180523,
@@ -16888,7 +16888,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 6464
+      "total": 6465
     },
     "anilist": {
       "anilist_id": 21360,
@@ -17234,7 +17234,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 15780
+      "total": 15781
     },
     "anilist": {
       "anilist_id": 18689,
@@ -24166,7 +24166,7 @@
         "percentage": 74
       },
       "average": "4.6",
-      "total": 50125
+      "total": 50129
     },
     "anilist": {
       "anilist_id": 21700,
@@ -25240,7 +25240,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 21272
+      "total": 21273
     },
     "anilist": {
       "anilist_id": 116566,
@@ -28377,7 +28377,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 167568
+      "total": 167570
     },
     "anilist": {
       "anilist_id": 162804,
@@ -28736,7 +28736,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 57696
+      "total": 57698
     },
     "anilist": {
       "anilist_id": 154391,
@@ -30138,7 +30138,7 @@
         "percentage": 58
       },
       "average": "4.1",
-      "total": 17064
+      "total": 17065
     },
     "anilist": {
       "anilist_id": 192261,
@@ -30497,7 +30497,7 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 69731
+      "total": 69732
     },
     "anilist": {
       "anilist_id": 156023,
@@ -30866,7 +30866,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 32837
+      "total": 32841
     },
     "anilist": null
   },
@@ -31850,7 +31850,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 25801
+      "total": 25803
     },
     "anilist": {
       "anilist_id": 6547,
@@ -36578,7 +36578,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 33546
+      "total": 33547
     },
     "anilist": {
       "anilist_id": 11111,
@@ -37986,7 +37986,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 62491
+      "total": 62494
     },
     "anilist": {
       "anilist_id": 134732,
@@ -38992,7 +38992,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 44260
+      "total": 44261
     },
     "anilist": {
       "anilist_id": 178433,
@@ -41762,7 +41762,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 107466
+      "total": 107470
     },
     "anilist": {
       "anilist_id": 100668,
@@ -43856,7 +43856,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 69376
+      "total": 69382
     },
     "anilist": {
       "anilist_id": 164702,
@@ -44908,7 +44908,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 13705
+      "total": 13706
     },
     "anilist": {
       "anilist_id": 101001,
@@ -48148,7 +48148,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 622421
+      "total": 622435
     },
     "anilist": {
       "anilist_id": 16498,
@@ -48718,7 +48718,7 @@
         "percentage": 6
       },
       "2s": {
-        "displayed": "119",
+        "displayed": "120",
         "unit": "",
         "percentage": 2
       },
@@ -48738,7 +48738,7 @@
         "percentage": 78
       },
       "average": "4.5",
-      "total": 6940
+      "total": 6941
     },
     "anilist": {
       "anilist_id": 21281,
@@ -54220,7 +54220,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 70435
+      "total": 70437
     },
     "anilist": {
       "anilist_id": 126213,
@@ -54577,7 +54577,7 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 23363
+      "total": 23364
     },
     "anilist": {
       "anilist_id": 155890,
@@ -58760,7 +58760,7 @@
         "percentage": 63
       },
       "average": "4.1",
-      "total": 40222
+      "total": 40223
     },
     "anilist": {
       "anilist_id": 21560,
@@ -59124,7 +59124,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 96959
+      "total": 96961
     },
     "anilist": {
       "anilist_id": 156039,
@@ -59468,7 +59468,7 @@
         "percentage": 3
       },
       "2s": {
-        "displayed": "220",
+        "displayed": "221",
         "unit": "",
         "percentage": 1
       },
@@ -59488,7 +59488,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 39241
+      "total": 39242
     },
     "anilist": {
       "anilist_id": 155011,
@@ -59853,7 +59853,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 35692
+      "total": 35693
     },
     "anilist": {
       "anilist_id": 179879,
@@ -61271,7 +61271,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 48288
+      "total": 48293
     },
     "anilist": {
       "anilist_id": 4898,
@@ -62011,7 +62011,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 418029
+      "total": 418050
     },
     "anilist": {
       "anilist_id": 97940,
@@ -62729,7 +62729,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 90622
+      "total": 90624
     },
     "anilist": {
       "anilist_id": 145260,
@@ -63105,7 +63105,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 50264
+      "total": 50266
     },
     "anilist": {
       "anilist_id": 187538,
@@ -65185,7 +65185,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 74860
+      "total": 74861
     },
     "anilist": {
       "anilist_id": 9919,
@@ -65566,7 +65566,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 274022
+      "total": 274026
     },
     "anilist": {
       "anilist_id": 137822,
@@ -67710,7 +67710,7 @@
         "percentage": 49
       },
       "average": "3.8",
-      "total": 37148
+      "total": 37149
     },
     "anilist": {
       "anilist_id": 178100,
@@ -73981,7 +73981,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 102244
+      "total": 102245
     },
     "anilist": {
       "anilist_id": 21311,
@@ -77110,7 +77110,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 50643
+      "total": 50644
     },
     "anilist": {
       "anilist_id": 115740,
@@ -78207,7 +78207,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 161657
+      "total": 161662
     },
     "anilist": {
       "anilist_id": 156067,
@@ -79928,7 +79928,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 7388
+      "total": 7389
     },
     "anilist": {
       "anilist_id": 97881,
@@ -82639,7 +82639,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 48116
+      "total": 48118
     },
     "anilist": {
       "anilist_id": 105156,
@@ -85462,7 +85462,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 520203
+      "total": 520206
     },
     "anilist": {
       "anilist_id": 127230,
@@ -85817,7 +85817,7 @@
         "percentage": 74
       },
       "average": "4.5",
-      "total": 7045
+      "total": 7046
     },
     "anilist": {
       "anilist_id": 185514,
@@ -87858,7 +87858,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 48216
+      "total": 48218
     },
     "anilist": {
       "anilist_id": 20997,
@@ -89724,47 +89724,43 @@
       "total": 578
     },
     "anilist": {
-      "anilist_id": 951,
-      "mal_id": 951,
+      "anilist_id": 6149,
+      "mal_id": 6149,
       "matched_title": "Chibi Maruko-chan",
       "match_score": 1.0,
       "start_date": {
-        "year": 1990,
-        "month": 1,
-        "day": 7
+        "year": 1995,
+        "month": 8,
+        "day": 1
       },
       "end_date": {
-        "year": 1992,
-        "month": 9,
-        "day": 27
+        "year": null,
+        "month": null,
+        "day": null
       },
       "format": "TV",
-      "status": "FINISHED",
-      "episodes": 142,
-      "duration": 25,
+      "status": "RELEASING",
+      "episodes": null,
+      "duration": 23,
       "genres": [
         "Comedy",
         "Slice of Life"
       ],
       "tags": [
-        "Family Life",
-        "Primarily Child Cast",
-        "Shoujo",
-        "Female Protagonist",
-        "Episodic",
         "Chibi",
-        "Slapstick",
-        "Historical",
-        "Autobiographical"
+        "Female Protagonist",
+        "Kids",
+        "School",
+        "Episodic"
       ],
-      "popularity": 3925,
-      "average_score": 72,
+      "popularity": 1930,
+      "average_score": 71,
       "mean_score": 74,
       "studios": [
         "Nippon Animation"
       ],
-      "season": "WINTER",
-      "season_year": 1990
+      "season": "SUMMER",
+      "season_year": 1995
     }
   },
   {
@@ -90427,7 +90423,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 107060
+      "total": 107062
     },
     "anilist": {
       "anilist_id": 170130,
@@ -92157,7 +92153,7 @@
         "percentage": 81
       },
       "average": "4.6",
-      "total": 17619
+      "total": 17620
     },
     "anilist": {
       "anilist_id": 180082,
@@ -95686,7 +95682,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 116932
+      "total": 116934
     },
     "anilist": {
       "anilist_id": 178869,
@@ -97641,7 +97637,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 101797
+      "total": 101799
     },
     "anilist": null
   },
@@ -102085,7 +102081,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 57735
+      "total": 57738
     },
     "anilist": {
       "anilist_id": 1,
@@ -107984,7 +107980,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 80904
+      "total": 80906
     },
     "anilist": {
       "anilist_id": 195600,
@@ -108332,7 +108328,7 @@
         "percentage": 68
       },
       "average": "4.5",
-      "total": 17334
+      "total": 17335
     },
     "anilist": {
       "anilist_id": 168623,
@@ -109686,7 +109682,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 323023
+      "total": 323028
     },
     "anilist": {
       "anilist_id": 171018,
@@ -112852,7 +112848,7 @@
         "percentage": 79
       },
       "average": "4.5",
-      "total": 6778
+      "total": 6779
     },
     "anilist": {
       "anilist_id": 203880,
@@ -113553,7 +113549,7 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 26917
+      "total": 26919
     },
     "anilist": {
       "anilist_id": 181443,
@@ -117180,7 +117176,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 43132
+      "total": 43133
     },
     "anilist": {
       "anilist_id": 178886,
@@ -118186,9 +118182,52 @@
         "percentage": 70
       },
       "average": "4.5",
-      "total": 61296
+      "total": 61298
     },
-    "anilist": null
+    "anilist": {
+      "anilist_id": 97907,
+      "mal_id": 34497,
+      "matched_title": "Death March to the Parallel World Rhapsody",
+      "match_score": 1.0,
+      "start_date": {
+        "year": 2018,
+        "month": 1,
+        "day": 11
+      },
+      "end_date": {
+        "year": 2018,
+        "month": 3,
+        "day": 29
+      },
+      "format": "TV",
+      "status": "FINISHED",
+      "episodes": 12,
+      "duration": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "tags": [
+        "Isekai",
+        "Male Protagonist",
+        "Video Games",
+        "Magic",
+        "Female Harem",
+        "Slavery",
+        "Elf",
+        "Demons"
+      ],
+      "popularity": 141435,
+      "average_score": 61,
+      "mean_score": 61,
+      "studios": [
+        "SILVER LINK."
+      ],
+      "season": "WINTER",
+      "season_year": 2018
+    }
   },
   {
     "id": "GEXH3WK03",
@@ -118505,7 +118544,53 @@
       "average": "4.6",
       "total": 9206
     },
-    "anilist": null
+    "anilist": {
+      "anilist_id": 110353,
+      "mal_id": 40056,
+      "matched_title": "DECA-DENCE",
+      "match_score": 1.0,
+      "start_date": {
+        "year": 2020,
+        "month": 7,
+        "day": 8
+      },
+      "end_date": {
+        "year": 2020,
+        "month": 9,
+        "day": 23
+      },
+      "format": "TV",
+      "status": "FINISHED",
+      "episodes": 12,
+      "duration": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "Dystopian",
+        "Post-Apocalyptic",
+        "Cyborg",
+        "Kaiju",
+        "Female Protagonist",
+        "Male Protagonist",
+        "Coming of Age",
+        "Found Family",
+        "Steampunk",
+        "Heterosexual",
+        "Tanned Skin",
+        "CGI"
+      ],
+      "popularity": 103519,
+      "average_score": 71,
+      "mean_score": 71,
+      "studios": [
+        "NUT"
+      ],
+      "season": "SUMMER",
+      "season_year": 2020
+    }
   },
   {
     "id": "G9VHN91K2",
@@ -118809,7 +118894,43 @@
       "average": "3.9",
       "total": 2740
     },
-    "anilist": null
+    "anilist": {
+      "anilist_id": 136947,
+      "mal_id": 49292,
+      "matched_title": "Deep Insanity THE LOST CHILD",
+      "match_score": 1.0,
+      "start_date": {
+        "year": 2021,
+        "month": 10,
+        "day": 13
+      },
+      "end_date": {
+        "year": 2021,
+        "month": 12,
+        "day": 29
+      },
+      "format": "TV",
+      "status": "FINISHED",
+      "episodes": 12,
+      "duration": 24,
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "Male Protagonist",
+        "Disability"
+      ],
+      "popularity": 15984,
+      "average_score": 50,
+      "mean_score": 50,
+      "studios": [
+        "SILVER LINK."
+      ],
+      "season": "FALL",
+      "season_year": 2021
+    }
   },
   {
     "id": "GNVHKXZ71",
@@ -119322,7 +119443,50 @@
       "average": "3.9",
       "total": 4071
     },
-    "anilist": null
+    "anilist": {
+      "anilist_id": 184574,
+      "mal_id": 60315,
+      "matched_title": "Dekin no Mogura: The Earthbound Mole",
+      "match_score": 1.0,
+      "start_date": {
+        "year": 2025,
+        "month": 7,
+        "day": 6
+      },
+      "end_date": {
+        "year": 2025,
+        "month": 9,
+        "day": 21
+      },
+      "format": "TV",
+      "status": "FINISHED",
+      "episodes": 12,
+      "duration": 24,
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Slice of Life",
+        "Supernatural"
+      ],
+      "tags": [
+        "Seinen",
+        "Exorcism",
+        "Urban Fantasy",
+        "Primarily Adult Cast",
+        "Surreal Comedy",
+        "Mythology",
+        "Afterlife"
+      ],
+      "popularity": 12436,
+      "average_score": 65,
+      "mean_score": 65,
+      "studios": [
+        "Brain's Base"
+      ],
+      "season": "SUMMER",
+      "season_year": 2025
+    }
   },
   {
     "id": "GG5H5XE73",
@@ -119605,7 +119769,55 @@
       "average": "4.2",
       "total": 1127
     },
-    "anilist": null
+    "anilist": {
+      "anilist_id": 142080,
+      "mal_id": 50281,
+      "matched_title": "Delicious Party Precure",
+      "match_score": 1.0,
+      "start_date": {
+        "year": 2022,
+        "month": 2,
+        "day": 6
+      },
+      "end_date": {
+        "year": 2023,
+        "month": 1,
+        "day": 29
+      },
+      "format": "TV",
+      "status": "FINISHED",
+      "episodes": 45,
+      "duration": 24,
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Mahou Shoujo"
+      ],
+      "tags": [
+        "Magic",
+        "Food",
+        "Cute Girls Doing Cute Things",
+        "Henshin",
+        "Episodic",
+        "Primarily Female Cast",
+        "Female Protagonist",
+        "Kids",
+        "Urban",
+        "Primarily Teen Cast",
+        "Urban Fantasy",
+        "Tokusatsu",
+        "Makeup",
+        "Superhero"
+      ],
+      "popularity": 6273,
+      "average_score": 66,
+      "mean_score": 66,
+      "studios": [
+        "Toei Animation"
+      ],
+      "season": "WINTER",
+      "season_year": 2022
+    }
   },
   {
     "id": "GKEH2G04K",
@@ -119921,7 +120133,52 @@
       "average": "4.4",
       "total": 8813
     },
-    "anilist": null
+    "anilist": {
+      "anilist_id": 167991,
+      "mal_id": 56179,
+      "matched_title": "Delico's Nursery",
+      "match_score": 1.0,
+      "start_date": {
+        "year": 2024,
+        "month": 8,
+        "day": 8
+      },
+      "end_date": {
+        "year": 2024,
+        "month": 11,
+        "day": 28
+      },
+      "format": "TV",
+      "status": "FINISHED",
+      "episodes": 13,
+      "duration": 24,
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "tags": [
+        "Parenthood",
+        "Vampire",
+        "Royal Affairs",
+        "Detective",
+        "Crime",
+        "Foreign",
+        "Historical",
+        "Male Protagonist",
+        "Butler",
+        "Primarily Male Cast",
+        "Maids"
+      ],
+      "popularity": 24326,
+      "average_score": 67,
+      "mean_score": 67,
+      "studios": [
+        "J.C.STAFF"
+      ],
+      "season": "SUMMER",
+      "season_year": 2024
+    }
   },
   {
     "id": "G8DHV78K4",
@@ -120219,7 +120476,48 @@
       "average": "3.1",
       "total": 1458
     },
-    "anilist": null
+    "anilist": {
+      "anilist_id": 169418,
+      "mal_id": 56691,
+      "matched_title": "Delusional Monthly Magazine",
+      "match_score": 1.0,
+      "start_date": {
+        "year": 2024,
+        "month": 1,
+        "day": 11
+      },
+      "end_date": {
+        "year": 2024,
+        "month": 3,
+        "day": 28
+      },
+      "format": "TV",
+      "status": "FINISHED",
+      "episodes": 12,
+      "duration": 24,
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Supernatural"
+      ],
+      "tags": [
+        "Shapeshifting",
+        "Cute Boys Doing Cute Things",
+        "Lost Civilization",
+        "Anthropomorphism",
+        "Henshin",
+        "Surreal Comedy"
+      ],
+      "popularity": 5109,
+      "average_score": 47,
+      "mean_score": 47,
+      "studios": [
+        "OLM",
+        "OLM"
+      ],
+      "season": "WINTER",
+      "season_year": 2024
+    }
   },
   {
     "id": "G6P85JWG6",
@@ -120505,7 +120803,42 @@
       "average": "2.2",
       "total": 276
     },
-    "anilist": null
+    "anilist": {
+      "anilist_id": 115219,
+      "mal_id": null,
+      "matched_title": "DEMIAN",
+      "match_score": 1.0,
+      "start_date": {
+        "year": 2009,
+        "month": null,
+        "day": null
+      },
+      "end_date": {
+        "year": 2009,
+        "month": null,
+        "day": null
+      },
+      "format": "ONA",
+      "status": "FINISHED",
+      "episodes": 1,
+      "duration": 19,
+      "genres": [
+        "Action",
+        "Mecha",
+        "Sci-Fi"
+      ],
+      "tags": [
+        "CGI"
+      ],
+      "popularity": 130,
+      "average_score": null,
+      "mean_score": 48,
+      "studios": [
+        "Studio Goindol"
+      ],
+      "season": null,
+      "season_year": null
+    }
   },
   {
     "id": "GRGG58V1R",
@@ -121985,7 +122318,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 803591
+      "total": 803594
     },
     "anilist": {
       "anilist_id": 101922,
@@ -125692,7 +126025,7 @@
         "percentage": 45
       },
       "average": "3.7",
-      "total": 2315
+      "total": 2316
     },
     "anilist": {
       "anilist_id": 21555,
@@ -131087,7 +131420,7 @@
         "percentage": 39
       },
       "average": "3.3",
-      "total": 8604
+      "total": 8605
     },
     "anilist": {
       "anilist_id": 132351,
@@ -131452,7 +131785,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 93451
+      "total": 93453
     },
     "anilist": {
       "anilist_id": 120697,
@@ -133291,7 +133624,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 259237
+      "total": 259242
     },
     "anilist": {
       "anilist_id": 105333,
@@ -133661,7 +133994,7 @@
         "percentage": 88
       },
       "average": "4.7",
-      "total": 58974
+      "total": 58975
     },
     "anilist": {
       "anilist_id": 223,
@@ -134740,7 +135073,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 77123
+      "total": 77124
     },
     "anilist": {
       "anilist_id": 21175,
@@ -136809,7 +137142,7 @@
         "percentage": 4
       },
       "4s": {
-        "displayed": "929",
+        "displayed": "930",
         "unit": "",
         "percentage": 9
       },
@@ -136819,7 +137152,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 10388
+      "total": 10389
     },
     "anilist": null
   },
@@ -138818,7 +139151,7 @@
         "percentage": 81
       },
       "average": "4.5",
-      "total": 3293
+      "total": 3295
     },
     "anilist": {
       "anilist_id": 114466,
@@ -145758,7 +146091,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 68944
+      "total": 68946
     },
     "anilist": {
       "anilist_id": 21234,
@@ -149002,7 +149335,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 51520
+      "total": 51521
     },
     "anilist": {
       "anilist_id": 178548,
@@ -149365,7 +149698,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 11554
+      "total": 11559
     },
     "anilist": null
   },
@@ -151248,7 +151581,7 @@
         "percentage": 6
       },
       "3s": {
-        "displayed": "46",
+        "displayed": "47",
         "unit": "",
         "percentage": 10
       },
@@ -151258,12 +151591,12 @@
         "percentage": 18
       },
       "5s": {
-        "displayed": "263",
+        "displayed": "264",
         "unit": "",
         "percentage": 54
       },
       "average": "3.9",
-      "total": 492
+      "total": 494
     },
     "anilist": {
       "anilist_id": 75,
@@ -151623,7 +151956,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 106553
+      "total": 106554
     },
     "anilist": {
       "anilist_id": 173694,
@@ -159032,7 +159365,7 @@
         "percentage": 69
       },
       "average": "4.5",
-      "total": 19314
+      "total": 19317
     },
     "anilist": {
       "anilist_id": 122052,
@@ -159954,7 +160287,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 170609
+      "total": 170612
     },
     "anilist": {
       "anilist_id": 105310,
@@ -160599,42 +160932,42 @@
       "linked_guid": "",
       "availability_notes": "",
       "audio_locales": [
-        "id-ID",
-        "pt-BR",
-        "ja-JP",
-        "en-US",
-        "es-419",
+        "es-ES",
+        "hi-IN",
         "te-IN",
         "ar-SA",
-        "pl-PL",
+        "es-419",
+        "id-ID",
         "th-TH",
+        "pt-BR",
         "fr-FR",
         "it-IT",
+        "pl-PL",
         "ta-IN",
-        "hi-IN",
+        "ja-JP",
         "de-DE",
-        "es-ES"
+        "en-US"
       ],
       "subtitle_locales": [
-        "hi-IN",
-        "fr-FR",
-        "es-ES",
-        "es-419",
-        "zh-CN",
-        "en-US",
-        "it-IT",
-        "ta-IN",
-        "th-TH",
-        "ms-MY",
-        "te-IN",
-        "de-DE",
-        "vi-VN",
-        "pl-PL",
-        "id-ID",
-        "ru-RU",
         "ar-SA",
+        "en-US",
+        "fr-FR",
+        "es-419",
+        "ta-IN",
+        "te-IN",
+        "hi-IN",
+        "es-ES",
+        "it-IT",
+        "id-ID",
+        "zh-HK",
+        "ru-RU",
+        "th-TH",
+        "vi-VN",
+        "zh-CN",
+        "de-DE",
+        "pl-PL",
         "pt-BR",
-        "zh-HK"
+        "ms-MY"
       ],
       "series_launch_year": 2026,
       "tenant_categories": [
@@ -160687,7 +161020,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 53555
+      "total": 53573
     },
     "anilist": {
       "anilist_id": 205909,
@@ -166082,7 +166415,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 424249
+      "total": 424256
     },
     "anilist": {
       "anilist_id": 154587,
@@ -166417,7 +166750,7 @@
         "percentage": 3
       },
       "3s": {
-        "displayed": "152",
+        "displayed": "153",
         "unit": "",
         "percentage": 6
       },
@@ -166432,7 +166765,7 @@
         "percentage": 72
       },
       "average": "4.4",
-      "total": 2549
+      "total": 2550
     },
     "anilist": {
       "anilist_id": 209463,
@@ -167478,7 +167811,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 103461
+      "total": 103463
     },
     "anilist": {
       "anilist_id": 105334,
@@ -167856,7 +168189,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 10438
+      "total": 10442
     },
     "anilist": {
       "anilist_id": 205896,
@@ -168208,7 +168541,7 @@
         "percentage": 66
       },
       "average": "4.3",
-      "total": 22323
+      "total": 22324
     },
     "anilist": {
       "anilist_id": 126791,
@@ -169921,7 +170254,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 129683
+      "total": 129686
     },
     "anilist": {
       "anilist_id": 5114,
@@ -173862,7 +174195,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 285587
+      "total": 285590
     },
     "anilist": {
       "anilist_id": 178025,
@@ -176478,7 +176811,7 @@
         "percentage": 1
       },
       "3s": {
-        "displayed": "809",
+        "displayed": "810",
         "unit": "",
         "percentage": 3
       },
@@ -176493,7 +176826,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 34964
+      "total": 34965
     },
     "anilist": {
       "anilist_id": 199588,
@@ -182125,7 +182458,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "302",
+        "displayed": "303",
         "unit": "",
         "percentage": 26
       },
@@ -182150,7 +182483,7 @@
         "percentage": 38
       },
       "average": "3.3",
-      "total": 1195
+      "total": 1196
     },
     "anilist": {
       "anilist_id": 201090,
@@ -187039,7 +187372,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 78609
+      "total": 78610
     },
     "anilist": {
       "anilist_id": 108430,
@@ -189046,7 +189379,7 @@
         "percentage": 8
       },
       "2s": {
-        "displayed": "241",
+        "displayed": "242",
         "unit": "",
         "percentage": 3
       },
@@ -189066,7 +189399,7 @@
         "percentage": 75
       },
       "average": "4.4",
-      "total": 9528
+      "total": 9529
     },
     "anilist": {
       "anilist_id": 185116,
@@ -189430,7 +189763,7 @@
         "percentage": 85
       },
       "average": "4.5",
-      "total": 44042
+      "total": 44044
     },
     "anilist": {
       "anilist_id": 180228,
@@ -190464,7 +190797,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 92198
+      "total": 92199
     },
     "anilist": {
       "anilist_id": 101165,
@@ -190809,7 +191142,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 8710
+      "total": 8711
     },
     "anilist": {
       "anilist_id": 20849,
@@ -192561,7 +192894,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 25360
+      "total": 25361
     },
     "anilist": {
       "anilist_id": 99699,
@@ -195361,7 +195694,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 28619
+      "total": 28621
     },
     "anilist": {
       "anilist_id": 100922,
@@ -201129,7 +201462,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 23183
+      "total": 23184
     },
     "anilist": {
       "anilist_id": 2001,
@@ -203458,7 +203791,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 173248
+      "total": 173253
     },
     "anilist": {
       "anilist_id": 20464,
@@ -205500,7 +205833,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 25367
+      "total": 25368
     },
     "anilist": {
       "anilist_id": 177580,
@@ -206207,7 +206540,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 14284
+      "total": 14285
     },
     "anilist": {
       "anilist_id": 199066,
@@ -208221,7 +208554,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 44054
+      "total": 44055
     },
     "anilist": {
       "anilist_id": 144092,
@@ -212884,7 +213217,7 @@
         "percentage": 96
       },
       "average": "4.9",
-      "total": 55040
+      "total": 55042
     },
     "anilist": {
       "anilist_id": 113260,
@@ -214323,7 +214656,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 285694
+      "total": 285698
     },
     "anilist": {
       "anilist_id": 128893,
@@ -214694,7 +215027,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 28207
+      "total": 28221
     },
     "anilist": {
       "anilist_id": 207191,
@@ -219124,7 +219457,7 @@
         "percentage": 86
       },
       "average": "4.6",
-      "total": 77749
+      "total": 77751
     },
     "anilist": {
       "anilist_id": 11617,
@@ -222937,7 +223270,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 54492
+      "total": 54494
     },
     "anilist": {
       "anilist_id": 155963,
@@ -223283,7 +223616,7 @@
         "percentage": 63
       },
       "average": "4.4",
-      "total": 3752
+      "total": 3753
     },
     "anilist": {
       "anilist_id": 101292,
@@ -223989,7 +224322,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 45411
+      "total": 45413
     },
     "anilist": {
       "anilist_id": 175443,
@@ -224707,12 +225040,12 @@
         "percentage": 7
       },
       "5s": {
-        "displayed": "208",
+        "displayed": "208.1",
         "unit": "K",
         "percentage": 90
       },
       "average": "4.8",
-      "total": 232566
+      "total": 232570
     },
     "anilist": {
       "anilist_id": 124080,
@@ -226107,7 +226440,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 65067
+      "total": 65068
     },
     "anilist": {
       "anilist_id": 117612,
@@ -226828,7 +227161,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 63478
+      "total": 63479
     },
     "anilist": {
       "anilist_id": 101004,
@@ -227533,7 +227866,7 @@
         "percentage": 65
       },
       "average": "4.4",
-      "total": 14041
+      "total": 14042
     },
     "anilist": {
       "anilist_id": 21362,
@@ -227890,7 +228223,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 168726
+      "total": 168730
     },
     "anilist": {
       "anilist_id": 11061,
@@ -228235,7 +228568,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "214",
+        "displayed": "215",
         "unit": "",
         "percentage": 35
       },
@@ -228260,7 +228593,7 @@
         "percentage": 56
       },
       "average": "3.5",
-      "total": 629
+      "total": 630
     },
     "anilist": {
       "anilist_id": 205907,
@@ -229317,7 +229650,7 @@
         "percentage": 65
       },
       "average": "4.3",
-      "total": 23887
+      "total": 23890
     },
     "anilist": {
       "anilist_id": 199748,
@@ -230034,7 +230367,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 165111
+      "total": 165114
     },
     "anilist": {
       "anilist_id": 153845,
@@ -230758,7 +231091,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 65936
+      "total": 65938
     },
     "anilist": {
       "anilist_id": 169580,
@@ -231473,7 +231806,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 17112
+      "total": 17113
     },
     "anilist": {
       "anilist_id": 161992,
@@ -231829,7 +232162,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 31193
+      "total": 31194
     },
     "anilist": {
       "anilist_id": 194393,
@@ -233255,7 +233588,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 74020
+      "total": 74022
     },
     "anilist": {
       "anilist_id": 168139,
@@ -233608,7 +233941,7 @@
         "percentage": 59
       },
       "average": "4.2",
-      "total": 36358
+      "total": 36359
     },
     "anilist": {
       "anilist_id": 176063,
@@ -233970,7 +234303,7 @@
         "percentage": 74
       },
       "average": "4.5",
-      "total": 49522
+      "total": 49524
     },
     "anilist": {
       "anilist_id": 178462,
@@ -234315,7 +234648,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 22921
+      "total": 22923
     },
     "anilist": {
       "anilist_id": 154214,
@@ -235368,7 +235701,7 @@
         "percentage": 59
       },
       "average": "4.3",
-      "total": 26011
+      "total": 26012
     },
     "anilist": {
       "anilist_id": 116242,
@@ -236477,7 +236810,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 56796
+      "total": 56797
     },
     "anilist": {
       "anilist_id": 112608,
@@ -239251,7 +239584,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 22623
+      "total": 22624
     },
     "anilist": {
       "anilist_id": 107956,
@@ -240884,7 +241217,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 78400
+      "total": 78401
     },
     "anilist": {
       "anilist_id": 98491,
@@ -241576,7 +241909,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 38654
+      "total": 38656
     },
     "anilist": {
       "anilist_id": 192507,
@@ -242611,7 +242944,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "826",
+        "displayed": "827",
         "unit": "",
         "percentage": 4
       },
@@ -242636,7 +242969,7 @@
         "percentage": 65
       },
       "average": "4.4",
-      "total": 26329
+      "total": 26330
     },
     "anilist": {
       "anilist_id": 107201,
@@ -243994,7 +244327,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 12379
+      "total": 12380
     },
     "anilist": {
       "anilist_id": 107420,
@@ -246420,7 +246753,7 @@
         "percentage": 3
       },
       "4s": {
-        "displayed": "380",
+        "displayed": "381",
         "unit": "",
         "percentage": 9
       },
@@ -246430,7 +246763,7 @@
         "percentage": 83
       },
       "average": "4.6",
-      "total": 4391
+      "total": 4392
     },
     "anilist": {
       "anilist_id": 204060,
@@ -247148,7 +247481,7 @@
         "percentage": 48
       },
       "average": "3.9",
-      "total": 35980
+      "total": 35982
     },
     "anilist": {
       "anilist_id": 101547,
@@ -247509,7 +247842,7 @@
         "percentage": 77
       },
       "average": "4.3",
-      "total": 64517
+      "total": 64518
     },
     "anilist": {
       "anilist_id": 183661,
@@ -250851,7 +251184,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 64378
+      "total": 64379
     },
     "anilist": {
       "anilist_id": 187264,
@@ -253272,7 +253605,7 @@
         "percentage": 89
       },
       "average": "4.7",
-      "total": 100033
+      "total": 100034
     },
     "anilist": {
       "anilist_id": 666,
@@ -254699,12 +255032,12 @@
         "percentage": 21
       },
       "5s": {
-        "displayed": "716",
+        "displayed": "717",
         "unit": "",
         "percentage": 55
       },
       "average": "4.1",
-      "total": 1312
+      "total": 1313
     },
     "anilist": {
       "anilist_id": 104147,
@@ -255806,7 +256139,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 866909
+      "total": 866922
     },
     "anilist": {
       "anilist_id": 113415,
@@ -260036,7 +260369,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 166966
+      "total": 166967
     },
     "anilist": {
       "anilist_id": 101921,
@@ -261492,7 +261825,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 376276
+      "total": 376279
     },
     "anilist": {
       "anilist_id": 153288,
@@ -262204,7 +262537,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 33073
+      "total": 33076
     },
     "anilist": {
       "anilist_id": 100500,
@@ -264894,7 +265227,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 61753
+      "total": 61755
     },
     "anilist": {
       "anilist_id": 14713,
@@ -272390,7 +272723,7 @@
         "percentage": 5
       },
       "2s": {
-        "displayed": "273",
+        "displayed": "274",
         "unit": "",
         "percentage": 4
       },
@@ -272410,7 +272743,7 @@
         "percentage": 61
       },
       "average": "4.3",
-      "total": 7326
+      "total": 7327
     },
     "anilist": {
       "anilist_id": 97909,
@@ -274521,7 +274854,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 35152
+      "total": 35153
     },
     "anilist": {
       "anilist_id": 18679,
@@ -276830,7 +277163,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 29106
+      "total": 29107
     },
     "anilist": {
       "anilist_id": 12031,
@@ -283690,7 +284023,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 145638
+      "total": 145639
     },
     "anilist": {
       "anilist_id": 21202,
@@ -287166,7 +287499,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 33767
+      "total": 33768
     },
     "anilist": {
       "anilist_id": 11771,
@@ -293092,12 +293425,12 @@
         "percentage": 15
       },
       "5s": {
-        "displayed": "32.2",
+        "displayed": "32.3",
         "unit": "K",
         "percentage": 73
       },
       "average": "4.5",
-      "total": 44552
+      "total": 44553
     },
     "anilist": {
       "anilist_id": 175019,
@@ -295863,7 +296196,7 @@
         "percentage": 63
       },
       "average": "4.3",
-      "total": 13784
+      "total": 13785
     },
     "anilist": {
       "anilist_id": 131863,
@@ -296888,7 +297221,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 21469
+      "total": 21470
     },
     "anilist": {
       "anilist_id": 112802,
@@ -298869,7 +299202,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 35181
+      "total": 35182
     },
     "anilist": {
       "anilist_id": 17265,
@@ -299972,7 +300305,7 @@
         "percentage": 93
       },
       "average": "4.8",
-      "total": 117215
+      "total": 117220
     },
     "anilist": {
       "anilist_id": 137667,
@@ -304148,7 +304481,7 @@
         "percentage": 74
       },
       "average": "4.6",
-      "total": 28517
+      "total": 28519
     },
     "anilist": {
       "anilist_id": 127050,
@@ -305202,7 +305535,7 @@
         "percentage": 96
       },
       "average": "4.9",
-      "total": 40356
+      "total": 40358
     },
     "anilist": {
       "anilist_id": 202269,
@@ -312734,7 +313067,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 14994
+      "total": 14999
     },
     "anilist": {
       "anilist_id": 202250,
@@ -314096,7 +314429,7 @@
         "percentage": 78
       },
       "average": "4.5",
-      "total": 16684
+      "total": 16689
     },
     "anilist": {
       "anilist_id": 169581,
@@ -315918,7 +316251,7 @@
         "percentage": 62
       },
       "average": "4.3",
-      "total": 5575
+      "total": 5576
     },
     "anilist": {
       "anilist_id": 105074,
@@ -318956,7 +319289,7 @@
         "percentage": 3
       },
       "3s": {
-        "displayed": "601",
+        "displayed": "602",
         "unit": "",
         "percentage": 7
       },
@@ -318971,7 +319304,7 @@
         "percentage": 70
       },
       "average": "4.4",
-      "total": 8674
+      "total": 8675
     },
     "anilist": {
       "anilist_id": 9936,
@@ -319318,7 +319651,7 @@
         "percentage": 80
       },
       "average": "4.7",
-      "total": 12867
+      "total": 12868
     },
     "anilist": {
       "anilist_id": 141785,
@@ -321674,7 +322007,7 @@
         "percentage": 81
       },
       "average": "4.6",
-      "total": 41046
+      "total": 41047
     },
     "anilist": {
       "anilist_id": 199547,
@@ -322029,7 +322362,7 @@
         "percentage": 12
       },
       "4s": {
-        "displayed": "755",
+        "displayed": "756",
         "unit": "",
         "percentage": 23
       },
@@ -322039,7 +322372,7 @@
         "percentage": 57
       },
       "average": "4.2",
-      "total": 3290
+      "total": 3292
     },
     "anilist": {
       "anilist_id": 115183,
@@ -323472,7 +323805,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 236666
+      "total": 236673
     },
     "anilist": {
       "anilist_id": 151801,
@@ -323844,7 +324177,7 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 56854
+      "total": 56858
     },
     "anilist": {
       "anilist_id": 181447,
@@ -326288,7 +326621,7 @@
         "percentage": 64
       },
       "average": "4.3",
-      "total": 35921
+      "total": 35923
     },
     "anilist": {
       "anilist_id": 177552,
@@ -330480,7 +330813,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 39634
+      "total": 39635
     },
     "anilist": {
       "anilist_id": 131083,
@@ -333881,7 +334214,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 55896
+      "total": 55897
     },
     "anilist": {
       "anilist_id": 21776,
@@ -336714,7 +337047,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 163130
+      "total": 163134
     },
     "anilist": {
       "anilist_id": 21507,
@@ -343412,7 +343745,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 149253
+      "total": 149257
     },
     "anilist": {
       "anilist_id": 141949,
@@ -348215,7 +348548,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 425429
+      "total": 425439
     },
     "anilist": {
       "anilist_id": 108465,
@@ -351050,7 +351383,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 301692
+      "total": 301696
     },
     "anilist": {
       "anilist_id": 132405,
@@ -352197,7 +352530,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 489253
+      "total": 489259
     },
     "anilist": {
       "anilist_id": 21459,
@@ -353652,7 +353985,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 162866
+      "total": 162870
     },
     "anilist": {
       "anilist_id": 154965,
@@ -354696,7 +355029,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 54704
+      "total": 54706
     },
     "anilist": {
       "anilist_id": 104647,
@@ -355418,7 +355751,7 @@
         "percentage": 46
       },
       "average": "3.3",
-      "total": 13110
+      "total": 13111
     },
     "anilist": {
       "anilist_id": 206951,
@@ -356804,7 +357137,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 76054
+      "total": 76055
     },
     "anilist": {
       "anilist_id": 186794,
@@ -358210,7 +358543,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 52475
+      "total": 52476
     },
     "anilist": {
       "anilist_id": 148465,
@@ -358547,7 +358880,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 12897
+      "total": 12898
     },
     "anilist": {
       "anilist_id": 175450,
@@ -360625,7 +360958,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 7176
+      "total": 7177
     },
     "anilist": {
       "anilist_id": 160090,
@@ -360963,12 +361296,12 @@
         "percentage": 18
       },
       "5s": {
-        "displayed": "671",
+        "displayed": "672",
         "unit": "",
         "percentage": 64
       },
       "average": "4.3",
-      "total": 1054
+      "total": 1055
     },
     "anilist": {
       "anilist_id": 3655,
@@ -362016,7 +362349,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 136721
+      "total": 136723
     },
     "anilist": {
       "anilist_id": 20,
@@ -362373,7 +362706,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 263163
+      "total": 263166
     },
     "anilist": {
       "anilist_id": 1735,
@@ -365192,7 +365525,7 @@
         "percentage": 32
       },
       "average": "2.9",
-      "total": 9200
+      "total": 9202
     },
     "anilist": {
       "anilist_id": 97833,
@@ -366976,7 +367309,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 43635
+      "total": 43636
     },
     "anilist": {
       "anilist_id": 145665,
@@ -368040,7 +368373,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 42267
+      "total": 42269
     },
     "anilist": {
       "anilist_id": 171038,
@@ -370171,7 +370504,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 46544
+      "total": 46545
     },
     "anilist": {
       "anilist_id": 152137,
@@ -370529,7 +370862,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 37906
+      "total": 37907
     },
     "anilist": {
       "anilist_id": 185993,
@@ -377781,7 +378114,7 @@
         "percentage": 77
       },
       "average": "4.6",
-      "total": 17010
+      "total": 17011
     },
     "anilist": {
       "anilist_id": 169583,
@@ -380910,7 +381243,7 @@
         "percentage": 93
       },
       "average": "4.8",
-      "total": 890419
+      "total": 890426
     },
     "anilist": {
       "anilist_id": 21,
@@ -381953,7 +382286,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 11788
+      "total": 11789
     },
     "anilist": {
       "anilist_id": 147864,
@@ -385657,7 +385990,7 @@
         "percentage": 53
       },
       "average": "4.0",
-      "total": 11511
+      "total": 11512
     },
     "anilist": {
       "anilist_id": 124675,
@@ -386032,7 +386365,7 @@
         "percentage": 94
       },
       "average": "4.9",
-      "total": 47286
+      "total": 47288
     },
     "anilist": {
       "anilist_id": 150672,
@@ -388212,7 +388545,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 35940
+      "total": 35942
     },
     "anilist": {
       "anilist_id": 112667,
@@ -388889,7 +389222,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 39547
+      "total": 39548
     },
     "anilist": {
       "anilist_id": 853,
@@ -389284,7 +389617,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 89647
+      "total": 89684
     },
     "anilist": {
       "anilist_id": 212888,
@@ -389641,7 +389974,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 160860
+      "total": 160862
     },
     "anilist": {
       "anilist_id": 20832,
@@ -392198,7 +392531,7 @@
         "percentage": 83
       },
       "average": "4.8",
-      "total": 67580
+      "total": 67581
     },
     "anilist": {
       "anilist_id": 136707,
@@ -402476,7 +402809,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 13078
+      "total": 13081
     },
     "anilist": {
       "anilist_id": 203490,
@@ -409418,7 +409751,7 @@
         "percentage": 2
       },
       "4s": {
-        "displayed": "624",
+        "displayed": "625",
         "unit": "",
         "percentage": 8
       },
@@ -409428,7 +409761,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 7892
+      "total": 7893
     },
     "anilist": {
       "anilist_id": 8129,
@@ -411796,12 +412129,12 @@
         "percentage": 19
       },
       "5s": {
-        "displayed": "100",
+        "displayed": "101",
         "unit": "",
         "percentage": 46
       },
       "average": "3.7",
-      "total": 220
+      "total": 221
     },
     "anilist": {
       "anilist_id": 1247,
@@ -413908,7 +414241,7 @@
         "percentage": 6
       },
       "4s": {
-        "displayed": "741",
+        "displayed": "742",
         "unit": "",
         "percentage": 11
       },
@@ -413918,7 +414251,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 7000
+      "total": 7004
     },
     "anilist": {
       "anilist_id": 204011,
@@ -414263,7 +414596,7 @@
         "percentage": 87
       },
       "average": "4.7",
-      "total": 19214
+      "total": 19216
     },
     "anilist": {
       "anilist_id": 9756,
@@ -414621,7 +414954,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 1272
+      "total": 1273
     },
     "anilist": null
   },
@@ -418240,7 +418573,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 20729
+      "total": 20730
     },
     "anilist": {
       "anilist_id": 101024,
@@ -421024,7 +421357,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 78654
+      "total": 78655
     },
     "anilist": {
       "anilist_id": 113717,
@@ -421396,7 +421729,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 121635
+      "total": 121638
     },
     "anilist": {
       "anilist_id": 199340,
@@ -421751,7 +422084,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 34769
+      "total": 34771
     },
     "anilist": {
       "anilist_id": 142701,
@@ -422105,7 +422438,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 7013
+      "total": 7014
     },
     "anilist": {
       "anilist_id": 130549,
@@ -422479,7 +422812,7 @@
         "percentage": 75
       },
       "average": "4.4",
-      "total": 89768
+      "total": 89770
     },
     "anilist": {
       "anilist_id": 169417,
@@ -422872,7 +423205,7 @@
         "percentage": 88
       },
       "average": "4.7",
-      "total": 279581
+      "total": 279587
     },
     "anilist": {
       "anilist_id": 21355,
@@ -423550,7 +423883,7 @@
         "percentage": 84
       },
       "average": "4.6",
-      "total": 18182
+      "total": 18184
     },
     "anilist": {
       "anilist_id": 186541,
@@ -423932,7 +424265,7 @@
         "percentage": 57
       },
       "average": "3.9",
-      "total": 55786
+      "total": 55787
     },
     "anilist": {
       "anilist_id": 153360,
@@ -428523,7 +428856,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 24905
+      "total": 24906
     },
     "anilist": {
       "anilist_id": 114065,
@@ -429242,7 +429575,7 @@
         "percentage": 58
       },
       "average": "3.8",
-      "total": 174386
+      "total": 174387
     },
     "anilist": {
       "anilist_id": 113813,
@@ -431361,7 +431694,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 19368
+      "total": 19369
     },
     "anilist": {
       "anilist_id": 201514,
@@ -432314,17 +432647,17 @@
       "linked_guid": "",
       "availability_notes": "",
       "audio_locales": [
+        "en-US",
         "pt-BR",
         "es-419",
-        "en-US",
         "ja-JP"
       ],
       "subtitle_locales": [
-        "es-ES",
-        "fr-FR",
         "pt-BR",
         "en-US",
-        "es-419"
+        "fr-FR",
+        "es-419",
+        "es-ES"
       ],
       "series_launch_year": 2026,
       "tenant_categories": [
@@ -434774,7 +435107,7 @@
         "percentage": 57
       },
       "average": "4.1",
-      "total": 20193
+      "total": 20194
     },
     "anilist": null
   },
@@ -435080,7 +435413,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 16813
+      "total": 16818
     },
     "anilist": {
       "anilist_id": 180894,
@@ -437760,7 +438093,7 @@
         "percentage": 5
       },
       "3s": {
-        "displayed": "312",
+        "displayed": "313",
         "unit": "",
         "percentage": 11
       },
@@ -437775,7 +438108,7 @@
         "percentage": 58
       },
       "average": "4.1",
-      "total": 3068
+      "total": 3069
     },
     "anilist": {
       "anilist_id": 130319,
@@ -441282,7 +441615,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 30036
+      "total": 30037
     },
     "anilist": {
       "anilist_id": 128715,
@@ -442002,7 +442335,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 78745
+      "total": 78746
     },
     "anilist": {
       "anilist_id": 21613,
@@ -447185,7 +447518,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 32332
+      "total": 32334
     },
     "anilist": {
       "anilist_id": 205,
@@ -449274,7 +449607,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 72645
+      "total": 72646
     },
     "anilist": {
       "anilist_id": 146743,
@@ -449596,12 +449929,12 @@
     },
     "rating": {
       "1s": {
-        "displayed": "644",
+        "displayed": "643",
         "unit": "",
         "percentage": 3
       },
       "2s": {
-        "displayed": "528",
+        "displayed": "529",
         "unit": "",
         "percentage": 3
       },
@@ -449621,7 +449954,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 24063
+      "total": 24065
     },
     "anilist": {
       "anilist_id": 152682,
@@ -451641,7 +451974,7 @@
         "percentage": 46
       },
       "average": "3.5",
-      "total": 20088
+      "total": 20091
     },
     "anilist": {
       "anilist_id": 756,
@@ -452694,7 +453027,7 @@
         "percentage": 57
       },
       "average": "4.2",
-      "total": 37683
+      "total": 37684
     },
     "anilist": {
       "anilist_id": 179885,
@@ -454784,7 +455117,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 84836
+      "total": 84837
     },
     "anilist": {
       "anilist_id": 179966,
@@ -455497,7 +455830,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 99895
+      "total": 99897
     },
     "anilist": {
       "anilist_id": 126546,
@@ -458883,7 +459216,7 @@
         "percentage": 54
       },
       "average": "3.8",
-      "total": 2595
+      "total": 2596
     },
     "anilist": {
       "anilist_id": 102822,
@@ -459255,7 +459588,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 122754
+      "total": 122757
     },
     "anilist": {
       "anilist_id": 167152,
@@ -460955,7 +461288,7 @@
         "percentage": 7
       },
       "3s": {
-        "displayed": "485",
+        "displayed": "486",
         "unit": "",
         "percentage": 15
       },
@@ -460970,7 +461303,7 @@
         "percentage": 47
       },
       "average": "4.0",
-      "total": 3359
+      "total": 3360
     },
     "anilist": {
       "anilist_id": 129386,
@@ -464121,7 +464454,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 212715
+      "total": 212727
     },
     "anilist": {
       "anilist_id": 151970,
@@ -466111,7 +466444,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "978",
+        "displayed": "979",
         "unit": "",
         "percentage": 8
       },
@@ -466136,7 +466469,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 13945
+      "total": 13947
     },
     "anilist": {
       "anilist_id": 180746,
@@ -475562,7 +475895,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 112582
+      "total": 112583
     },
     "anilist": {
       "anilist_id": 132474,
@@ -476271,7 +476604,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 50811
+      "total": 50812
     },
     "anilist": {
       "anilist_id": 141911,
@@ -477636,12 +477969,12 @@
         "percentage": 9
       },
       "5s": {
-        "displayed": "16.5",
+        "displayed": "16.6",
         "unit": "K",
         "percentage": 87
       },
       "average": "4.8",
-      "total": 19187
+      "total": 19188
     },
     "anilist": {
       "anilist_id": 111428,
@@ -479025,7 +479358,7 @@
         "percentage": 96
       },
       "average": "4.9",
-      "total": 128597
+      "total": 128598
     },
     "anilist": {
       "anilist_id": 196187,
@@ -480767,7 +481100,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 105640
+      "total": 105641
     },
     "anilist": {
       "anilist_id": 103632,
@@ -481131,7 +481464,7 @@
         "percentage": 71
       },
       "average": "4.4",
-      "total": 12646
+      "total": 12651
     },
     "anilist": {
       "anilist_id": 209219,
@@ -482560,7 +482893,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 1102577
+      "total": 1102596
     },
     "anilist": {
       "anilist_id": 151807,
@@ -485960,12 +486293,12 @@
         "percentage": 7
       },
       "5s": {
-        "displayed": "8.8",
+        "displayed": "8.9",
         "unit": "K",
         "percentage": 90
       },
       "average": "4.8",
-      "total": 9879
+      "total": 9881
     },
     "anilist": {
       "anilist_id": 20912,
@@ -489141,7 +489474,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 36262
+      "total": 36263
     },
     "anilist": {
       "anilist_id": 145728,
@@ -489915,7 +490248,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 449285
+      "total": 449291
     },
     "anilist": {
       "anilist_id": 140960,
@@ -493763,7 +494096,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 20721
+      "total": 20722
     },
     "anilist": {
       "anilist_id": 9253,
@@ -497752,7 +498085,7 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 44381
+      "total": 44382
     },
     "anilist": {
       "anilist_id": 139821,
@@ -499119,7 +499452,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 6580
+      "total": 6581
     },
     "anilist": {
       "anilist_id": 113418,
@@ -499462,7 +499795,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 3464
+      "total": 3465
     },
     "anilist": {
       "anilist_id": 166442,
@@ -500161,7 +500494,7 @@
         "percentage": 56
       },
       "average": "4.1",
-      "total": 2175
+      "total": 2176
     },
     "anilist": {
       "anilist_id": 112818,
@@ -501214,7 +501547,7 @@
         "percentage": 63
       },
       "average": "4.4",
-      "total": 33563
+      "total": 33565
     },
     "anilist": {
       "anilist_id": 112649,
@@ -502950,7 +503283,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 143241
+      "total": 143244
     },
     "anilist": {
       "anilist_id": 11757,
@@ -509168,7 +509501,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 42013
+      "total": 42014
     },
     "anilist": {
       "anilist_id": 178005,
@@ -512529,7 +512862,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 6762
+      "total": 6763
     },
     "anilist": {
       "anilist_id": 5781,
@@ -514165,7 +514498,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 11201
+      "total": 11202
     },
     "anilist": {
       "anilist_id": 20661,
@@ -515508,7 +515841,7 @@
         "percentage": 92
       },
       "average": "4.8",
-      "total": 387523
+      "total": 387530
     },
     "anilist": {
       "anilist_id": 101280,
@@ -515893,7 +516226,7 @@
         "percentage": 85
       },
       "average": "4.6",
-      "total": 94745
+      "total": 94747
     },
     "anilist": {
       "anilist_id": 162694,
@@ -516979,7 +517312,7 @@
         "percentage": 86
       },
       "average": "4.7",
-      "total": 75055
+      "total": 75056
     },
     "anilist": {
       "anilist_id": 98436,
@@ -517356,7 +517689,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 135999
+      "total": 136001
     },
     "anilist": {
       "anilist_id": 143338,
@@ -517965,12 +518298,12 @@
         "percentage": 3
       },
       "5s": {
-        "displayed": "453.8",
+        "displayed": "453.9",
         "unit": "K",
         "percentage": 97
       },
       "average": "4.9",
-      "total": 471823
+      "total": 471839
     },
     "anilist": {
       "anilist_id": 161645,
@@ -518681,7 +519014,7 @@
         "percentage": 81
       },
       "average": "4.6",
-      "total": 101596
+      "total": 101597
     },
     "anilist": {
       "anilist_id": 153332,
@@ -519023,7 +519356,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 11353
+      "total": 11354
     },
     "anilist": {
       "anilist_id": 21131,
@@ -519719,7 +520052,7 @@
         "percentage": 30
       },
       "average": "3.0",
-      "total": 32006
+      "total": 32007
     },
     "anilist": {
       "anilist_id": 166372,
@@ -520073,7 +520406,7 @@
         "percentage": 61
       },
       "average": "3.9",
-      "total": 176447
+      "total": 176449
     },
     "anilist": {
       "anilist_id": 183161,
@@ -520768,7 +521101,7 @@
         "percentage": 72
       },
       "average": "4.5",
-      "total": 74137
+      "total": 74138
     },
     "anilist": {
       "anilist_id": 175872,
@@ -523169,7 +523502,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 8249
+      "total": 8250
     },
     "anilist": {
       "anilist_id": 209502,
@@ -524197,7 +524530,7 @@
         "percentage": 66
       },
       "average": "4.3",
-      "total": 37134
+      "total": 37135
     },
     "anilist": {
       "anilist_id": 180292,
@@ -526672,7 +527005,7 @@
         "percentage": 78
       },
       "average": "4.5",
-      "total": 9994
+      "total": 9995
     },
     "anilist": {
       "anilist_id": 194742,
@@ -527030,7 +527363,7 @@
         "percentage": 66
       },
       "average": "4.4",
-      "total": 19310
+      "total": 19311
     },
     "anilist": {
       "anilist_id": 167146,
@@ -527395,7 +527728,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 20730
+      "total": 20731
     },
     "anilist": {
       "anilist_id": 128712,
@@ -527764,7 +528097,7 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 48363
+      "total": 48366
     },
     "anilist": {
       "anilist_id": 15809,
@@ -528469,7 +528802,7 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 38099
+      "total": 38100
     },
     "anilist": {
       "anilist_id": 164299,
@@ -529818,7 +530151,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 14212
+      "total": 14213
     },
     "anilist": {
       "anilist_id": 208225,
@@ -530170,7 +530503,7 @@
         "percentage": 68
       },
       "average": "4.4",
-      "total": 18295
+      "total": 18296
     },
     "anilist": {
       "anilist_id": 120608,
@@ -531269,7 +531602,7 @@
         "percentage": 77
       },
       "average": "4.5",
-      "total": 76606
+      "total": 76657
     },
     "anilist": {
       "anilist_id": 180136,
@@ -531996,7 +532329,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 68565
+      "total": 68567
     },
     "anilist": {
       "anilist_id": 132473,
@@ -533398,7 +533731,7 @@
         "percentage": 67
       },
       "average": "4.4",
-      "total": 27730
+      "total": 27731
     },
     "anilist": {
       "anilist_id": 164244,
@@ -533746,7 +534079,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 24750
+      "total": 24752
     },
     "anilist": {
       "anilist_id": 196218,
@@ -534100,7 +534433,7 @@
         "percentage": 55
       },
       "average": "4.0",
-      "total": 56092
+      "total": 56093
     },
     "anilist": {
       "anilist_id": 129068,
@@ -536217,7 +536550,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 12350
+      "total": 12351
     },
     "anilist": {
       "anilist_id": 130550,
@@ -536927,7 +537260,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 67925
+      "total": 67926
     },
     "anilist": {
       "anilist_id": 116006,
@@ -537948,7 +538281,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 74593
+      "total": 74594
     },
     "anilist": {
       "anilist_id": 155418,
@@ -538306,7 +538639,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 10018
+      "total": 10019
     },
     "anilist": {
       "anilist_id": 132456,
@@ -540431,7 +540764,7 @@
         "percentage": 69
       },
       "average": "4.4",
-      "total": 49724
+      "total": 49725
     },
     "anilist": {
       "anilist_id": 118375,
@@ -541104,7 +541437,7 @@
         "percentage": 2
       },
       "3s": {
-        "displayed": "551",
+        "displayed": "552",
         "unit": "",
         "percentage": 5
       },
@@ -541119,7 +541452,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 12156
+      "total": 12157
     },
     "anilist": {
       "anilist_id": 183270,
@@ -542496,7 +542829,7 @@
         "percentage": 76
       },
       "average": "4.6",
-      "total": 47854
+      "total": 47855
     },
     "anilist": {
       "anilist_id": 151252,
@@ -542861,7 +543194,7 @@
         "percentage": 68
       },
       "average": "4.4",
-      "total": 63386
+      "total": 63398
     },
     "anilist": {
       "anilist_id": 148116,
@@ -546246,7 +546579,7 @@
         "percentage": 68
       },
       "average": "4.4",
-      "total": 16934
+      "total": 16937
     },
     "anilist": {
       "anilist_id": 169582,
@@ -548268,7 +548601,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 10376
+      "total": 10377
     },
     "anilist": {
       "anilist_id": 98861,
@@ -548627,7 +548960,7 @@
         "percentage": 61
       },
       "average": "4.1",
-      "total": 43497
+      "total": 43498
     },
     "anilist": {
       "anilist_id": 160900,
@@ -549357,7 +549690,7 @@
         "percentage": 78
       },
       "average": "4.5",
-      "total": 30967
+      "total": 30986
     },
     "anilist": {
       "anilist_id": 207329,
@@ -554233,7 +554566,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 19892
+      "total": 19893
     },
     "anilist": {
       "anilist_id": 101972,
@@ -557046,7 +557379,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 45933
+      "total": 45934
     },
     "anilist": null
   },
@@ -558000,7 +558333,7 @@
         "percentage": 71
       },
       "average": "4.5",
-      "total": 43119
+      "total": 43120
     },
     "anilist": {
       "anilist_id": 170890,
@@ -559037,7 +559370,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 39371
+      "total": 39373
     },
     "anilist": {
       "anilist_id": 194219,
@@ -562135,7 +562468,7 @@
         "percentage": 65
       },
       "average": "4.4",
-      "total": 70425
+      "total": 70426
     },
     "anilist": {
       "anilist_id": 101759,
@@ -562494,7 +562827,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 117710
+      "total": 117714
     },
     "anilist": {
       "anilist_id": 103572,
@@ -563585,7 +563918,7 @@
         "percentage": 79
       },
       "average": "4.7",
-      "total": 76916
+      "total": 76917
     },
     "anilist": {
       "anilist_id": 144553,
@@ -563973,7 +564306,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 225410
+      "total": 225411
     },
     "anilist": {
       "anilist_id": 99263,
@@ -565017,7 +565350,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 52904
+      "total": 52906
     },
     "anilist": {
       "anilist_id": 123802,
@@ -565376,7 +565709,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 39833
+      "total": 39834
     },
     "anilist": {
       "anilist_id": 174802,
@@ -567151,7 +567484,7 @@
         "percentage": 49
       },
       "average": "3.9",
-      "total": 17622
+      "total": 17623
     },
     "anilist": {
       "anilist_id": 200769,
@@ -567502,7 +567835,7 @@
         "percentage": 61
       },
       "average": "4.3",
-      "total": 39450
+      "total": 39451
     },
     "anilist": {
       "anilist_id": 173584,
@@ -567857,7 +568190,7 @@
         "percentage": 60
       },
       "average": "4.3",
-      "total": 54813
+      "total": 54814
     },
     "anilist": {
       "anilist_id": 129191,
@@ -569156,49 +569489,7 @@
       "average": "4.3",
       "total": 221
     },
-    "anilist": {
-      "anilist_id": 944,
-      "mal_id": 944,
-      "matched_title": "The Third: The Girl with the Blue Eye",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2006,
-        "month": 4,
-        "day": 14
-      },
-      "end_date": {
-        "year": 2006,
-        "month": 10,
-        "day": 27
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 24,
-      "duration": 23,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Sci-Fi"
-      ],
-      "tags": [
-        "Female Protagonist",
-        "Tanks",
-        "Guns",
-        "Post-Apocalyptic",
-        "Swordplay",
-        "Urban Fantasy",
-        "Lost Civilization",
-        "Robots"
-      ],
-      "popularity": 4775,
-      "average_score": 70,
-      "mean_score": 71,
-      "studios": [
-        "Xebec"
-      ],
-      "season": "SPRING",
-      "season_year": 2006
-    }
+    "anilist": null
   },
   {
     "id": "GP5HJ8477",
@@ -570117,59 +570408,7 @@
       "average": "4.5",
       "total": 1725
     },
-    "anilist": {
-      "anilist_id": 153,
-      "mal_id": 153,
-      "matched_title": "The Twelve Kingdoms",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2002,
-        "month": 4,
-        "day": 9
-      },
-      "end_date": {
-        "year": 2003,
-        "month": 8,
-        "day": 30
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 45,
-      "duration": 25,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Supernatural"
-      ],
-      "tags": [
-        "Isekai",
-        "Female Protagonist",
-        "Coming of Age",
-        "Politics",
-        "Language Barrier",
-        "Conspiracy",
-        "War",
-        "Kingdom Management",
-        "Youkai",
-        "Swordplay",
-        "Bullying",
-        "Anthropomorphism",
-        "Shapeshifting",
-        "Magic",
-        "Royal Affairs",
-        "Shrine Maiden",
-        "Military"
-      ],
-      "popularity": 42809,
-      "average_score": 77,
-      "mean_score": 77,
-      "studios": [
-        "Studio Pierrot"
-      ],
-      "season": "SPRING",
-      "season_year": 2002
-    }
+    "anilist": null
   },
   {
     "id": "GRP85E0MR",
@@ -570778,51 +571017,9 @@
         "percentage": 73
       },
       "average": "4.5",
-      "total": 63717
+      "total": 63719
     },
-    "anilist": {
-      "anilist_id": 183133,
-      "mal_id": 60140,
-      "matched_title": "The Unaware Atelier Meister",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2025,
-        "month": 3,
-        "day": 30
-      },
-      "end_date": {
-        "year": 2025,
-        "month": 6,
-        "day": 15
-      },
-      "format": "ONA",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "tags": [
-        "Slapstick",
-        "Male Protagonist",
-        "Urban Fantasy",
-        "Magic",
-        "Medieval",
-        "Female Harem",
-        "Aromantic"
-      ],
-      "popularity": 49836,
-      "average_score": 64,
-      "mean_score": 64,
-      "studios": [
-        "EMT Squared",
-        "EMT Squared"
-      ],
-      "season": "SPRING",
-      "season_year": 2025
-    }
+    "anilist": null
   },
   {
     "id": "GRWEMM83R",
@@ -571426,47 +571623,7 @@
       "average": "4.8",
       "total": 98531
     },
-    "anilist": {
-      "anilist_id": 147642,
-      "mal_id": 51648,
-      "matched_title": "The Unwanted Undead Adventurer",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2024,
-        "month": 1,
-        "day": 5
-      },
-      "end_date": {
-        "year": 2024,
-        "month": 3,
-        "day": 22
-      },
-      "format": "ONA",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "tags": [
-        "Dungeon",
-        "Magic",
-        "Swordplay",
-        "Alchemy",
-        "Male Protagonist",
-        "Found Family"
-      ],
-      "popularity": 89993,
-      "average_score": 74,
-      "mean_score": 74,
-      "studios": [
-        "CONNECT"
-      ],
-      "season": "WINTER",
-      "season_year": 2024
-    }
+    "anilist": null
   },
   {
     "id": "GZJH3DJ1X",
@@ -571793,53 +571950,7 @@
       "average": "4.6",
       "total": 6189
     },
-    "anilist": {
-      "anilist_id": 118103,
-      "mal_id": 41833,
-      "matched_title": "The Vampire Dies in No Time",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2021,
-        "month": 10,
-        "day": 4
-      },
-      "end_date": {
-        "year": 2021,
-        "month": 12,
-        "day": 20
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Comedy",
-        "Supernatural"
-      ],
-      "tags": [
-        "Episodic",
-        "Vampire",
-        "Slapstick",
-        "Primarily Adult Cast",
-        "Surreal Comedy",
-        "Urban Fantasy",
-        "Ensemble Cast",
-        "Male Protagonist",
-        "Nudity",
-        "Urban",
-        "Animals",
-        "Police",
-        "Parody"
-      ],
-      "popularity": 34375,
-      "average_score": 70,
-      "mean_score": 70,
-      "studios": [
-        "MADHOUSE"
-      ],
-      "season": "FALL",
-      "season_year": 2021
-    }
+    "anilist": null
   },
   {
     "id": "GT00384015",
@@ -571856,58 +571967,6 @@
     "slug_title": "the-vermilion-mask",
     "last_public": "2026-12-19T09:30:00.000Z",
     "images": {
-      "poster_wide": [
-        [
-          {
-            "width": 320,
-            "height": 180,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
-          },
-          {
-            "width": 600,
-            "height": 338,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
-          },
-          {
-            "width": 640,
-            "height": 360,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
-          },
-          {
-            "width": 800,
-            "height": 450,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
-          },
-          {
-            "width": 1200,
-            "height": 675,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
-          },
-          {
-            "width": 1440,
-            "height": 810,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
-          },
-          {
-            "width": 1600,
-            "height": 900,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
-          },
-          {
-            "width": 1920,
-            "height": 1080,
-            "type": "poster_wide",
-            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
-          }
-        ]
-      ],
       "poster_tall": [
         [
           {
@@ -571963,6 +572022,58 @@
             "height": 2340,
             "type": "poster_tall",
             "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1560x2340/catalog/crunchyroll/d1bddca7f6fff62fed8ef952fc187c9f.png"
+          }
+        ]
+      ],
+      "poster_wide": [
+        [
+          {
+            "width": 320,
+            "height": 180,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/320x180/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
+          },
+          {
+            "width": 600,
+            "height": 338,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/600x338/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
+          },
+          {
+            "width": 640,
+            "height": 360,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/640x360/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
+          },
+          {
+            "width": 800,
+            "height": 450,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/800x450/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
+          },
+          {
+            "width": 1200,
+            "height": 675,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1200x675/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
+          },
+          {
+            "width": 1440,
+            "height": 810,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1440x810/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
+          },
+          {
+            "width": 1600,
+            "height": 900,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1600x900/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
+          },
+          {
+            "width": 1920,
+            "height": 1080,
+            "type": "poster_wide",
+            "source": "https://www.crunchyroll.com/imgsrv/display/thumbnail/1920x1080/catalog/crunchyroll/369d294409fc06470638554845dd0426.png"
           }
         ]
       ],
@@ -572082,28 +572193,28 @@
       "linked_guid": "",
       "availability_notes": "",
       "audio_locales": [
-        "fr-FR",
         "th-TH",
         "ja-JP",
-        "de-DE"
+        "de-DE",
+        "fr-FR"
       ],
       "subtitle_locales": [
-        "zh-CN",
+        "es-419",
+        "es-ES",
+        "ru-RU",
+        "en-US",
+        "ms-MY",
+        "id-ID",
+        "it-IT",
+        "fr-FR",
+        "pl-PL",
         "th-TH",
         "pt-BR",
         "de-DE",
-        "it-IT",
-        "en-US",
-        "pl-PL",
-        "es-419",
-        "es-ES",
         "vi-VN",
-        "ru-RU",
-        "zh-HK",
+        "zh-CN",
         "ar-SA",
-        "fr-FR",
-        "id-ID",
-        "ms-MY"
+        "zh-HK"
       ],
       "series_launch_year": 2026,
       "tenant_categories": [
@@ -572146,50 +572257,14 @@
         "percentage": 8
       },
       "5s": {
-        "displayed": "5.5",
+        "displayed": "5.6",
         "unit": "K",
         "percentage": 83
       },
       "average": "4.7",
-      "total": 6691
+      "total": 6692
     },
-    "anilist": {
-      "anilist_id": 195571,
-      "mal_id": 61999,
-      "matched_title": "The Vermilion Mask",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2026,
-        "month": 10,
-        "day": 10
-      },
-      "end_date": {
-        "year": null,
-        "month": null,
-        "day": null
-      },
-      "format": "TV",
-      "status": "RELEASING",
-      "episodes": null,
-      "duration": 24,
-      "genres": [
-        "Action",
-        "Drama",
-        "Supernatural"
-      ],
-      "tags": [
-        "Seinen",
-        "Curses"
-      ],
-      "popularity": 21685,
-      "average_score": 67,
-      "mean_score": 68,
-      "studios": [
-        "100studio"
-      ],
-      "season": "FALL",
-      "season_year": 2026
-    }
+    "anilist": null
   },
   {
     "id": "GT00371878",
@@ -572493,51 +572568,9 @@
         "percentage": 60
       },
       "average": "4.2",
-      "total": 22934
+      "total": 22935
     },
-    "anilist": {
-      "anilist_id": 197715,
-      "mal_id": 62322,
-      "matched_title": "The Villager of Level 999",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2026,
-        "month": 7,
-        "day": 2
-      },
-      "end_date": {
-        "year": 2026,
-        "month": 9,
-        "day": 10
-      },
-      "format": "ONA",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy",
-        "Fantasy"
-      ],
-      "tags": [
-        "Demons",
-        "Magic",
-        "Parody",
-        "Medieval",
-        "Male Protagonist",
-        "Tomboy",
-        "Surreal Comedy"
-      ],
-      "popularity": 42690,
-      "average_score": 61,
-      "mean_score": 61,
-      "studios": [
-        "Brain's Base"
-      ],
-      "season": "SUMMER",
-      "season_year": 2026
-    }
+    "anilist": null
   },
   {
     "id": "GT00365613",
@@ -572846,47 +572879,9 @@
         "percentage": 60
       },
       "average": "4.2",
-      "total": 22621
+      "total": 22623
     },
-    "anilist": {
-      "anilist_id": 195518,
-      "mal_id": 62000,
-      "matched_title": "The Villainess Is Adored by the Prince of the Neighbor Kingdom",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2026,
-        "month": 1,
-        "day": 11
-      },
-      "end_date": {
-        "year": 2026,
-        "month": 3,
-        "day": 29
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Fantasy",
-        "Romance"
-      ],
-      "tags": [
-        "Villainess",
-        "Royal Affairs",
-        "Isekai",
-        "Female Protagonist",
-        "Heterosexual"
-      ],
-      "popularity": 27410,
-      "average_score": 60,
-      "mean_score": 60,
-      "studios": [
-        "Studio DEEN"
-      ],
-      "season": "WINTER",
-      "season_year": 2026
-    }
+    "anilist": null
   },
   {
     "id": "GT00362253",
@@ -573218,52 +573213,9 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 39389
+      "total": 39390
     },
-    "anilist": {
-      "anilist_id": 182483,
-      "mal_id": 60028,
-      "matched_title": "The Warrior Princess and the Barbaric King",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2026,
-        "month": 4,
-        "day": 9
-      },
-      "end_date": {
-        "year": 2026,
-        "month": 6,
-        "day": 25
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Comedy",
-        "Ecchi",
-        "Fantasy",
-        "Romance"
-      ],
-      "tags": [
-        "Female Protagonist",
-        "Heterosexual",
-        "Shounen",
-        "Medieval",
-        "War",
-        "Male Protagonist",
-        "Magic",
-        "Foreign"
-      ],
-      "popularity": 59971,
-      "average_score": 69,
-      "mean_score": 69,
-      "studios": [
-        "Jumondou"
-      ],
-      "season": "SPRING",
-      "season_year": 2026
-    }
+    "anilist": null
   },
   {
     "id": "GG5H5XQG5",
@@ -573571,53 +573523,9 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 104650
+      "total": 104654
     },
-    "anilist": {
-      "anilist_id": 186052,
-      "mal_id": 60732,
-      "matched_title": "The Water Magician",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2025,
-        "month": 7,
-        "day": 4
-      },
-      "end_date": {
-        "year": 2025,
-        "month": 9,
-        "day": 26
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "tags": [
-        "Isekai",
-        "Male Protagonist",
-        "Magic",
-        "Reincarnation",
-        "Dungeon",
-        "Snowscape",
-        "Travel",
-        "Demons"
-      ],
-      "popularity": 102381,
-      "average_score": 70,
-      "mean_score": 70,
-      "studios": [
-        "TYPHOON GRAPHICS",
-        "Wonderland",
-        "TYPHOON GRAPHICS"
-      ],
-      "season": "SUMMER",
-      "season_year": 2025
-    }
+    "anilist": null
   },
   {
     "id": "GQWH0M1XK",
@@ -573934,51 +573842,7 @@
       "average": "4.8",
       "total": 54626
     },
-    "anilist": {
-      "anilist_id": 156891,
-      "mal_id": 53590,
-      "matched_title": "The Weakest Tamer Began a Journey to Pick Up Trash",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2024,
-        "month": 1,
-        "day": 12
-      },
-      "end_date": {
-        "year": 2024,
-        "month": 3,
-        "day": 29
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Adventure",
-        "Fantasy"
-      ],
-      "tags": [
-        "Homeless",
-        "Female Protagonist",
-        "Travel",
-        "Rural",
-        "Found Family",
-        "Iyashikei",
-        "Survival",
-        "Magic",
-        "Wilderness",
-        "Creature Taming",
-        "Crossdressing"
-      ],
-      "popularity": 56524,
-      "average_score": 74,
-      "mean_score": 74,
-      "studios": [
-        "Studio Massket"
-      ],
-      "season": "WINTER",
-      "season_year": 2024
-    }
+    "anilist": null
   },
   {
     "id": "GZJH3D8W8",
@@ -574299,53 +574163,9 @@
         "percentage": 85
       },
       "average": "4.8",
-      "total": 37312
+      "total": 37313
     },
-    "anilist": {
-      "anilist_id": 153818,
-      "mal_id": 52816,
-      "matched_title": "The Witch and the Beast",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2024,
-        "month": 1,
-        "day": 12
-      },
-      "end_date": {
-        "year": 2024,
-        "month": 4,
-        "day": 5
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama",
-        "Fantasy"
-      ],
-      "tags": [
-        "Witch",
-        "Primarily Adult Cast",
-        "Seinen",
-        "Revenge",
-        "Magic",
-        "Urban Fantasy",
-        "Female Protagonist",
-        "Gore",
-        "Male Protagonist",
-        "Urban",
-        "Cult"
-      ],
-      "popularity": 73360,
-      "average_score": 73,
-      "mean_score": 73,
-      "studios": [],
-      "season": "WINTER",
-      "season_year": 2024
-    }
+    "anilist": null
   },
   {
     "id": "G79H23VVG",
@@ -574651,50 +574471,7 @@
       "average": "4.0",
       "total": 3232
     },
-    "anilist": {
-      "anilist_id": 120376,
-      "mal_id": 42307,
-      "matched_title": "The World Ends with You The Animation",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2021,
-        "month": 4,
-        "day": 10
-      },
-      "end_date": {
-        "year": 2021,
-        "month": 6,
-        "day": 26
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 24,
-      "genres": [
-        "Action",
-        "Supernatural"
-      ],
-      "tags": [
-        "Death Game",
-        "Urban Fantasy",
-        "Male Protagonist",
-        "Survival",
-        "Coming of Age",
-        "Urban",
-        "Rehabilitation",
-        "Amnesia",
-        "CGI"
-      ],
-      "popularity": 27991,
-      "average_score": 58,
-      "mean_score": 58,
-      "studios": [
-        "Shin-Ei Animation",
-        "domerica"
-      ],
-      "season": "SPRING",
-      "season_year": 2021
-    }
+    "anilist": null
   },
   {
     "id": "GR9PV5MD6",
@@ -574999,56 +574776,7 @@
       "average": "4.5",
       "total": 14380
     },
-    "anilist": {
-      "anilist_id": 8525,
-      "mal_id": 8525,
-      "matched_title": "The World God Only Knows",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2010,
-        "month": 10,
-        "day": 7
-      },
-      "end_date": {
-        "year": 2010,
-        "month": 12,
-        "day": 23
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 23,
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Supernatural"
-      ],
-      "tags": [
-        "Episodic",
-        "Video Games",
-        "Meta",
-        "Parody",
-        "Male Protagonist",
-        "Otaku Culture",
-        "Kuudere",
-        "School",
-        "Shounen",
-        "Female Harem",
-        "Ojou-sama",
-        "Hikikomori",
-        "Slapstick",
-        "Anti-Hero",
-        "Ensemble Cast"
-      ],
-      "popularity": 138374,
-      "average_score": 74,
-      "mean_score": 74,
-      "studios": [
-        "Manglobe"
-      ],
-      "season": "FALL",
-      "season_year": 2010
-    }
+    "anilist": null
   },
   {
     "id": "GYMGDG3WY",
@@ -575345,49 +575073,7 @@
       "average": "4.7",
       "total": 13519
     },
-    "anilist": {
-      "anilist_id": 20599,
-      "mal_id": 22101,
-      "matched_title": "The World is Still Beautiful",
-      "match_score": 1.0,
-      "start_date": {
-        "year": 2014,
-        "month": 4,
-        "day": 6
-      },
-      "end_date": {
-        "year": 2014,
-        "month": 6,
-        "day": 29
-      },
-      "format": "TV",
-      "status": "FINISHED",
-      "episodes": 12,
-      "duration": 22,
-      "genres": [
-        "Adventure",
-        "Fantasy",
-        "Romance"
-      ],
-      "tags": [
-        "Female Protagonist",
-        "Shoujo",
-        "Marriage",
-        "Super Power",
-        "Age Gap",
-        "Royal Affairs",
-        "Arranged Marriage",
-        "Heterosexual"
-      ],
-      "popularity": 71613,
-      "average_score": 72,
-      "mean_score": 73,
-      "studios": [
-        "Studio Pierrot"
-      ],
-      "season": "SPRING",
-      "season_year": 2014
-    }
+    "anilist": null
   },
   {
     "id": "G63VP0DWY",
@@ -576047,7 +575733,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 125532
+      "total": 125533
     },
     "anilist": {
       "anilist_id": 129898,
@@ -576394,7 +576080,7 @@
         "percentage": 51
       },
       "average": "3.9",
-      "total": 17381
+      "total": 17382
     },
     "anilist": {
       "anilist_id": 198409,
@@ -576727,10 +576413,10 @@
       "2s": {
         "displayed": "209",
         "unit": "",
-        "percentage": 3
+        "percentage": 2
       },
       "3s": {
-        "displayed": "531",
+        "displayed": "532",
         "unit": "",
         "percentage": 6
       },
@@ -576745,7 +576431,7 @@
         "percentage": 80
       },
       "average": "4.6",
-      "total": 10445
+      "total": 10459
     },
     "anilist": {
       "anilist_id": 211778,
@@ -577098,7 +576784,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 138097
+      "total": 138100
     },
     "anilist": {
       "anilist_id": 137908,
@@ -578470,7 +578156,7 @@
         "percentage": 62
       },
       "average": "4.3",
-      "total": 24379
+      "total": 24380
     },
     "anilist": {
       "anilist_id": 195515,
@@ -580857,7 +580543,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 49104
+      "total": 49107
     },
     "anilist": {
       "anilist_id": 188139,
@@ -583242,7 +582928,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 89821
+      "total": 89822
     },
     "anilist": {
       "anilist_id": 156092,
@@ -585256,7 +584942,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 53929
+      "total": 53930
     },
     "anilist": {
       "anilist_id": 108463,
@@ -586354,7 +586040,7 @@
         "percentage": 75
       },
       "average": "4.6",
-      "total": 110605
+      "total": 110607
     },
     "anilist": {
       "anilist_id": 20605,
@@ -587445,7 +587131,7 @@
         "percentage": 82
       },
       "average": "4.7",
-      "total": 129527
+      "total": 129530
     },
     "anilist": {
       "anilist_id": 120120,
@@ -587825,7 +587511,7 @@
         "percentage": 69
       },
       "average": "4.3",
-      "total": 37377
+      "total": 37378
     },
     "anilist": {
       "anilist_id": 184356,
@@ -588200,7 +587886,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 134416
+      "total": 134419
     },
     "anilist": {
       "anilist_id": 151806,
@@ -589628,7 +589314,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 83912
+      "total": 83914
     },
     "anilist": {
       "anilist_id": 116267,
@@ -590988,7 +590674,7 @@
         "percentage": 75
       },
       "average": "4.5",
-      "total": 61431
+      "total": 61434
     },
     "anilist": {
       "anilist_id": 177474,
@@ -592415,7 +592101,7 @@
         "percentage": 78
       },
       "average": "4.6",
-      "total": 133045
+      "total": 133046
     },
     "anilist": {
       "anilist_id": 115230,
@@ -593459,7 +593145,7 @@
         "percentage": 84
       },
       "average": "4.7",
-      "total": 125320
+      "total": 125322
     },
     "anilist": {
       "anilist_id": 142074,
@@ -596369,7 +596055,7 @@
         "percentage": 66
       },
       "average": "4.3",
-      "total": 24213
+      "total": 24214
     },
     "anilist": {
       "anilist_id": 152184,
@@ -597766,7 +597452,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 210199
+      "total": 210202
     },
     "anilist": {
       "anilist_id": 125206,
@@ -600205,7 +599891,7 @@
         "percentage": 77
       },
       "average": "4.3",
-      "total": 40941
+      "total": 40943
     },
     "anilist": {
       "anilist_id": 166700,
@@ -603340,7 +603026,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 15426
+      "total": 15427
     },
     "anilist": {
       "anilist_id": 98514,
@@ -604017,17 +603703,17 @@
         "percentage": 9
       },
       "4s": {
-        "displayed": "299",
+        "displayed": "300",
         "unit": "",
         "percentage": 14
       },
       "5s": {
         "displayed": "1.5",
         "unit": "K",
-        "percentage": 67
+        "percentage": 66
       },
       "average": "4.2",
-      "total": 2275
+      "total": 2276
     },
     "anilist": {
       "anilist_id": 202079,
@@ -608473,7 +608159,7 @@
         "percentage": 79
       },
       "average": "4.6",
-      "total": 46050
+      "total": 46051
     },
     "anilist": {
       "anilist_id": 115113,
@@ -609833,7 +609519,7 @@
         "percentage": 64
       },
       "average": "4.2",
-      "total": 26080
+      "total": 26082
     },
     "anilist": {
       "anilist_id": 170604,
@@ -611561,7 +611247,7 @@
     },
     "rating": {
       "1s": {
-        "displayed": "307",
+        "displayed": "308",
         "unit": "",
         "percentage": 21
       },
@@ -611586,7 +611272,7 @@
         "percentage": 44
       },
       "average": "3.5",
-      "total": 1489
+      "total": 1490
     },
     "anilist": {
       "anilist_id": 209562,
@@ -611919,7 +611605,7 @@
         "percentage": 3
       },
       "4s": {
-        "displayed": "885",
+        "displayed": "886",
         "unit": "",
         "percentage": 10
       },
@@ -611929,7 +611615,7 @@
         "percentage": 87
       },
       "average": "4.8",
-      "total": 9679
+      "total": 9681
     },
     "anilist": {
       "anilist_id": 198709,
@@ -612674,7 +612360,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 142245
+      "total": 142247
     },
     "anilist": {
       "anilist_id": 101348,
@@ -621661,7 +621347,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 101838
+      "total": 101839
     },
     "anilist": {
       "anilist_id": 107693,
@@ -622701,7 +622387,7 @@
         "percentage": 85
       },
       "average": "4.7",
-      "total": 8795
+      "total": 8796
     },
     "anilist": {
       "anilist_id": 1210,
@@ -623379,12 +623065,12 @@
         "percentage": 9
       },
       "5s": {
-        "displayed": "254",
+        "displayed": "255",
         "unit": "",
         "percentage": 80
       },
       "average": "4.5",
-      "total": 321
+      "total": 322
     },
     "anilist": {
       "anilist_id": 103872,
@@ -625663,7 +625349,7 @@
         "percentage": 89
       },
       "average": "4.8",
-      "total": 96019
+      "total": 96020
     },
     "anilist": {
       "anilist_id": 151847,
@@ -626036,7 +625722,7 @@
         "percentage": 88
       },
       "average": "4.8",
-      "total": 163757
+      "total": 163758
     },
     "anilist": {
       "anilist_id": 163270,
@@ -626769,7 +626455,7 @@
         "percentage": 91
       },
       "average": "4.8",
-      "total": 198236
+      "total": 198237
     },
     "anilist": {
       "anilist_id": 174576,
@@ -627477,7 +627163,7 @@
         "percentage": 93
       },
       "average": "4.9",
-      "total": 116233
+      "total": 116238
     },
     "anilist": {
       "anilist_id": 147105,
@@ -637189,7 +636875,7 @@
         "percentage": 83
       },
       "average": "4.7",
-      "total": 64261
+      "total": 64262
     },
     "anilist": null
   },
@@ -641218,7 +640904,7 @@
         "percentage": 51
       },
       "average": "3.5",
-      "total": 6829
+      "total": 6830
     },
     "anilist": {
       "anilist_id": 8861,
@@ -641923,7 +641609,7 @@
         "percentage": 92
       },
       "average": "4.9",
-      "total": 96271
+      "total": 96276
     },
     "anilist": {
       "anilist_id": 184951,
@@ -642980,7 +642666,7 @@
         "percentage": 81
       },
       "average": "4.7",
-      "total": 33167
+      "total": 33168
     },
     "anilist": {
       "anilist_id": 172190,
@@ -643333,7 +643019,7 @@
         "percentage": 63
       },
       "average": "4.2",
-      "total": 15027
+      "total": 15028
     },
     "anilist": {
       "anilist_id": 189565,
@@ -644364,7 +644050,7 @@
         "percentage": 95
       },
       "average": "4.9",
-      "total": 104282
+      "total": 104284
     },
     "anilist": {
       "anilist_id": 20665,
@@ -645676,54 +645362,52 @@
         "percentage": 76
       },
       "average": "4.5",
-      "total": 20090
+      "total": 20091
     },
     "anilist": {
-      "anilist_id": 550,
-      "mal_id": 550,
-      "matched_title": "Yu☆Gi☆Oh!",
-      "match_score": 0.778,
+      "anilist_id": 481,
+      "mal_id": 481,
+      "matched_title": "Yu-Gi-Oh!",
+      "match_score": 1.0,
       "start_date": {
-        "year": 1998,
+        "year": 2000,
         "month": 4,
-        "day": 4
+        "day": 18
       },
       "end_date": {
-        "year": 1998,
-        "month": 10,
-        "day": 10
+        "year": 2004,
+        "month": 9,
+        "day": 29
       },
       "format": "TV",
       "status": "FINISHED",
-      "episodes": 27,
-      "duration": 24,
+      "episodes": 224,
+      "duration": 23,
       "genres": [
-        "Action",
-        "Comedy",
+        "Adventure",
         "Fantasy"
       ],
       "tags": [
-        "Death Game",
-        "Shounen",
-        "Dissociative Identities",
         "Card Battle",
-        "Henshin",
-        "Male Protagonist",
-        "School",
-        "Gambling",
-        "Primarily Teen Cast",
-        "Urban Fantasy",
+        "Shounen",
+        "Proxy Battle",
         "Mythology",
-        "Episodic"
+        "Urban Fantasy",
+        "Male Protagonist",
+        "Magic",
+        "Historical",
+        "Dissociative Identities",
+        "Amnesia",
+        "Dragons"
       ],
-      "popularity": 55399,
-      "average_score": 70,
-      "mean_score": 70,
+      "popularity": 88362,
+      "average_score": 73,
+      "mean_score": 73,
       "studios": [
-        "Toei Animation"
+        "Studio Gallop"
       ],
       "season": "SPRING",
-      "season_year": 1998
+      "season_year": 2000
     }
   },
   {
@@ -648793,7 +648477,7 @@
         "percentage": 90
       },
       "average": "4.8",
-      "total": 52409
+      "total": 52410
     },
     "anilist": {
       "anilist_id": 21709,
@@ -650890,7 +650574,7 @@
         "percentage": 2
       },
       "2s": {
-        "displayed": "852",
+        "displayed": "851",
         "unit": "",
         "percentage": 1
       },
@@ -650910,7 +650594,7 @@
         "percentage": 86
       },
       "average": "4.8",
-      "total": 101698
+      "total": 101700
     },
     "anilist": {
       "anilist_id": 159831,

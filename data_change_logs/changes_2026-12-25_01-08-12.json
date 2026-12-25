@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-25T01:08:12.501515",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1890,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 2
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GG5H5XQK4",
+      "title": "CHIBI MARUKO-CHAN",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00378018",
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

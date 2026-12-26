@@ -1,0 +1,26 @@
+{
+  "timestamp": "2026-12-26T01:09:02.548242",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1890,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 2
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00383991",
+      "title": "A Certain Dark Item",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00383999",
+      "title": "Firefly Wedding",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

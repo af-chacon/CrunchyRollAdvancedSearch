@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-27T01:10:19.377118",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1890,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 3
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00384015",
+      "title": "The Vermilion Mask",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00383996",
+      "title": "#I'm Looking for a Zombie",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00383993",
+      "title": "HORROR COLLECTOR",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

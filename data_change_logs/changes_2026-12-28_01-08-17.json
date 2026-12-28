@@ -1,0 +1,31 @@
+{
+  "timestamp": "2026-12-28T01:08:17.221350",
+  "summary": {
+    "total_old": 1890,
+    "total_new": 1891,
+    "added_count": 1,
+    "removed_count": 0,
+    "status_changes_count": 2
+  },
+  "added": [
+    {
+      "id": "GT00384011",
+      "title": "Spirit Circle"
+    }
+  ],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00383992",
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    },
+    {
+      "id": "GT00384006",
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}

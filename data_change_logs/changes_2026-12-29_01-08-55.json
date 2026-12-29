@@ -1,0 +1,20 @@
+{
+  "timestamp": "2026-12-29T01:08:55.002258",
+  "summary": {
+    "total_old": 1891,
+    "total_new": 1891,
+    "added_count": 0,
+    "removed_count": 0,
+    "status_changes_count": 1
+  },
+  "added": [],
+  "removed": [],
+  "status_changes": [
+    {
+      "id": "GT00371866",
+      "title": "PSYREN",
+      "old_status": "RELEASING",
+      "new_status": "FINISHED"
+    }
+  ]
+}
